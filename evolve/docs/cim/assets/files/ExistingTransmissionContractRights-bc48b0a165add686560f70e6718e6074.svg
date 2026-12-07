@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1153" height="820" viewBox="0 0 1153 820">
+  <title>Existing Transmission Contract Rights</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="ContractRight" data-target="IdentifiedObject" d="M926.7,176 L926.7,150 L188.3,150 L188.3,124" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="GenericConstraints" data-target="IdentifiedObject" d="M188.3,176 L188.3,150"/>
+    <path class="edge association" data-source="TransmissionInterfaceRightEntitlement" data-target="ContractRight" d="M621.3,696 L621.3,632 L887,632 L887,568"/>
+    <path class="edge association" data-source="TREntitlement" data-target="ContractRight" d="M966.3,675 L966.3,568"/>
+    <path class="edge association" data-source="Flowgate" data-target="GenericConstraints" d="M485.2,387 L485.2,344 L221.7,344 L221.7,280"/>
+    <path class="edge association" data-source="TransmissionInterfaceRightEntitlement" data-target="Flowgate" d="M520.3,696 L520.3,488"/>
+    <path class="edge association" data-source="TransmissionCapacity" data-target="Flowgate" d="M243.3,616 L243.3,552 L450,552 L450,488"/>
+    <path class="edge association" data-source="TransmissionCapacity" data-target="GenericConstraints" d="M155,616 L155,280"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="ContractRight" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/ContractRight">
+      <rect class="box" x="807.7" y="176" width="238" height="392" rx="3"/>
+      <path class="header" d="M807.7,206 V179 Q807.7,176 810.7,176 H1042.7 Q1045.7,176 1045.7,179 V206 Z"/>
+      <text class="name" x="926.7" y="195.2" text-anchor="middle">ContractRight</text>
+      <line class="separator" x1="807.7" y1="206" x2="1045.7" y2="206"/>
+      <text class="attribute" x="817.7" y="222.9">+ TRType: TRType</text>
+      <text class="attribute" x="817.7" y="238.9">+ chainOrder: Integer</text>
+      <text class="attribute" x="817.7" y="254.9">+ contractMW: Float</text>
+      <text class="attribute" x="817.7" y="270.9">+ contractPrice: CostPerEnergyUnit</text>
+      <text class="attribute" x="817.7" y="286.9">+ contractPriority: Integer</text>
+      <text class="attribute" x="817.7" y="302.9">+ contractStatus: String</text>
+      <text class="attribute" x="817.7" y="318.9">+ contractType: ContractType</text>
+      <text class="attribute" x="817.7" y="334.9">+ financialLocation: YesNo</text>
+      <text class="attribute" x="817.7" y="350.9">+ financialRightsDAM: YesNo</text>
+      <text class="attribute" x="817.7" y="366.9">+ financialRightsRTM: YesNo</text>
+      <text class="attribute" x="817.7" y="382.9">+ fuelAdder: Float</text>
+      <text class="attribute" x="817.7" y="398.9">+ latestSchedMinutes: Integer</text>
+      <text class="attribute" x="817.7" y="414.9">+ latestSchedMktType: MarketType</text>
+      <text class="attribute" x="817.7" y="430.9">+ maxNetDependableCapacity: Float</text>
+      <text class="attribute" x="817.7" y="446.9">+ maximumScheduleQuantity: Float</text>
+      <text class="attribute" x="817.7" y="462.9">+ maximumServiceHours: Integer</text>
+      <text class="attribute" x="817.7" y="478.9">+ maximumStartups: Integer</text>
+      <text class="attribute" x="817.7" y="494.9">+ minimumLoad: Float</text>
+      <text class="attribute" x="817.7" y="510.9">+ minimumScheduleQuantity: Float</text>
+      <text class="attribute" x="817.7" y="526.9">+ physicalRightsDAM: YesNo</text>
+      <text class="attribute" x="817.7" y="542.9">+ physicalRightsRTM: YesNo</text>
+      <text class="attribute" x="817.7" y="558.9">+ startupLeadTime: Integer</text>
+      <rect class="outline" x="807.7" y="176" width="238" height="392" rx="3"/>
+    </g>
+    <g class="class" data-name="Flowgate" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/Flowgate">
+      <rect class="box" x="379.7" y="387" width="211" height="101" rx="3"/>
+      <path class="header" d="M379.7,430 V390 Q379.7,387 382.7,387 H587.7 Q590.7,387 590.7,390 V430 Z"/>
+      <text class="parent" x="584.7" y="404" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="485.2" y="419.2" text-anchor="middle">Flowgate</text>
+      <line class="separator" x1="379.7" y1="430" x2="590.7" y2="430"/>
+      <text class="attribute" x="389.7" y="446.9">+ direction: InterTieDirection</text>
+      <text class="attribute" x="389.7" y="462.9">+ exportMWRating: ActivePower</text>
+      <text class="attribute" x="389.7" y="478.9">+ importMWRating: ActivePower</text>
+      <rect class="outline" x="379.7" y="387" width="211" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="GenericConstraints" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/GenericConstraints">
+      <rect class="box" x="88.3" y="176" width="200" height="104" rx="3"/>
+      <path class="header" d="M88.3,206 V179 Q88.3,176 91.3,176 H285.3 Q288.3,176 288.3,179 V206 Z"/>
+      <text class="name" x="188.3" y="195.2" text-anchor="middle">GenericConstraints</text>
+      <line class="separator" x1="88.3" y1="206" x2="288.3" y2="206"/>
+      <text class="attribute" x="98.3" y="222.9">+ intervalEndTime: DateTime</text>
+      <text class="attribute" x="98.3" y="238.9">+ intervalStartTime: DateTime</text>
+      <text class="attribute" x="98.3" y="254.9">+ maxLimit: Float</text>
+      <text class="attribute" x="98.3" y="270.9">+ minLimit: Float</text>
+      <rect class="outline" x="88.3" y="176" width="200" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="IdentifiedObject" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/IdentifiedObject">
+      <rect class="box" x="117.8" y="20" width="141" height="104" rx="3"/>
+      <path class="header" d="M117.8,50 V23 Q117.8,20 120.8,20 H255.8 Q258.8,20 258.8,23 V50 Z"/>
+      <text class="name" x="188.3" y="39.2" text-anchor="middle">IdentifiedObject</text>
+      <line class="separator" x1="117.8" y1="50" x2="258.8" y2="50"/>
+      <text class="attribute" x="127.8" y="66.9">+ aliasName: String</text>
+      <text class="attribute" x="127.8" y="82.9">+ description: String</text>
+      <text class="attribute" x="127.8" y="98.9">+ mRID: String</text>
+      <text class="attribute" x="127.8" y="114.9">+ name: String</text>
+      <rect class="outline" x="117.8" y="20" width="141" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="TREntitlement" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/TREntitlement">
+      <rect class="box" x="860.3" y="675" width="212" height="72" rx="3"/>
+      <path class="header" d="M860.3,705 V678 Q860.3,675 863.3,675 H1069.3 Q1072.3,675 1072.3,678 V705 Z"/>
+      <text class="name" x="966.3" y="694.2" text-anchor="middle">TREntitlement</text>
+      <line class="separator" x1="860.3" y1="705" x2="1072.3" y2="705"/>
+      <text class="attribute" x="870.3" y="721.9">+ entitlement: Float</text>
+      <text class="attribute" x="870.3" y="737.9">+ startOperatingDate: DateTime</text>
+      <rect class="outline" x="860.3" y="675" width="212" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="TransmissionCapacity" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/TransmissionCapacity">
+      <rect class="box" x="66.7" y="616" width="265" height="168" rx="3"/>
+      <path class="header" d="M66.7,646 V619 Q66.7,616 69.7,616 H328.7 Q331.7,616 331.7,619 V646 Z"/>
+      <text class="name" x="199.2" y="635.2" text-anchor="middle">TransmissionCapacity</text>
+      <line class="separator" x1="66.7" y1="646" x2="331.7" y2="646"/>
+      <text class="attribute" x="76.7" y="662.9">+ OTC15min_emergency: Float</text>
+      <text class="attribute" x="76.7" y="678.9">+ OTCemergency: Float</text>
+      <text class="attribute" x="76.7" y="694.9">+ POD: String</text>
+      <text class="attribute" x="76.7" y="710.9">+ POR: String</text>
+      <text class="attribute" x="76.7" y="726.9">+ capacityBenefitMargin: Float</text>
+      <text class="attribute" x="76.7" y="742.9">+ operationalTransmissionCapacity: Float</text>
+      <text class="attribute" x="76.7" y="758.9">+ startOperatingDate: DateTime</text>
+      <text class="attribute" x="76.7" y="774.9">+ totalTransmissionCapacity: Float</text>
+      <rect class="outline" x="66.7" y="616" width="265" height="168" rx="3"/>
+    </g>
+    <g class="class" data-name="TransmissionInterfaceRightEntitlement" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/TransmissionInterfaceRightEntitlement">
+      <rect class="box" x="419.3" y="696" width="303" height="104" rx="3"/>
+      <path class="header" d="M419.3,726 V699 Q419.3,696 422.3,696 H719.3 Q722.3,696 722.3,699 V726 Z"/>
+      <text class="name" x="570.8" y="715.2" text-anchor="middle">TransmissionInterfaceRightEntitlement</text>
+      <line class="separator" x1="419.3" y1="726" x2="722.3" y2="726"/>
+      <text class="attribute" x="429.3" y="742.9">+ POD: String</text>
+      <text class="attribute" x="429.3" y="758.9">+ POR: String</text>
+      <text class="attribute" x="429.3" y="774.9">+ entitlement: Float</text>
+      <text class="attribute" x="429.3" y="790.9">+ startOperatingDate: DateTime</text>
+      <rect class="outline" x="419.3" y="696" width="303" height="104" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="626.3" y="668">+transmissionInterfaceEntitlement 0..*</text>
+    <text class="label" x="882" y="581" text-anchor="end">+contractRight 1</text>
+    <text class="label" x="971.3" y="668">+trEntitlement 0..*</text>
+    <text class="label" x="971.3" y="603">+transmissionContractRight 1</text>
+    <text class="label" x="490.2" y="380">+flowgate 0..*</text>
+    <text class="label" x="226.7" y="315">+genericConstraints 0..1</text>
+    <text class="label" x="515.3" y="690" text-anchor="end">+tranmissionRightEntitlement 0..*</text>
+    <text class="label" x="525.3" y="523">+flowgate 0..1</text>
+    <text class="label" x="248.3" y="588">+transmissionCapacity 0..*</text>
+    <text class="label" x="445" y="501" text-anchor="end">+flowgate 0..1</text>
+    <text class="label" x="150" y="610" text-anchor="end">+transmissionCapacity 0..*</text>
+    <text class="label" x="150" y="293" text-anchor="end">+genericConstraints 0..1</text>
+  </g>
+</svg>

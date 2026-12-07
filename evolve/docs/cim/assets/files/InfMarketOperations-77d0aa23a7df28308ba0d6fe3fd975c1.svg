@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="401" height="508" viewBox="0 0 401 508">
+  <title>InfMarketOperations</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="Participation" data-target="IdentifiedObject" d="M90.5,164 L90.5,124" marker-end="url(#uml-generalisation)"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="BilateralTransaction" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfMarketOperations/BilateralTransaction">
+      <rect class="box" x="181" y="20" width="200" height="168" rx="3"/>
+      <path class="header" d="M181,50 V23 Q181,20 184,20 H378 Q381,20 381,23 V50 Z"/>
+      <text class="name" x="281" y="39.2" text-anchor="middle">BilateralTransaction</text>
+      <line class="separator" x1="181" y1="50" x2="381" y2="50"/>
+      <text class="attribute" x="191" y="66.9">+ curtailTimeMax: Integer</text>
+      <text class="attribute" x="191" y="82.9">+ curtailTimeMin: Integer</text>
+      <text class="attribute" x="191" y="98.9">+ marketType: String</text>
+      <text class="attribute" x="191" y="114.9">+ purchaseTimeMax: Integer</text>
+      <text class="attribute" x="191" y="130.9">+ purchaseTimeMin: Integer</text>
+      <text class="attribute" x="191" y="146.9">+ scope: String</text>
+      <text class="attribute" x="191" y="162.9">+ totalTranChargeMax: Money</text>
+      <text class="attribute" x="191" y="178.9">+ transactionType: String</text>
+      <rect class="outline" x="181" y="20" width="200" height="168" rx="3"/>
+    </g>
+    <g class="class" data-name="IdentifiedObject" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/IdentifiedObject">
+      <rect class="box" x="20" y="20" width="141" height="104" rx="3"/>
+      <path class="header" d="M20,50 V23 Q20,20 23,20 H158 Q161,20 161,23 V50 Z"/>
+      <text class="name" x="90.5" y="39.2" text-anchor="middle">IdentifiedObject</text>
+      <line class="separator" x1="20" y1="50" x2="161" y2="50"/>
+      <text class="attribute" x="30" y="66.9">+ aliasName: String</text>
+      <text class="attribute" x="30" y="82.9">+ description: String</text>
+      <text class="attribute" x="30" y="98.9">+ mRID: String</text>
+      <text class="attribute" x="30" y="114.9">+ name: String</text>
+      <rect class="outline" x="20" y="20" width="141" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="Participation" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfMarketOperations/Participation">
+      <rect class="box" x="34" y="164" width="113" height="56" rx="3"/>
+      <path class="header" d="M34,194 V167 Q34,164 37,164 H144 Q147,164 147,167 V194 Z"/>
+      <text class="name" x="90.5" y="183.2" text-anchor="middle">Participation</text>
+      <line class="separator" x1="34" y1="194" x2="147" y2="194"/>
+      <text class="attribute" x="44" y="210.9">+ factor: Float</text>
+      <rect class="outline" x="34" y="164" width="113" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="ResourceCertification" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfMarketOperations/ResourceCertification">
+      <rect class="box" x="20" y="240" width="212" height="248" rx="3"/>
+      <path class="header" d="M20,270 V243 Q20,240 23,240 H229 Q232,240 232,243 V270 Z"/>
+      <text class="name" x="126" y="259.2" text-anchor="middle">ResourceCertification</text>
+      <line class="separator" x1="20" y1="270" x2="232" y2="270"/>
+      <text class="attribute" x="30" y="286.9">+ certifiedDAM: YesNo</text>
+      <text class="attribute" x="30" y="302.9">+ certifiedNonspinDAM: YesNo</text>
+      <text class="attribute" x="30" y="318.9">+ certifiedNonspinDAMMw: Float</text>
+      <text class="attribute" x="30" y="334.9">+ certifiedNonspinRTM: YesNo</text>
+      <text class="attribute" x="30" y="350.9">+ certifiedNonspinRTMMw: Float</text>
+      <text class="attribute" x="30" y="366.9">+ certifiedPIRP: YesNo</text>
+      <text class="attribute" x="30" y="382.9">+ certifiedRTM: YesNo</text>
+      <text class="attribute" x="30" y="398.9">+ certifiedRUC: YesNo</text>
+      <text class="attribute" x="30" y="414.9">+ certifiedRegulation: YesNo</text>
+      <text class="attribute" x="30" y="430.9">+ certifiedRegulationMw: Float</text>
+      <text class="attribute" x="30" y="446.9">+ certifiedReplaceAS: YesNo</text>
+      <text class="attribute" x="30" y="462.9">+ certifiedSpin: YesNo</text>
+      <text class="attribute" x="30" y="478.9">+ certifiedSpinMw: Float</text>
+      <rect class="outline" x="20" y="240" width="212" height="248" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+  </g>
+</svg>

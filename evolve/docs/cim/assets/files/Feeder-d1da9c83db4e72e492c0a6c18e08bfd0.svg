@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1061" height="1150" viewBox="0 0 1061 1150">
+  <title>Feeder</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="Circuit" data-target="Line" d="M88,738 L88,482" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ConductingEquipment" data-target="Equipment" d="M902.7,690 L902.7,664 L960,664 L960,483" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ConnectivityNodeContainer" data-target="PowerSystemResource" d="M500,141 L500,89" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Equipment" data-target="PowerSystemResource" d="M980.3,395 L980.3,115 L500,115"/>
+    <path class="edge generalisation" data-source="EquipmentContainer" data-target="ConnectivityNodeContainer" d="M500,219 L500,179" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Feeder" data-target="EquipmentContainer" d="M278,779 L278,674 L458,674 L458,257" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Line" data-target="EquipmentContainer" d="M88,444 L88,333 L458,333"/>
+    <path class="edge generalisation" data-source="LvFeeder" data-target="EquipmentContainer" d="M504.3,569 L504.3,508 L458,508"/>
+    <path class="edge generalisation" data-source="Substation" data-target="EquipmentContainer" d="M266.3,572 L266.3,508 L458,508"/>
+    <path class="edge association" data-source="Circuit" data-target="Substation" d="M138,738 L138,674 L224.7,674 L224.7,610"/>
+    <path class="edge association" data-source="Terminal" data-target="Circuit" d="M113,965 L113,776"/>
+    <path class="edge association" data-source="Circuit" data-target="Loop" d="M113,738 L113,508 L150,508 L191.1,508 L191.1,423"/>
+    <path class="edge association" data-source="ConductingEquipment" data-target="BaseVoltage" d="M843,690 L843,621"/>
+    <path class="edge association" data-source="Terminal" data-target="ConductingEquipment" d="M275.6,965 L275.6,880 L872.8,880 L872.8,728"/>
+    <path class="edge association" data-source="Equipment" data-target="EquipmentContainer" d="M809.2,395 L521.1,257"/>
+    <path class="edge association" data-source="Equipment" data-target="EquipmentContainer" d="M846.2,395 L558.2,257"/>
+    <path class="edge association" data-source="Feeder" data-target="LvFeeder" d="M318,779 L318,694 L521,694 L521,620"/>
+    <path class="edge association" data-source="Feeder" data-target="LvFeeder" d="M298,779 L298,684 L496,684 L496,620"/>
+    <path class="edge association" data-source="Feeder" data-target="Substation" d="M258,779 L258,610"/>
+    <path class="edge association" data-source="Terminal" data-target="Feeder" d="M167.2,965 L167.2,860 L288,860 L288,817"/>
+    <path class="edge association" data-source="Substation" data-target="Loop" d="M241.3,572 L241.3,508 L241.6,508 L241.6,423"/>
+    <path class="edge association" data-source="Substation" data-target="Loop" d="M216.3,572 L216.3,423"/>
+    <path class="edge association" data-source="LvFeeder" data-target="Equipment" d="M571,575 L806.7,483"/>
+    <path class="edge association" data-source="Terminal" data-target="LvFeeder" d="M221.4,965 L221.4,870 L513,870 L513,704 L546,704 L546,620"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="BaseVoltage" data-uml-href="/ewb/IEC61970/Base/Core/BaseVoltage">
+      <rect class="box" x="738" y="552" width="210" height="69" rx="3"/>
+      <path class="header" d="M738,595 V555 Q738,552 741,552 H945 Q948,552 948,555 V595 Z"/>
+      <text class="parent" x="942" y="569" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="843" y="584.2" text-anchor="middle">BaseVoltage</text>
+      <line class="separator" x1="738" y1="595" x2="948" y2="595"/>
+      <text class="attribute" x="748" y="611.9">+ nominalVoltage: Double [0..1]</text>
+      <rect class="outline" x="738" y="552" width="210" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="Circuit" data-uml-href="/ewb/IEC61970/InfIEC61970/Feeder/Circuit">
+      <rect class="box" x="63" y="738" width="100" height="38" rx="3"/>
+      <rect class="header" x="63" y="738" width="100" height="38" rx="3"/>
+      <text class="name" x="113" y="761.2" text-anchor="middle">Circuit</text>
+      <rect class="outline" x="63" y="738" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="ConductingEquipment" data-uml-href="/ewb/IEC61970/Base/Core/ConductingEquipment">
+      <rect class="box" x="783.3" y="690" width="179" height="38" rx="3"/>
+      <rect class="header" x="783.3" y="690" width="179" height="38" rx="3"/>
+      <text class="name" x="872.8" y="713.2" text-anchor="middle">ConductingEquipment</text>
+      <rect class="outline" x="783.3" y="690" width="179" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="ConnectivityNodeContainer" data-uml-href="/ewb/IEC61970/Base/Core/ConnectivityNodeContainer">
+      <rect class="box" x="391" y="141" width="218" height="38" rx="3"/>
+      <rect class="header" x="391" y="141" width="218" height="38" rx="3"/>
+      <text class="name" x="500" y="164.2" text-anchor="middle">ConnectivityNodeContainer</text>
+      <rect class="outline" x="391" y="141" width="218" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Equipment" data-uml-href="/ewb/IEC61970/Base/Core/Equipment">
+      <rect class="box" x="798" y="395" width="243" height="88" rx="3"/>
+      <path class="header" d="M798,425 V398 Q798,395 801,395 H1038 Q1041,395 1041,398 V425 Z"/>
+      <text class="name" x="919.5" y="414.2" text-anchor="middle">Equipment</text>
+      <line class="separator" x1="798" y1="425" x2="1041" y2="425"/>
+      <text class="attribute" x="808" y="441.9">+ commissionedDate: Datetime [0..1]</text>
+      <text class="attribute" x="808" y="457.9">+ inService: Boolean [0..1]</text>
+      <text class="attribute" x="808" y="473.9">+ normallyInService: Boolean [0..1]</text>
+      <rect class="outline" x="798" y="395" width="243" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="EquipmentContainer" data-uml-href="/ewb/IEC61970/Base/Core/EquipmentContainer">
+      <rect class="box" x="416" y="219" width="168" height="38" rx="3"/>
+      <rect class="header" x="416" y="219" width="168" height="38" rx="3"/>
+      <text class="name" x="500" y="242.2" text-anchor="middle">EquipmentContainer</text>
+      <rect class="outline" x="416" y="219" width="168" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Feeder" data-uml-href="/ewb/IEC61970/Base/Core/Feeder">
+      <rect class="box" x="238" y="779" width="100" height="38" rx="3"/>
+      <rect class="header" x="238" y="779" width="100" height="38" rx="3"/>
+      <text class="name" x="288" y="802.2" text-anchor="middle">Feeder</text>
+      <rect class="outline" x="238" y="779" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Line" data-uml-href="/ewb/IEC61970/Base/Wires/Line">
+      <rect class="box" x="38" y="444" width="100" height="38" rx="3"/>
+      <rect class="header" x="38" y="444" width="100" height="38" rx="3"/>
+      <text class="name" x="88" y="467.2" text-anchor="middle">Line</text>
+      <rect class="outline" x="38" y="444" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class zbex" data-name="Loop" data-uml-href="/ewb/Extensions/IEC61970/Base/Feeder/Loop">
+      <rect class="box" x="165.8" y="359" width="101" height="64" rx="3"/>
+      <rect class="header" x="165.8" y="359" width="101" height="64" rx="3"/>
+      <text class="parent" x="260.8" y="380" text-anchor="end">IdentifiedObject</text>
+      <text class="stereotype" x="216.3" y="393" text-anchor="middle">«ZBEX»</text>
+      <text class="name" x="216.3" y="408.2" text-anchor="middle">Loop</text>
+      <rect class="outline" x="165.8" y="359" width="101" height="64" rx="3"/>
+    </g>
+    <g class="class zbex" data-name="LvFeeder" data-uml-href="/ewb/Extensions/IEC61970/Base/Feeder/LvFeeder">
+      <rect class="box" x="471" y="569" width="100" height="51" rx="3"/>
+      <rect class="header" x="471" y="569" width="100" height="51" rx="3"/>
+      <text class="stereotype" x="521" y="590" text-anchor="middle">«ZBEX»</text>
+      <text class="name" x="521" y="605.2" text-anchor="middle">LvFeeder</text>
+      <rect class="outline" x="471" y="569" width="100" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="PowerSystemResource" data-uml-href="/ewb/IEC61970/Base/Core/PowerSystemResource">
+      <rect class="box" x="403.5" y="20" width="193" height="69" rx="3"/>
+      <path class="header" d="M403.5,63 V23 Q403.5,20 406.5,20 H593.5 Q596.5,20 596.5,23 V63 Z"/>
+      <text class="parent" x="590.5" y="37" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="500" y="52.2" text-anchor="middle">PowerSystemResource</text>
+      <line class="separator" x1="403.5" y1="63" x2="596.5" y2="63"/>
+      <text class="attribute" x="413.5" y="79.9">+ numControls: Integer [0..1]</text>
+      <rect class="outline" x="403.5" y="20" width="193" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="Substation" data-uml-href="/ewb/IEC61970/Base/Core/Substation">
+      <rect class="box" x="191.3" y="572" width="100" height="38" rx="3"/>
+      <rect class="header" x="191.3" y="572" width="100" height="38" rx="3"/>
+      <text class="name" x="241.3" y="595.2" text-anchor="middle">Substation</text>
+      <rect class="outline" x="191.3" y="572" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Terminal" data-uml-href="/ewb/IEC61970/Base/Core/Terminal">
+      <rect class="box" x="58.8" y="965" width="271" height="165" rx="3"/>
+      <path class="header" d="M58.8,1008 V968 Q58.8,965 61.8,965 H326.8 Q329.8,965 329.8,968 V1008 Z"/>
+      <text class="parent" x="323.8" y="982" text-anchor="end">ACDCTerminal</text>
+      <text class="name" x="194.3" y="997.2" text-anchor="middle">Terminal</text>
+      <line class="separator" x1="58.8" y1="1008" x2="329.8" y2="1008"/>
+      <text class="attribute" x="68.8" y="1024.9">+ currentFeederDirection: FeederDirection</text>
+      <text class="attribute" x="68.8" y="1040.9">+ currentPhases: PhaseCode</text>
+      <text class="attribute" x="68.8" y="1056.9">+ normalFeederDirection: FeederDirection</text>
+      <text class="attribute" x="68.8" y="1072.9">+ normalPhases: PhaseCode</text>
+      <text class="attribute" x="68.8" y="1088.9">+ phases: PhaseCode</text>
+      <text class="attribute" x="68.8" y="1104.9">+ sequenceNumber: Integer</text>
+      <text class="attribute" x="68.8" y="1120.9">+ tracedPhases: Integer</text>
+      <rect class="outline" x="58.8" y="965" width="271" height="165" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="143" y="710">+circuits 0..*</text>
+    <text class="label" x="229.7" y="624">+endSubstations 0..*</text>
+    <text class="label" x="108" y="959" text-anchor="end">+endTerminals 0..*</text>
+    <text class="label" x="118" y="731">+circuits 0..*</text>
+    <text class="label" x="186.1" y="436" text-anchor="end">+loop 0..1</text>
+    <text class="label" x="848" y="635">+baseVoltage 0..1</text>
+    <text class="label" x="280.6" y="916">+terminals 0..*</text>
+    <text class="label" x="877.8" y="742">+conductingEquipment 0..1</text>
+    <text class="label" x="791.6" y="399.9" text-anchor="end">+equipment 0..*</text>
+    <text class="label" x="466.9" y="287">+containers 0..1</text>
+    <text class="label" x="844.8" y="388">+currentEquipment 0..*</text>
+    <text class="label" x="584.7" y="263.4">+currentContainers 0..1</text>
+    <text class="label" x="323" y="730">+currentlyEnergizingFeeders 0..*</text>
+    <text class="label" x="526" y="655">+currentlyEnergizedLvFeeders 0..*</text>
+    <text class="label" x="320" y="758">+normalEnergizingFeeders 0..*</text>
+    <text class="label" x="491" y="658" text-anchor="end">+normalEnergizedLvFeeders 0..*</text>
+    <text class="label" x="253" y="773" text-anchor="end">+feeders 0..*</text>
+    <text class="label" x="263" y="645">+normalEnergizingSubstation 0..1</text>
+    <text class="label" x="162.2" y="944" text-anchor="end">+normalHeadTerminal 0..1</text>
+    <text class="label" x="293" y="831">0..1</text>
+    <text class="label" x="246.3" y="544">+energizingSubstations 0..*</text>
+    <text class="label" x="246.6" y="479">+energizedLoops 0..*</text>
+    <text class="label" x="211.3" y="566" text-anchor="end">+substations 0..*</text>
+    <text class="label" x="221.3" y="458">+loops 0..*</text>
+    <text class="label" x="574.9" y="586.7">+currentLvFeeders 0..*</text>
+    <text class="label" x="805" y="496.9">+currentEquipment 0..*</text>
+    <text class="label" x="226.4" y="958">+normalHeadTerminal 0..1</text>
+  </g>
+</svg>

@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1345" height="2183" viewBox="0 0 1345 2183">
+  <title>MSS</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="MSSZone" data-target="AggregateNode" d="M420.3,684 L420.3,641 L581,641 L581,598" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="RTO" data-target="MarketParticipant" d="M581,171 L581,145 L240.7,145 L240.7,71" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="RegisteredGenerator" data-target="RegisteredResource" d="M826.8,1227 L826.8,1158" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="RegisteredLoad" data-target="RegisteredResource" d="M1172.8,1227 L1172.8,1201 L826.8,1201"/>
+    <path class="edge generalisation" data-source="SchedulingCoordinator" data-target="MarketParticipant" d="M240.7,829 L240.7,145"/>
+    <path class="edge association" data-source="AggregateNode" data-target="Pnode" d="M638.3,513 L638.3,449 L731,449 L731,385"/>
+    <path class="edge association" data-source="RegisteredResource" data-target="AggregateNode" d="M675.5,705 L628.4,598"/>
+    <path class="edge association" data-source="AggregateNode" data-target="RTO" d="M581,513 L581,209"/>
+    <path class="edge association" data-source="MeteredSubSystem" data-target="MSSAggregation" d="M355.7,547 L355.7,473"/>
+    <path class="edge association" data-source="MSSAggregation" data-target="RTO" d="M436.2,324 L560.5,209"/>
+    <path class="edge association" data-source="MSSZone" data-target="MeteredSubSystem" d="M355.7,684 L355.7,598"/>
+    <path class="edge association" data-source="RegisteredResource" data-target="MarketParticipant" d="M852.6,705 L852.6,641 L858.3,641 L858.3,135 L278.4,135 L278.4,71"/>
+    <path class="edge association" data-source="SchedulingCoordinator" data-target="MarketParticipant" d="M161,829 L161,786 L202.9,786 L202.9,71"/>
+    <path class="edge association" data-source="RegisteredResource" data-target="Pnode" d="M775.3,705 L775.3,385"/>
+    <path class="edge association" data-source="Pnode" data-target="RTO" d="M716.2,316 L601.4,209"/>
+    <path class="edge association" data-source="ResourceLoadFollowingInst" data-target="RegisteredResource" d="M506,1244 L620.8,1110.8"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="AggregateNode" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/AggregateNode">
+      <rect class="box" x="523.7" y="513" width="172" height="85" rx="3"/>
+      <path class="header" d="M523.7,556 V516 Q523.7,513 526.7,513 H692.7 Q695.7,513 695.7,516 V556 Z"/>
+      <text class="parent" x="689.7" y="530" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="609.7" y="545.2" text-anchor="middle">AggregateNode</text>
+      <line class="separator" x1="523.7" y1="556" x2="695.7" y2="556"/>
+      <text class="attribute" x="533.7" y="572.9">+ anodeType: AnodeType</text>
+      <text class="attribute" x="533.7" y="588.9">+ qualifASOrder: Integer</text>
+      <rect class="outline" x="523.7" y="513" width="172" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="MSSAggregation" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/MSSAggregation">
+      <rect class="box" x="253.7" y="324" width="204" height="149" rx="3"/>
+      <path class="header" d="M253.7,367 V327 Q253.7,324 256.7,324 H454.7 Q457.7,324 457.7,327 V367 Z"/>
+      <text class="parent" x="451.7" y="341" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="355.7" y="356.2" text-anchor="middle">MSSAggregation</text>
+      <line class="separator" x1="253.7" y1="367" x2="457.7" y2="367"/>
+      <text class="attribute" x="263.7" y="383.9">+ costRecovery: YesNo</text>
+      <text class="attribute" x="263.7" y="399.9">+ grossSettlement: YesNo</text>
+      <text class="attribute" x="263.7" y="415.9">+ ignoreLosses: YesNo</text>
+      <text class="attribute" x="263.7" y="431.9">+ ignoreMarginalLosses: YesNo</text>
+      <text class="attribute" x="263.7" y="447.9">+ loadFollowing: YesNo</text>
+      <text class="attribute" x="263.7" y="463.9">+ rucProcurement: YesNo</text>
+      <rect class="outline" x="253.7" y="324" width="204" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="MSSZone" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/MSSZone">
+      <rect class="box" x="291" y="684" width="194" height="88" rx="3"/>
+      <path class="header" d="M291,714 V687 Q291,684 294,684 H482 Q485,684 485,687 V714 Z"/>
+      <text class="name" x="388" y="703.2" text-anchor="middle">MSSZone</text>
+      <line class="separator" x1="291" y1="714" x2="485" y2="714"/>
+      <text class="attribute" x="301" y="730.9">+ ignoreLosses: YesNo</text>
+      <text class="attribute" x="301" y="746.9">+ lossFactor: Float</text>
+      <text class="attribute" x="301" y="762.9">+ rucGrossSettlement: YesNo</text>
+      <rect class="outline" x="291" y="684" width="194" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketParticipant" data-uml-href="/cim100/TC57CIM/IEC62325/MarketCommon/MarketParticipant">
+      <rect class="box" x="165.2" y="20" width="151" height="51" rx="3"/>
+      <rect class="header" x="165.2" y="20" width="151" height="51" rx="3"/>
+      <text class="parent" x="310.2" y="41" text-anchor="end">Organisation</text>
+      <text class="name" x="240.7" y="56.2" text-anchor="middle">MarketParticipant</text>
+      <rect class="outline" x="165.2" y="20" width="151" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="MeteredSubSystem" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/MeteredSubSystem">
+      <rect class="box" x="275.2" y="547" width="161" height="51" rx="3"/>
+      <rect class="header" x="275.2" y="547" width="161" height="51" rx="3"/>
+      <text class="parent" x="430.2" y="568" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="355.7" y="583.2" text-anchor="middle">MeteredSubSystem</text>
+      <rect class="outline" x="275.2" y="547" width="161" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="Pnode" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/Pnode">
+      <rect class="box" x="686.7" y="316" width="133" height="69" rx="3"/>
+      <path class="header" d="M686.7,359 V319 Q686.7,316 689.7,316 H816.7 Q819.7,316 819.7,319 V359 Z"/>
+      <text class="parent" x="813.7" y="333" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="753.2" y="348.2" text-anchor="middle">Pnode</text>
+      <line class="separator" x1="686.7" y1="359" x2="819.7" y2="359"/>
+      <text class="attribute" x="696.7" y="375.9">+ isPublic: Boolean</text>
+      <rect class="outline" x="686.7" y="316" width="133" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="RTO" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/RTO">
+      <rect class="box" x="531" y="171" width="100" height="38" rx="3"/>
+      <rect class="header" x="531" y="171" width="100" height="38" rx="3"/>
+      <text class="name" x="581" y="194.2" text-anchor="middle">RTO</text>
+      <rect class="outline" x="531" y="171" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="RegisteredGenerator" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/RegisteredGenerator">
+      <rect class="box" x="657.3" y="1227" width="339" height="936" rx="3"/>
+      <path class="header" d="M657.3,1257 V1230 Q657.3,1227 660.3,1227 H993.3 Q996.3,1227 996.3,1230 V1257 Z"/>
+      <text class="name" x="826.8" y="1246.2" text-anchor="middle">RegisteredGenerator</text>
+      <line class="separator" x1="657.3" y1="1257" x2="996.3" y2="1257"/>
+      <text class="attribute" x="667.3" y="1273.9">+ RMNRFlag: YesNo</text>
+      <text class="attribute" x="667.3" y="1289.9">+ RMRFlag: FlagTypeRMR</text>
+      <text class="attribute" x="667.3" y="1305.9">+ RMRManualIndicator: YesNo</text>
+      <text class="attribute" x="667.3" y="1321.9">+ RMTFlag: YesNo</text>
+      <text class="attribute" x="667.3" y="1337.9">+ capacityFactor: PerCent</text>
+      <text class="attribute" x="667.3" y="1353.9">+ coldStartTime: Float</text>
+      <text class="attribute" x="667.3" y="1369.9">+ combinedCycleOperatingMode: String</text>
+      <text class="attribute" x="667.3" y="1385.9">+ commericialOperationDate: DateTime</text>
+      <text class="attribute" x="667.3" y="1401.9">+ constrainedOutputFlag: YesNo</text>
+      <text class="attribute" x="667.3" y="1417.9">+ energyDownRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="667.3" y="1433.9">+ energyUpRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="667.3" y="1449.9">+ extremeLongStart: YesNo</text>
+      <text class="attribute" x="667.3" y="1465.9">+ fuelSource: FuelSource</text>
+      <text class="attribute" x="667.3" y="1481.9">+ highControlLimit: ActivePower</text>
+      <text class="attribute" x="667.3" y="1497.9">+ hotIntTime: Float</text>
+      <text class="attribute" x="667.3" y="1513.9">+ hotStartTime: Float</text>
+      <text class="attribute" x="667.3" y="1529.9">+ intColdTime: Float</text>
+      <text class="attribute" x="667.3" y="1545.9">+ intStartTime: Float</text>
+      <text class="attribute" x="667.3" y="1561.9">+ loadFollowingDownMSS: YesNo</text>
+      <text class="attribute" x="667.3" y="1577.9">+ loadFollowingUpMSS: YesNo</text>
+      <text class="attribute" x="667.3" y="1593.9">+ lowControlLImit: ActivePower</text>
+      <text class="attribute" x="667.3" y="1609.9">+ maxDependableCap: ActivePower</text>
+      <text class="attribute" x="667.3" y="1625.9">+ maxMinLoadCost: CostRate</text>
+      <text class="attribute" x="667.3" y="1641.9">+ maxPumpingLevel: ActivePower</text>
+      <text class="attribute" x="667.3" y="1657.9">+ maxShutdownTime: DateTime</text>
+      <text class="attribute" x="667.3" y="1673.9">+ maxStartUpsPerDay: Integer</text>
+      <text class="attribute" x="667.3" y="1689.9">+ maxWeeklyEnergy: Float</text>
+      <text class="attribute" x="667.3" y="1705.9">+ maxWeeklyStarts: Integer</text>
+      <text class="attribute" x="667.3" y="1721.9">+ maximumAllowableSpinningReserve: ActivePower</text>
+      <text class="attribute" x="667.3" y="1737.9">+ maximumOperatingLimit: ActivePower</text>
+      <text class="attribute" x="667.3" y="1753.9">+ minLoadCost: CostRate</text>
+      <text class="attribute" x="667.3" y="1769.9">+ minimumLoadCostBasis: CostBasis</text>
+      <text class="attribute" x="667.3" y="1785.9">+ minimumLoadFuelCost: CostPerHeatUnit</text>
+      <text class="attribute" x="667.3" y="1801.9">+ minimumOperatingLimit: ActivePower</text>
+      <text class="attribute" x="667.3" y="1817.9">+ mustOfferRA: YesNo</text>
+      <text class="attribute" x="667.3" y="1833.9">+ nameplateCapacity: ActivePower</text>
+      <text class="attribute" x="667.3" y="1849.9">+ operatingMaintenanceCost: CostPerEnergyUnit</text>
+      <text class="attribute" x="667.3" y="1865.9">+ pumpMinDownTime: Float</text>
+      <text class="attribute" x="667.3" y="1881.9">+ pumpMinUpTime: Float</text>
+      <text class="attribute" x="667.3" y="1897.9">+ pumpShutdownCost: Float</text>
+      <text class="attribute" x="667.3" y="1913.9">+ pumpShutdownTime: Integer</text>
+      <text class="attribute" x="667.3" y="1929.9">+ pumpingCost: CostRate</text>
+      <text class="attribute" x="667.3" y="1945.9">+ pumpingFactor: Float</text>
+      <text class="attribute" x="667.3" y="1961.9">+ quickStartFlag: YesNo</text>
+      <text class="attribute" x="667.3" y="1977.9">+ rampCurveType: RampCurveType</text>
+      <text class="attribute" x="667.3" y="1993.9">+ regulationDownRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="667.3" y="2009.9">+ regulationFlag: UnitRegulationKind</text>
+      <text class="attribute" x="667.3" y="2025.9">+ regulationUpRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="667.3" y="2041.9">+ resourceSubType: String</text>
+      <text class="attribute" x="667.3" y="2057.9">+ riverSystem: String</text>
+      <text class="attribute" x="667.3" y="2073.9">+ spinRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="667.3" y="2089.9">+ startUpCostBasis: CostBasis</text>
+      <text class="attribute" x="667.3" y="2105.9">+ syncCondCapable: YesNo</text>
+      <text class="attribute" x="667.3" y="2121.9">+ unitType: UnitType</text>
+      <text class="attribute" x="667.3" y="2137.9">+ useLimitFlag: YesNo</text>
+      <text class="attribute" x="667.3" y="2153.9">+ variableEnergyResource: YesNo</text>
+      <rect class="outline" x="657.3" y="1227" width="339" height="936" rx="3"/>
+    </g>
+    <g class="class" data-name="RegisteredLoad" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/RegisteredLoad">
+      <rect class="box" x="1021.3" y="1227" width="303" height="88" rx="3"/>
+      <path class="header" d="M1021.3,1257 V1230 Q1021.3,1227 1024.3,1227 H1321.3 Q1324.3,1227 1324.3,1230 V1257 Z"/>
+      <text class="name" x="1172.8" y="1246.2" text-anchor="middle">RegisteredLoad</text>
+      <line class="separator" x1="1021.3" y1="1257" x2="1324.3" y2="1257"/>
+      <text class="attribute" x="1031.3" y="1273.9">+ blockLoadTransfer: Boolean</text>
+      <text class="attribute" x="1031.3" y="1289.9">+ dynamicallyScheduledLoadResource: Boolean</text>
+      <text class="attribute" x="1031.3" y="1305.9">+ dynamicallyScheduledQualification: Boolean</text>
+      <rect class="outline" x="1021.3" y="1227" width="303" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="RegisteredResource" data-uml-href="/cim100/TC57CIM/IEC62325/MarketCommon/RegisteredResource">
+      <rect class="box" x="620.8" y="705" width="309" height="453" rx="3"/>
+      <path class="header" d="M620.8,748 V708 Q620.8,705 623.8,705 H926.8 Q929.8,705 929.8,708 V748 Z"/>
+      <text class="parent" x="923.8" y="722" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="775.3" y="737.2" text-anchor="middle">RegisteredResource</text>
+      <line class="separator" x1="620.8" y1="748" x2="929.8" y2="748"/>
+      <text class="attribute" x="630.8" y="764.9">+ ACAFlag: YesNo</text>
+      <text class="attribute" x="630.8" y="780.9">+ ASSPOptimizationFlag: YesNo</text>
+      <text class="attribute" x="630.8" y="796.9">+ ECAFlag: YesNo</text>
+      <text class="attribute" x="630.8" y="812.9">+ LMPMFlag: YesNo</text>
+      <text class="attribute" x="630.8" y="828.9">+ SMPMFlag: YesNo</text>
+      <text class="attribute" x="630.8" y="844.9">+ commercialOpDate: DateTime</text>
+      <text class="attribute" x="630.8" y="860.9">+ contingencyAvailFlag: YesNo</text>
+      <text class="attribute" x="630.8" y="876.9">+ dispatchable: Boolean</text>
+      <text class="attribute" x="630.8" y="892.9">+ flexibleOfferFlag: YesNo</text>
+      <text class="attribute" x="630.8" y="908.9">+ hourlyPredispatch: YesNo</text>
+      <text class="attribute" x="630.8" y="924.9">+ isAggregatedRes: YesNo</text>
+      <text class="attribute" x="630.8" y="940.9">+ lastModified: DateTime</text>
+      <text class="attribute" x="630.8" y="956.9">+ marketParticipationFlag: YesNo</text>
+      <text class="attribute" x="630.8" y="972.9">+ maxBaseSelfSchedQty: Float</text>
+      <text class="attribute" x="630.8" y="988.9">+ maxOnTime: Float</text>
+      <text class="attribute" x="630.8" y="1004.9">+ minDispatchTime: Hours</text>
+      <text class="attribute" x="630.8" y="1020.9">+ minOffTime: Float</text>
+      <text class="attribute" x="630.8" y="1036.9">+ minOnTime: Float</text>
+      <text class="attribute" x="630.8" y="1052.9">+ mustOfferFlag: YesNo</text>
+      <text class="attribute" x="630.8" y="1068.9">+ nonMarket: YesNo</text>
+      <text class="attribute" x="630.8" y="1084.9">+ pointOfDeliveryFlag: YesNo</text>
+      <text class="attribute" x="630.8" y="1100.9">+ priceSetFlagDA: YesNo</text>
+      <text class="attribute" x="630.8" y="1116.9">+ priceSetFlagRT: YesNo</text>
+      <text class="attribute" x="630.8" y="1132.9">+ registrationStatus: ResourceRegistrationStatus</text>
+      <text class="attribute" x="630.8" y="1148.9">+ resourceAdequacyFlag: YesNo</text>
+      <rect class="outline" x="620.8" y="705" width="309" height="453" rx="3"/>
+    </g>
+    <g class="class" data-name="ResourceLoadFollowingInst" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/ResourceLoadFollowingInst">
+      <rect class="box" x="345.3" y="1244" width="218" height="120" rx="3"/>
+      <path class="header" d="M345.3,1274 V1247 Q345.3,1244 348.3,1244 H560.3 Q563.3,1244 563.3,1247 V1274 Z"/>
+      <text class="name" x="454.3" y="1263.2" text-anchor="middle">ResourceLoadFollowingInst</text>
+      <line class="separator" x1="345.3" y1="1274" x2="563.3" y2="1274"/>
+      <text class="attribute" x="355.3" y="1290.9">+ calcLoadFollowingMW: Float</text>
+      <text class="attribute" x="355.3" y="1306.9">+ dispWindowHighLimt: Float</text>
+      <text class="attribute" x="355.3" y="1322.9">+ dispWindowLowLimt: Float</text>
+      <text class="attribute" x="355.3" y="1338.9">+ instructionID: String</text>
+      <text class="attribute" x="355.3" y="1354.9">+ intervalStartTime: DateTime</text>
+      <rect class="outline" x="345.3" y="1244" width="218" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="SchedulingCoordinator" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/SchedulingCoordinator">
+      <rect class="box" x="81.3" y="829" width="239" height="120" rx="3"/>
+      <path class="header" d="M81.3,859 V832 Q81.3,829 84.3,829 H317.3 Q320.3,829 320.3,832 V859 Z"/>
+      <text class="name" x="200.8" y="848.2" text-anchor="middle">SchedulingCoordinator</text>
+      <line class="separator" x1="81.3" y1="859" x2="320.3" y2="859"/>
+      <text class="attribute" x="91.3" y="875.9">+ creditFlag: YesNo</text>
+      <text class="attribute" x="91.3" y="891.9">+ creditStartEffectiveDate: DateTime</text>
+      <text class="attribute" x="91.3" y="907.9">+ lastModified: DateTime</text>
+      <text class="attribute" x="91.3" y="923.9">+ qualificationStatus: String</text>
+      <text class="attribute" x="91.3" y="939.9">+ scid: String</text>
+      <rect class="outline" x="81.3" y="829" width="239" height="120" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="643.3" y="485">+aggregateNode 0..*</text>
+    <text class="label" x="726" y="398" text-anchor="end">+pnode 0..*</text>
+    <text class="label" x="665.5" y="699.7" text-anchor="end">+registeredResource 0..*</text>
+    <text class="label" x="638.4" y="610.3">+aggregateNode 0..1</text>
+    <text class="label" x="576" y="507" text-anchor="end">+aggregateNode 0..*</text>
+    <text class="label" x="586" y="244">+rto 1</text>
+    <text class="label" x="360.7" y="540">+meteredSubSystem 1..*</text>
+    <text class="label" x="360.7" y="487">+mssAggregation 0..1</text>
+    <text class="label" x="436.3" y="316.8" text-anchor="end">+mssAggregation 0..*</text>
+    <text class="label" x="537.9" y="222.8" text-anchor="end">+rto 1</text>
+    <text class="label" x="350.7" y="678" text-anchor="end">+mssZone 0..*</text>
+    <text class="label" x="360.7" y="612">+meteredSubSystem 0..1</text>
+    <text class="label" x="857.6" y="698">+registeredResource 0..*</text>
+    <text class="label" x="283.4" y="106">+marketParticipant 0..1</text>
+    <text class="label" x="156" y="823" text-anchor="end">+schedulingCoordinator 0..*</text>
+    <text class="label" x="197.9" y="84" text-anchor="end">+marketParticipant 0..1</text>
+    <text class="label" x="780.3" y="677">+registeredResources 0..*</text>
+    <text class="label" x="780.3" y="420">+pnode 0..1</text>
+    <text class="label" x="716" y="308.8">+pnodes 0..*</text>
+    <text class="label" x="623.9" y="222.9">+rto 0..1</text>
+    <text class="label" x="505.7" y="1236.8" text-anchor="end">+resourceLoadFollowingInst 0..*</text>
+    <text class="label" x="616.6" y="1108.1" text-anchor="end">+registeredResource 0..1</text>
+  </g>
+</svg>

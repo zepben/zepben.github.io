@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="972" height="1176" viewBox="0 0 972 1176">
+  <title>DEROverview</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge association" data-source="DERCurveData" data-target="DERMonitorableParameter" d="M223.3,945 L223.3,879 L309,879 L309,685 L224.8,685 L224.8,598"/>
+    <path class="edge association" data-source="DERCurveData" data-target="DispatchSchedule" d="M165,945 L165,850"/>
+    <path class="edge association" data-source="EndDeviceGroup" data-target="DERFunction" d="M604.1,841 L595,957"/>
+    <path class="edge association" data-source="DERFunction" data-target="EndDeviceGroup" d="M579,957 L588,841"/>
+    <path class="edge association" data-source="EndDeviceGroup" data-target="DERGroupDispatch" d="M634.8,740 L634.8,653 L835,653 L835,624"/>
+    <path class="edge association" data-source="EndDeviceGroup" data-target="DERGroupForecast" d="M600,740 L600,624"/>
+    <path class="edge association" data-source="DispatchSchedule" data-target="DERMonitorableParameter" d="M165,714 L165,598"/>
+    <path class="edge association" data-source="EndDeviceGroup" data-target="DERMonitorableParameter" d="M565.3,740 L565.3,669 L284.5,669 L284.5,598"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="CurveStyle" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/CurveStyle">
+      <rect class="box" x="30" y="20" width="136" height="85" rx="3"/>
+      <path class="header" d="M30,63 V23 Q30,20 33,20 H163 Q166,20 166,23 V63 Z"/>
+      <text class="stereotype" x="98" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="98" y="52.2" text-anchor="middle">CurveStyle</text>
+      <line class="separator" x1="30" y1="63" x2="166" y2="63"/>
+      <text class="attribute" x="40" y="79.9">constantYValue</text>
+      <text class="attribute" x="40" y="95.9">straightLineYValues</text>
+      <rect class="outline" x="30" y="20" width="136" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="DERCurveData" data-uml-href="/cim100/TC57CIM/IEC61968/DER/DERCurveData">
+      <rect class="box" x="106.7" y="945" width="175" height="120" rx="3"/>
+      <path class="header" d="M106.7,975 V948 Q106.7,945 109.7,945 H278.7 Q281.7,945 281.7,948 V975 Z"/>
+      <text class="name" x="194.2" y="964.2" text-anchor="middle">DERCurveData</text>
+      <line class="separator" x1="106.7" y1="975" x2="281.7" y2="975"/>
+      <text class="attribute" x="116.7" y="991.9">+ intervalNumber: Integer</text>
+      <text class="attribute" x="116.7" y="1007.9">+ maxYValue: Float</text>
+      <text class="attribute" x="116.7" y="1023.9">+ minYValue: Float</text>
+      <text class="attribute" x="116.7" y="1039.9">+ nominalYValue: Float</text>
+      <text class="attribute" x="116.7" y="1055.9">+ timeStamp: DateTime</text>
+      <rect class="outline" x="106.7" y="945" width="175" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="DERFunction" data-uml-href="/cim100/TC57CIM/IEC61968/DER/DERFunction">
+      <rect class="box" x="449.8" y="957" width="260" height="184" rx="3"/>
+      <path class="header" d="M449.8,987 V960 Q449.8,957 452.8,957 H706.8 Q709.8,957 709.8,960 V987 Z"/>
+      <text class="name" x="579.8" y="976.2" text-anchor="middle">DERFunction</text>
+      <line class="separator" x1="449.8" y1="987" x2="709.8" y2="987"/>
+      <text class="attribute" x="459.8" y="1003.9">+ connectDisconnect: Boolean</text>
+      <text class="attribute" x="459.8" y="1019.9">+ frequencyWattCurveFunction: Boolean</text>
+      <text class="attribute" x="459.8" y="1035.9">+ maxRealPowerLimiting: Boolean</text>
+      <text class="attribute" x="459.8" y="1051.9">+ rampRateControl: Boolean</text>
+      <text class="attribute" x="459.8" y="1067.9">+ reactivePowerDispatch: Boolean</text>
+      <text class="attribute" x="459.8" y="1083.9">+ realPowerDispatch: Boolean</text>
+      <text class="attribute" x="459.8" y="1099.9">+ voltVarCurveFunction: Boolean</text>
+      <text class="attribute" x="459.8" y="1115.9">+ voltWattCurveFunction: Boolean</text>
+      <text class="attribute" x="459.8" y="1131.9">+ voltageRegulation: Boolean</text>
+      <rect class="outline" x="449.8" y="957" width="260" height="184" rx="3"/>
+    </g>
+    <g class="class" data-name="DERGroupDispatch" data-uml-href="/cim100/TC57CIM/IEC61968/DER/DERGroupDispatch">
+      <rect class="box" x="757" y="573" width="156" height="51" rx="3"/>
+      <rect class="header" x="757" y="573" width="156" height="51" rx="3"/>
+      <text class="parent" x="907" y="594" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="835" y="609.2" text-anchor="middle">DERGroupDispatch</text>
+      <rect class="outline" x="757" y="573" width="156" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="DERGroupForecast" data-uml-href="/cim100/TC57CIM/IEC61968/DER/DERGroupForecast">
+      <rect class="box" x="482.5" y="555" width="235" height="69" rx="3"/>
+      <path class="header" d="M482.5,598 V558 Q482.5,555 485.5,555 H714.5 Q717.5,555 717.5,558 V598 Z"/>
+      <text class="parent" x="711.5" y="572" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="600" y="587.2" text-anchor="middle">DERGroupForecast</text>
+      <line class="separator" x1="482.5" y1="598" x2="717.5" y2="598"/>
+      <text class="attribute" x="492.5" y="614.9">+ predictionCreationDate: DateTime</text>
+      <rect class="outline" x="482.5" y="555" width="235" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="DERMonitorableParameter" data-uml-href="/cim100/TC57CIM/IEC61968/DER/DERMonitorableParameter">
+      <rect class="box" x="105.3" y="462" width="239" height="136" rx="3"/>
+      <path class="header" d="M105.3,492 V465 Q105.3,462 108.3,462 H341.3 Q344.3,462 344.3,465 V492 Z"/>
+      <text class="name" x="224.8" y="481.2" text-anchor="middle">DERMonitorableParameter</text>
+      <line class="separator" x1="105.3" y1="492" x2="344.3" y2="492"/>
+      <text class="attribute" x="115.3" y="508.9">+ DERParameter: DERParameterKind</text>
+      <text class="attribute" x="115.3" y="524.9">+ flowDirection: FlowDirectionKind</text>
+      <text class="attribute" x="115.3" y="540.9">+ yMultiplier: UnitMultiplier</text>
+      <text class="attribute" x="115.3" y="556.9">+ yUnit: DERUnitSymbol</text>
+      <text class="attribute" x="115.3" y="572.9">+ yUnitInstalledMax: Float</text>
+      <text class="attribute" x="115.3" y="588.9">+ yUnitInstalledMin: Float</text>
+      <rect class="outline" x="105.3" y="462" width="239" height="136" rx="3"/>
+    </g>
+    <g class="class" data-name="DERParameterKind" data-uml-href="/cim100/TC57CIM/IEC61968/DER/DERParameterKind">
+      <rect class="box" x="364.3" y="20" width="213" height="245" rx="3"/>
+      <path class="header" d="M364.3,63 V23 Q364.3,20 367.3,20 H574.3 Q577.3,20 577.3,23 V63 Z"/>
+      <text class="stereotype" x="470.8" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="470.8" y="52.2" text-anchor="middle">DERParameterKind</text>
+      <line class="separator" x1="364.3" y1="63" x2="577.3" y2="63"/>
+      <text class="attribute" x="374.3" y="79.9">activePower</text>
+      <text class="attribute" x="374.3" y="95.9">apparentPower</text>
+      <text class="attribute" x="374.3" y="111.9">decreasingRampRate</text>
+      <text class="attribute" x="374.3" y="127.9">highFilterBiDirectionalRegulation</text>
+      <text class="attribute" x="374.3" y="143.9">highFilterDownRegulation</text>
+      <text class="attribute" x="374.3" y="159.9">highFilterUpRegulation</text>
+      <text class="attribute" x="374.3" y="175.9">increasingRampRate</text>
+      <text class="attribute" x="374.3" y="191.9">lowFilterBiDirectionalRegulation</text>
+      <text class="attribute" x="374.3" y="207.9">lowFilterDownRegulation</text>
+      <text class="attribute" x="374.3" y="223.9">lowFilterUpRegulation</text>
+      <text class="attribute" x="374.3" y="239.9">reactivePower</text>
+      <text class="attribute" x="374.3" y="255.9">voltage</text>
+      <rect class="outline" x="364.3" y="20" width="213" height="245" rx="3"/>
+    </g>
+    <g class="class" data-name="DERUnitSymbol" data-uml-href="/cim100/TC57CIM/IEC61968/DER/DERUnitSymbol">
+      <rect class="box" x="769.3" y="20" width="132" height="533" rx="3"/>
+      <path class="header" d="M769.3,63 V23 Q769.3,20 772.3,20 H898.3 Q901.3,20 901.3,23 V63 Z"/>
+      <text class="stereotype" x="835.3" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="835.3" y="52.2" text-anchor="middle">DERUnitSymbol</text>
+      <line class="separator" x1="769.3" y1="63" x2="901.3" y2="63"/>
+      <text class="attribute" x="779.3" y="79.9">A</text>
+      <text class="attribute" x="779.3" y="95.9">Ah</text>
+      <text class="attribute" x="779.3" y="111.9">As</text>
+      <text class="attribute" x="779.3" y="127.9">Btu</text>
+      <text class="attribute" x="779.3" y="143.9">Hz</text>
+      <text class="attribute" x="779.3" y="159.9">Q</text>
+      <text class="attribute" x="779.3" y="175.9">Qh</text>
+      <text class="attribute" x="779.3" y="191.9">V</text>
+      <text class="attribute" x="779.3" y="207.9">VA</text>
+      <text class="attribute" x="779.3" y="223.9">VAh</text>
+      <text class="attribute" x="779.3" y="239.9">VAr</text>
+      <text class="attribute" x="779.3" y="255.9">VArh</text>
+      <text class="attribute" x="779.3" y="271.9">VPerVA</text>
+      <text class="attribute" x="779.3" y="287.9">VPerVAr</text>
+      <text class="attribute" x="779.3" y="303.9">Vh</text>
+      <text class="attribute" x="779.3" y="319.9">Vs</text>
+      <text class="attribute" x="779.3" y="335.9">W</text>
+      <text class="attribute" x="779.3" y="351.9">WPerA</text>
+      <text class="attribute" x="779.3" y="367.9">WPers</text>
+      <text class="attribute" x="779.3" y="383.9">Wh</text>
+      <text class="attribute" x="779.3" y="399.9">deg</text>
+      <text class="attribute" x="779.3" y="415.9">degC</text>
+      <text class="attribute" x="779.3" y="431.9">h</text>
+      <text class="attribute" x="779.3" y="447.9">min</text>
+      <text class="attribute" x="779.3" y="463.9">ohm</text>
+      <text class="attribute" x="779.3" y="479.9">ohmPerm</text>
+      <text class="attribute" x="779.3" y="495.9">ohmm</text>
+      <text class="attribute" x="779.3" y="511.9">onePerHz</text>
+      <text class="attribute" x="779.3" y="527.9">s</text>
+      <text class="attribute" x="779.3" y="543.9">therm</text>
+      <rect class="outline" x="769.3" y="20" width="132" height="533" rx="3"/>
+    </g>
+    <g class="class" data-name="DispatchSchedule" data-uml-href="/cim100/TC57CIM/IEC61968/DER/DispatchSchedule">
+      <rect class="box" x="47" y="714" width="236" height="136" rx="3"/>
+      <path class="header" d="M47,744 V717 Q47,714 50,714 H280 Q283,714 283,717 V744 Z"/>
+      <text class="name" x="165" y="733.2" text-anchor="middle">DispatchSchedule</text>
+      <line class="separator" x1="47" y1="744" x2="283" y2="744"/>
+      <text class="attribute" x="57" y="760.9">+ confidence: PerCent</text>
+      <text class="attribute" x="57" y="776.9">+ curveStyleKind: CurveStyle</text>
+      <text class="attribute" x="57" y="792.9">+ numberOfIntervals: Integer</text>
+      <text class="attribute" x="57" y="808.9">+ startTime: DateTime</text>
+      <text class="attribute" x="57" y="824.9">+ timeIntervalDuration: Integer</text>
+      <text class="attribute" x="57" y="840.9">+ timeIntervalUnit: TimeIntervalKind</text>
+      <rect class="outline" x="47" y="714" width="236" height="136" rx="3"/>
+    </g>
+    <g class="class" data-name="EndDeviceGroup" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/EndDeviceGroup">
+      <rect class="box" x="530.5" y="740" width="139" height="101" rx="3"/>
+      <path class="header" d="M530.5,783 V743 Q530.5,740 533.5,740 H666.5 Q669.5,740 669.5,743 V783 Z"/>
+      <text class="parent" x="663.5" y="757" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="600" y="772.2" text-anchor="middle">EndDeviceGroup</text>
+      <line class="separator" x1="530.5" y1="783" x2="669.5" y2="783"/>
+      <text class="attribute" x="540.5" y="799.9">+ status: Status</text>
+      <text class="attribute" x="540.5" y="815.9">+ type: String</text>
+      <text class="attribute" x="540.5" y="831.9">+ version: Version</text>
+      <rect class="outline" x="530.5" y="740" width="139" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="FlowDirectionKind" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/FlowDirectionKind">
+      <rect class="box" x="597.3" y="20" width="152" height="389" rx="3"/>
+      <path class="header" d="M597.3,63 V23 Q597.3,20 600.3,20 H746.3 Q749.3,20 749.3,23 V63 Z"/>
+      <text class="stereotype" x="673.3" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="673.3" y="52.2" text-anchor="middle">FlowDirectionKind</text>
+      <line class="separator" x1="597.3" y1="63" x2="749.3" y2="63"/>
+      <text class="attribute" x="607.3" y="79.9">forward</text>
+      <text class="attribute" x="607.3" y="95.9">lagging</text>
+      <text class="attribute" x="607.3" y="111.9">leading</text>
+      <text class="attribute" x="607.3" y="127.9">net</text>
+      <text class="attribute" x="607.3" y="143.9">none</text>
+      <text class="attribute" x="607.3" y="159.9">q1minusQ4</text>
+      <text class="attribute" x="607.3" y="175.9">q1plusQ2</text>
+      <text class="attribute" x="607.3" y="191.9">q1plusQ3</text>
+      <text class="attribute" x="607.3" y="207.9">q1plusQ4</text>
+      <text class="attribute" x="607.3" y="223.9">q2minusQ3</text>
+      <text class="attribute" x="607.3" y="239.9">q2plusQ3</text>
+      <text class="attribute" x="607.3" y="255.9">q2plusQ4</text>
+      <text class="attribute" x="607.3" y="271.9">q3minusQ2</text>
+      <text class="attribute" x="607.3" y="287.9">q3plusQ4</text>
+      <text class="attribute" x="607.3" y="303.9">quadrant1</text>
+      <text class="attribute" x="607.3" y="319.9">quadrant2</text>
+      <text class="attribute" x="607.3" y="335.9">quadrant3</text>
+      <text class="attribute" x="607.3" y="351.9">quadrant4</text>
+      <text class="attribute" x="607.3" y="367.9">reverse</text>
+      <text class="attribute" x="607.3" y="383.9">total</text>
+      <text class="attribute" x="607.3" y="399.9">totalByPhase</text>
+      <rect class="outline" x="597.3" y="20" width="152" height="389" rx="3"/>
+    </g>
+    <g class="class" data-name="TimeIntervalKind" data-uml-href="/cim100/TC57CIM/IEC61968/DER/TimeIntervalKind">
+      <rect class="box" x="186" y="20" width="144" height="149" rx="3"/>
+      <path class="header" d="M186,63 V23 Q186,20 189,20 H327 Q330,20 330,23 V63 Z"/>
+      <text class="stereotype" x="258" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="258" y="52.2" text-anchor="middle">TimeIntervalKind</text>
+      <line class="separator" x1="186" y1="63" x2="330" y2="63"/>
+      <text class="attribute" x="196" y="79.9">D</text>
+      <text class="attribute" x="196" y="95.9">M</text>
+      <text class="attribute" x="196" y="111.9">Y</text>
+      <text class="attribute" x="196" y="127.9">h</text>
+      <text class="attribute" x="196" y="143.9">m</text>
+      <text class="attribute" x="196" y="159.9">s</text>
+      <rect class="outline" x="186" y="20" width="144" height="149" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="228.3" y="917">+derCurveData 0..1</text>
+    <text class="label" x="229.8" y="633">+derMonitorableParameter 1</text>
+    <text class="label" x="160" y="939" text-anchor="end">+derCurveData 0..*</text>
+    <text class="label" x="170" y="864">+dispatchSchedule 0..1</text>
+    <text class="label" x="606.8" y="854.2">+endDeviceGroup 0..*</text>
+    <text class="label" x="599.4" y="949.3">+derFunction 0..1</text>
+    <text class="label" x="576.2" y="950.8" text-anchor="end">+derFunction 0..*</text>
+    <text class="label" x="583.6" y="855.7" text-anchor="end">+endDeviceGroup 0..1</text>
+    <text class="label" x="639.8" y="691">+endDeviceGroup 0..*</text>
+    <text class="label" x="840" y="638">+derGroupDispatch 0..*</text>
+    <text class="label" x="605" y="712">+endDeviceGroup 1..*</text>
+    <text class="label" x="605" y="638">+derGroupForecast 1..*</text>
+    <text class="label" x="170" y="707">+dispatchSchedule 0..*</text>
+    <text class="label" x="160" y="611" text-anchor="end">+derMonitorableParameter 1</text>
+    <text class="label" x="560.3" y="734" text-anchor="end">+endDeviceGroup 0..*</text>
+    <text class="label" x="289.5" y="654">+derMonitorableParameter 0..*</text>
+  </g>
+</svg>

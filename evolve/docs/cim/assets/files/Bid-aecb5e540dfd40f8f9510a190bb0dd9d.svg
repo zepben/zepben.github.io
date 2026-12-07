@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1926" height="2633" viewBox="0 0 1926 2633">
+  <title>Bid</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="GeneratingBid" data-target="ResourceBid" d="M1009.8,1732 L1009.8,1647 L955.5,1647 L955.5,1593" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="InterTieBid" data-target="ResourceBid" d="M955.5,2113 L955.5,1647"/>
+    <path class="edge generalisation" data-source="LoadBid" data-target="ResourceBid" d="M776.8,1849 L776.8,1806 L955.5,1806"/>
+    <path class="edge generalisation" data-source="ResourceBid" data-target="Bid" d="M920.7,1313 L920.7,279" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="SchedulingCoordinator" data-target="MarketParticipant" d="M1668.4,2346 L1668.4,71" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="TransactionBid" data-target="Bid" d="M540.8,2367 L540.8,2303 L1657.4,2303 L1657.4,322 L920.7,322"/>
+    <path class="edge association" data-source="Bid" data-target="MarketParticipant" d="M981,207.2 L1592.9,63.3"/>
+    <path class="edge association" data-source="ProductBid" data-target="Bid" d="M671.8,902 L874.1,279"/>
+    <path class="edge association" data-source="BidError" data-target="MarketProduct" d="M223.3,1700 L223.3,774"/>
+    <path class="edge association" data-source="BidError" data-target="ResourceBid" d="M284.3,1700 L284.3,1636 L885.8,1636 L885.8,1593"/>
+    <path class="edge association" data-source="BidPriceSchedule" data-target="BidPriceCurve" d="M320.3,1081 L320.3,974"/>
+    <path class="edge association" data-source="BidPriceSchedule" data-target="ProductBid" d="M427.6,1081 L624.3,953"/>
+    <path class="edge association" data-source="BidSelfSched" data-target="ProductBid" d="M680.3,1060 L680.3,953"/>
+    <path class="edge association" data-source="GeneratingBid" data-target="BidSet" d="M1216.2,1732 L1216.2,1647 L1573.4,1647 L1573.4,399"/>
+    <path class="edge association" data-source="EnergyProfile" data-target="EnergyTransaction" d="M245,2562 L245,2325"/>
+    <path class="edge association" data-source="EnergyProfile" data-target="TransactionBid" d="M284.3,2562 L284.3,2498 L489.6,2498 L489.6,2455"/>
+    <path class="edge association" data-source="GeneratingBid" data-target="NotificationTimeCurve" d="M1051.1,1732 L1051.1,399"/>
+    <path class="edge association" data-source="GeneratingBid" data-target="RegisteredGenerator" d="M1133.6,1732 L1133.6,1627 L1318.9,1627 L1318.9,1584"/>
+    <path class="edge association" data-source="GeneratingBid" data-target="StartUpCostCurve" d="M1092.4,1732 L1092.4,1647 L1113.7,1647 L1113.7,507"/>
+    <path class="edge association" data-source="GeneratingBid" data-target="StartUpTimeCurve" d="M1174.9,1732 L1174.9,1637 L1533.4,1637 L1533.4,571 L1426.4,571 L1426.4,507"/>
+    <path class="edge association" data-source="InterTieBid" data-target="RegisteredInterTie" d="M1013.8,2113 L1013.8,2070 L1493.2,2070 L1493.2,2027"/>
+    <path class="edge association" data-source="LoadReductionPriceCurve" data-target="LoadBid" d="M729.2,2226 L729.2,2113"/>
+    <path class="edge association" data-source="LoadBid" data-target="RegisteredLoad" d="M681.5,1849 L681.5,1763"/>
+    <path class="edge association" data-source="MarketFactors" data-target="Market" d="M120,2399 L120,582"/>
+    <path class="edge association" data-source="MarketProduct" data-target="Market" d="M248.9,689 L199.5,582"/>
+    <path class="edge association" data-source="SchedulingCoordinator" data-target="MarketParticipant" d="M1748.1,2346 L1748.1,2303 L1706.2,2303 L1706.2,71"/>
+    <path class="edge association" data-source="ProductBid" data-target="MarketProduct" d="M613,902.4 L354.2,774"/>
+    <path class="edge association" data-source="TransactionBid" data-target="Pnode" d="M489.6,2367 L489.6,2303 L482.7,2303 L482.7,2239"/>
+    <path class="edge association" data-source="TransactionBid" data-target="Pnode" d="M438.3,2367 L438.3,2239"/>
+    <path class="edge association" data-source="RegisteredGenerator" data-target="StartUpCostCurve" d="M1262.4,635 L1262.4,571 L1163.4,571 L1163.4,507"/>
+    <path class="edge association" data-source="RegisteredGenerator" data-target="StartUpTimeCurve" d="M1375.4,635 L1375.4,507"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Bid" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/Bid">
+      <rect class="box" x="800" y="178" width="181" height="101" rx="3"/>
+      <path class="header" d="M800,221 V181 Q800,178 803,178 H978 Q981,178 981,181 V221 Z"/>
+      <text class="parent" x="975" y="195" text-anchor="end">Document</text>
+      <text class="name" x="890.5" y="210.2" text-anchor="middle">Bid</text>
+      <line class="separator" x1="800" y1="221" x2="981" y2="221"/>
+      <text class="attribute" x="810" y="237.9">+ marketType: MarketType</text>
+      <text class="attribute" x="810" y="253.9">+ startTime: DateTime</text>
+      <text class="attribute" x="810" y="269.9">+ stopTime: DateTime</text>
+      <rect class="outline" x="800" y="178" width="181" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="BidError" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/BidError">
+      <rect class="box" x="162.3" y="1700" width="183" height="181" rx="3"/>
+      <path class="header" d="M162.3,1743 V1703 Q162.3,1700 165.3,1700 H342.3 Q345.3,1700 345.3,1703 V1743 Z"/>
+      <text class="parent" x="339.3" y="1717" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="253.8" y="1732.2" text-anchor="middle">BidError</text>
+      <line class="separator" x1="162.3" y1="1743" x2="345.3" y2="1743"/>
+      <text class="attribute" x="172.3" y="1759.9">+ componentType: String</text>
+      <text class="attribute" x="172.3" y="1775.9">+ endTime: DateTime</text>
+      <text class="attribute" x="172.3" y="1791.9">+ errMessage: String</text>
+      <text class="attribute" x="172.3" y="1807.9">+ errPriority: Integer</text>
+      <text class="attribute" x="172.3" y="1823.9">+ logTimeStamp: DateTime</text>
+      <text class="attribute" x="172.3" y="1839.9">+ msgLevel: Integer</text>
+      <text class="attribute" x="172.3" y="1855.9">+ ruleID: Integer</text>
+      <text class="attribute" x="172.3" y="1871.9">+ startTime: DateTime</text>
+      <rect class="outline" x="162.3" y="1700" width="183" height="181" rx="3"/>
+    </g>
+    <g class="class" data-name="BidPriceCurve" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/BidPriceCurve">
+      <rect class="box" x="259.8" y="923" width="121" height="51" rx="3"/>
+      <rect class="header" x="259.8" y="923" width="121" height="51" rx="3"/>
+      <text class="parent" x="374.8" y="944" text-anchor="end">Curve</text>
+      <text class="name" x="320.3" y="959.2" text-anchor="middle">BidPriceCurve</text>
+      <rect class="outline" x="259.8" y="923" width="121" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="BidPriceSchedule" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/BidPriceSchedule">
+      <rect class="box" x="236.3" y="1081" width="252" height="85" rx="3"/>
+      <path class="header" d="M236.3,1124 V1084 Q236.3,1081 239.3,1081 H485.3 Q488.3,1081 488.3,1084 V1124 Z"/>
+      <text class="parent" x="482.3" y="1098" text-anchor="end">RegularIntervalSchedule</text>
+      <text class="name" x="362.3" y="1113.2" text-anchor="middle">BidPriceSchedule</text>
+      <line class="separator" x1="236.3" y1="1124" x2="488.3" y2="1124"/>
+      <text class="attribute" x="246.3" y="1140.9">+ bidType: BidMitigationType</text>
+      <text class="attribute" x="246.3" y="1156.9">+ mitigationStatus: BidMitigationStatus</text>
+      <rect class="outline" x="236.3" y="1081" width="252" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="BidSelfSched" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/BidSelfSched">
+      <rect class="box" x="531.3" y="1060" width="298" height="213" rx="3"/>
+      <path class="header" d="M531.3,1103 V1063 Q531.3,1060 534.3,1060 H826.3 Q829.3,1060 829.3,1063 V1103 Z"/>
+      <text class="parent" x="823.3" y="1077" text-anchor="end">RegularIntervalSchedule</text>
+      <text class="name" x="680.3" y="1092.2" text-anchor="middle">BidSelfSched</text>
+      <line class="separator" x1="531.3" y1="1103" x2="829.3" y2="1103"/>
+      <text class="attribute" x="541.3" y="1119.9">+ balancingFlag: YesNo</text>
+      <text class="attribute" x="541.3" y="1135.9">+ bidType: BidTypeRMR</text>
+      <text class="attribute" x="541.3" y="1151.9">+ priorityFlag: YesNo</text>
+      <text class="attribute" x="541.3" y="1167.9">+ pumpSelfSchedMw: Float</text>
+      <text class="attribute" x="541.3" y="1183.9">+ referenceType: SelfSchedReferenceType</text>
+      <text class="attribute" x="541.3" y="1199.9">+ selfSchedMw: Float</text>
+      <text class="attribute" x="541.3" y="1215.9">+ selfSchedSptResource: String</text>
+      <text class="attribute" x="541.3" y="1231.9">+ selfSchedType: MarketProductSelfSchedType</text>
+      <text class="attribute" x="541.3" y="1247.9">+ updateType: MQSCHGType</text>
+      <text class="attribute" x="541.3" y="1263.9">+ wheelingTransactionReference: String</text>
+      <rect class="outline" x="531.3" y="1060" width="298" height="213" rx="3"/>
+    </g>
+    <g class="class" data-name="BidSet" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/BidSet">
+      <rect class="box" x="1522.9" y="348" width="101" height="51" rx="3"/>
+      <rect class="header" x="1522.9" y="348" width="101" height="51" rx="3"/>
+      <text class="parent" x="1617.9" y="369" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1573.4" y="384.2" text-anchor="middle">BidSet</text>
+      <rect class="outline" x="1522.9" y="348" width="101" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyProfile" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/EnergyProfile">
+      <rect class="box" x="205.7" y="2562" width="118" height="51" rx="3"/>
+      <rect class="header" x="205.7" y="2562" width="118" height="51" rx="3"/>
+      <text class="parent" x="317.7" y="2583" text-anchor="end">Profile</text>
+      <text class="name" x="264.7" y="2598.2" text-anchor="middle">EnergyProfile</text>
+      <rect class="outline" x="205.7" y="2562" width="118" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyTransaction" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/EnergyTransaction">
+      <rect class="box" x="140.5" y="2128" width="209" height="197" rx="3"/>
+      <path class="header" d="M140.5,2171 V2131 Q140.5,2128 143.5,2128 H346.5 Q349.5,2128 349.5,2131 V2171 Z"/>
+      <text class="parent" x="343.5" y="2145" text-anchor="end">Document</text>
+      <text class="name" x="245" y="2160.2" text-anchor="middle">EnergyTransaction</text>
+      <line class="separator" x1="140.5" y1="2171" x2="349.5" y2="2171"/>
+      <text class="attribute" x="150.5" y="2187.9">+ capacityBacked: Boolean</text>
+      <text class="attribute" x="150.5" y="2203.9">+ congestChargeMax: Money</text>
+      <text class="attribute" x="150.5" y="2219.9">+ deliveryPointP: ActivePower</text>
+      <text class="attribute" x="150.5" y="2235.9">+ energyMin: ActivePower</text>
+      <text class="attribute" x="150.5" y="2251.9">+ firmInterchangeFlag: Boolean</text>
+      <text class="attribute" x="150.5" y="2267.9">+ payCongestion: Boolean</text>
+      <text class="attribute" x="150.5" y="2283.9">+ reason: String</text>
+      <text class="attribute" x="150.5" y="2299.9">+ receiptPointP: ActivePower</text>
+      <text class="attribute" x="150.5" y="2315.9">+ state: EnergyTransactionType</text>
+      <rect class="outline" x="140.5" y="2128" width="209" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="GeneratingBid" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/GeneratingBid">
+      <rect class="box" x="968.5" y="1732" width="289" height="312" rx="3"/>
+      <path class="header" d="M968.5,1762 V1735 Q968.5,1732 971.5,1732 H1254.5 Q1257.5,1732 1257.5,1735 V1762 Z"/>
+      <text class="name" x="1113" y="1751.2" text-anchor="middle">GeneratingBid</text>
+      <line class="separator" x1="968.5" y1="1762" x2="1257.5" y2="1762"/>
+      <text class="attribute" x="978.5" y="1778.9">+ combinedCycleUnitOffer: String</text>
+      <text class="attribute" x="978.5" y="1794.9">+ downTimeMax: Float</text>
+      <text class="attribute" x="978.5" y="1810.9">+ installedCapacity: Float</text>
+      <text class="attribute" x="978.5" y="1826.9">+ lowerRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="978.5" y="1842.9">+ maxEmergencyMW: ActivePower</text>
+      <text class="attribute" x="978.5" y="1858.9">+ maximumEconomicMW: Float</text>
+      <text class="attribute" x="978.5" y="1874.9">+ minEmergencyMW: ActivePower</text>
+      <text class="attribute" x="978.5" y="1890.9">+ minimumEconomicMW: Float</text>
+      <text class="attribute" x="978.5" y="1906.9">+ noLoadCost: Float</text>
+      <text class="attribute" x="978.5" y="1922.9">+ notificationTime: Float</text>
+      <text class="attribute" x="978.5" y="1938.9">+ operatingMode: String</text>
+      <text class="attribute" x="978.5" y="1954.9">+ raiseRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="978.5" y="1970.9">+ rampCurveType: Integer</text>
+      <text class="attribute" x="978.5" y="1986.9">+ startUpRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="978.5" y="2002.9">+ startUpType: Integer</text>
+      <text class="attribute" x="978.5" y="2018.9">+ startupCost: Float</text>
+      <text class="attribute" x="978.5" y="2034.9">+ upTimeMax: Float</text>
+      <rect class="outline" x="968.5" y="1732" width="289" height="312" rx="3"/>
+    </g>
+    <g class="class" data-name="InterTieBid" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/InterTieBid">
+      <rect class="box" x="897.2" y="2113" width="175" height="56" rx="3"/>
+      <path class="header" d="M897.2,2143 V2116 Q897.2,2113 900.2,2113 H1069.2 Q1072.2,2113 1072.2,2116 V2143 Z"/>
+      <text class="name" x="984.7" y="2132.2" text-anchor="middle">InterTieBid</text>
+      <line class="separator" x1="897.2" y1="2143" x2="1072.2" y2="2143"/>
+      <text class="attribute" x="907.2" y="2159.9">+ minHourlyBlock: Integer</text>
+      <rect class="outline" x="897.2" y="2113" width="175" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="LoadBid" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/LoadBid">
+      <rect class="box" x="586.2" y="1849" width="286" height="264" rx="3"/>
+      <path class="header" d="M586.2,1879 V1852 Q586.2,1849 589.2,1849 H869.2 Q872.2,1849 872.2,1852 V1879 Z"/>
+      <text class="name" x="729.2" y="1868.2" text-anchor="middle">LoadBid</text>
+      <line class="separator" x1="586.2" y1="1879" x2="872.2" y2="1879"/>
+      <text class="attribute" x="596.2" y="1895.9">+ dropRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="596.2" y="1911.9">+ loadRedInitiationCost: Money</text>
+      <text class="attribute" x="596.2" y="1927.9">+ loadRedInitiationTime: Float</text>
+      <text class="attribute" x="596.2" y="1943.9">+ marketDate: DateTime</text>
+      <text class="attribute" x="596.2" y="1959.9">+ meteredValue: Boolean</text>
+      <text class="attribute" x="596.2" y="1975.9">+ minLoad: ActivePower</text>
+      <text class="attribute" x="596.2" y="1991.9">+ minLoadReduction: ActivePower</text>
+      <text class="attribute" x="596.2" y="2007.9">+ minLoadReductionCost: Money</text>
+      <text class="attribute" x="596.2" y="2023.9">+ minLoadReductionInterval: Float</text>
+      <text class="attribute" x="596.2" y="2039.9">+ minTimeBetLoadRed: Float</text>
+      <text class="attribute" x="596.2" y="2055.9">+ pickUpRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="596.2" y="2071.9">+ priceSetting: Boolean</text>
+      <text class="attribute" x="596.2" y="2087.9">+ reqNoticeTime: Float</text>
+      <text class="attribute" x="596.2" y="2103.9">+ shutdownCost: Money</text>
+      <rect class="outline" x="586.2" y="1849" width="286" height="264" rx="3"/>
+    </g>
+    <g class="class" data-name="LoadReductionPriceCurve" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/LoadReductionPriceCurve">
+      <rect class="box" x="626.7" y="2226" width="205" height="51" rx="3"/>
+      <rect class="header" x="626.7" y="2226" width="205" height="51" rx="3"/>
+      <text class="parent" x="825.7" y="2247" text-anchor="end">Curve</text>
+      <text class="name" x="729.2" y="2262.2" text-anchor="middle">LoadReductionPriceCurve</text>
+      <rect class="outline" x="626.7" y="2226" width="205" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="Market" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketPlan/Market">
+      <rect class="box" x="59.3" y="369" width="182" height="213" rx="3"/>
+      <path class="header" d="M59.3,412 V372 Q59.3,369 62.3,369 H238.3 Q241.3,369 241.3,372 V412 Z"/>
+      <text class="parent" x="235.3" y="386" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="150.3" y="401.2" text-anchor="middle">Market</text>
+      <line class="separator" x1="59.3" y1="412" x2="241.3" y2="412"/>
+      <text class="attribute" x="69.3" y="428.9">+ actualEnd: DateTime</text>
+      <text class="attribute" x="69.3" y="444.9">+ actualStart: DateTime</text>
+      <text class="attribute" x="69.3" y="460.9">+ dst: Boolean</text>
+      <text class="attribute" x="69.3" y="476.9">+ end: DateTime</text>
+      <text class="attribute" x="69.3" y="492.9">+ localTimeZone: String</text>
+      <text class="attribute" x="69.3" y="508.9">+ start: DateTime</text>
+      <text class="attribute" x="69.3" y="524.9">+ status: String</text>
+      <text class="attribute" x="69.3" y="540.9">+ timeIntervalLength: Float</text>
+      <text class="attribute" x="69.3" y="556.9">+ tradingDay: DateTime</text>
+      <text class="attribute" x="69.3" y="572.9">+ tradingPeriod: String</text>
+      <rect class="outline" x="59.3" y="369" width="182" height="213" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketFactors" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketPlan/MarketFactors">
+      <rect class="box" x="20" y="2399" width="200" height="85" rx="3"/>
+      <path class="header" d="M20,2442 V2402 Q20,2399 23,2399 H217 Q220,2399 220,2402 V2442 Z"/>
+      <text class="parent" x="214" y="2416" text-anchor="end">Document</text>
+      <text class="name" x="120" y="2431.2" text-anchor="middle">MarketFactors</text>
+      <line class="separator" x1="20" y1="2442" x2="220" y2="2442"/>
+      <text class="attribute" x="30" y="2458.9">+ intervalEndTime: DateTime</text>
+      <text class="attribute" x="30" y="2474.9">+ intervalStartTime: DateTime</text>
+      <rect class="outline" x="20" y="2399" width="200" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketParticipant" data-uml-href="/cim100/TC57CIM/IEC62325/MarketCommon/MarketParticipant">
+      <rect class="box" x="1592.9" y="20" width="151" height="51" rx="3"/>
+      <rect class="header" x="1592.9" y="20" width="151" height="51" rx="3"/>
+      <text class="parent" x="1737.9" y="41" text-anchor="end">Organisation</text>
+      <text class="name" x="1668.4" y="56.2" text-anchor="middle">MarketParticipant</text>
+      <rect class="outline" x="1592.9" y="20" width="151" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketProduct" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketPlan/MarketProduct">
+      <rect class="box" x="133" y="689" width="271" height="85" rx="3"/>
+      <path class="header" d="M133,732 V692 Q133,689 136,689 H401 Q404,689 404,692 V732 Z"/>
+      <text class="parent" x="398" y="706" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="268.5" y="721.2" text-anchor="middle">MarketProduct</text>
+      <line class="separator" x1="133" y1="732" x2="404" y2="732"/>
+      <text class="attribute" x="143" y="748.9">+ marketProductType: MarketProductType</text>
+      <text class="attribute" x="143" y="764.9">+ rampInterval: Float</text>
+      <rect class="outline" x="133" y="689" width="271" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="NotificationTimeCurve" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/NotificationTimeCurve">
+      <rect class="box" x="960.6" y="348" width="181" height="51" rx="3"/>
+      <rect class="header" x="960.6" y="348" width="181" height="51" rx="3"/>
+      <text class="parent" x="1135.6" y="369" text-anchor="end">Curve</text>
+      <text class="name" x="1051.1" y="384.2" text-anchor="middle">NotificationTimeCurve</text>
+      <rect class="outline" x="960.6" y="348" width="181" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="Pnode" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/Pnode">
+      <rect class="box" x="394" y="2170" width="133" height="69" rx="3"/>
+      <path class="header" d="M394,2213 V2173 Q394,2170 397,2170 H524 Q527,2170 527,2173 V2213 Z"/>
+      <text class="parent" x="521" y="2187" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="460.5" y="2202.2" text-anchor="middle">Pnode</text>
+      <line class="separator" x1="394" y1="2213" x2="527" y2="2213"/>
+      <text class="attribute" x="404" y="2229.9">+ isPublic: Boolean</text>
+      <rect class="outline" x="394" y="2170" width="133" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ProductBid" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/ProductBid">
+      <rect class="box" x="613" y="902" width="101" height="51" rx="3"/>
+      <rect class="header" x="613" y="902" width="101" height="51" rx="3"/>
+      <text class="parent" x="708" y="923" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="663.5" y="938.2" text-anchor="middle">ProductBid</text>
+      <rect class="outline" x="613" y="902" width="101" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="RegisteredGenerator" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/RegisteredGenerator">
+      <rect class="box" x="1149.4" y="635" width="339" height="949" rx="3"/>
+      <path class="header" d="M1149.4,678 V638 Q1149.4,635 1152.4,635 H1485.4 Q1488.4,635 1488.4,638 V678 Z"/>
+      <text class="parent" x="1482.4" y="652" text-anchor="end">RegisteredResource</text>
+      <text class="name" x="1318.9" y="667.2" text-anchor="middle">RegisteredGenerator</text>
+      <line class="separator" x1="1149.4" y1="678" x2="1488.4" y2="678"/>
+      <text class="attribute" x="1159.4" y="694.9">+ RMNRFlag: YesNo</text>
+      <text class="attribute" x="1159.4" y="710.9">+ RMRFlag: FlagTypeRMR</text>
+      <text class="attribute" x="1159.4" y="726.9">+ RMRManualIndicator: YesNo</text>
+      <text class="attribute" x="1159.4" y="742.9">+ RMTFlag: YesNo</text>
+      <text class="attribute" x="1159.4" y="758.9">+ capacityFactor: PerCent</text>
+      <text class="attribute" x="1159.4" y="774.9">+ coldStartTime: Float</text>
+      <text class="attribute" x="1159.4" y="790.9">+ combinedCycleOperatingMode: String</text>
+      <text class="attribute" x="1159.4" y="806.9">+ commericialOperationDate: DateTime</text>
+      <text class="attribute" x="1159.4" y="822.9">+ constrainedOutputFlag: YesNo</text>
+      <text class="attribute" x="1159.4" y="838.9">+ energyDownRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="1159.4" y="854.9">+ energyUpRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="1159.4" y="870.9">+ extremeLongStart: YesNo</text>
+      <text class="attribute" x="1159.4" y="886.9">+ fuelSource: FuelSource</text>
+      <text class="attribute" x="1159.4" y="902.9">+ highControlLimit: ActivePower</text>
+      <text class="attribute" x="1159.4" y="918.9">+ hotIntTime: Float</text>
+      <text class="attribute" x="1159.4" y="934.9">+ hotStartTime: Float</text>
+      <text class="attribute" x="1159.4" y="950.9">+ intColdTime: Float</text>
+      <text class="attribute" x="1159.4" y="966.9">+ intStartTime: Float</text>
+      <text class="attribute" x="1159.4" y="982.9">+ loadFollowingDownMSS: YesNo</text>
+      <text class="attribute" x="1159.4" y="998.9">+ loadFollowingUpMSS: YesNo</text>
+      <text class="attribute" x="1159.4" y="1014.9">+ lowControlLImit: ActivePower</text>
+      <text class="attribute" x="1159.4" y="1030.9">+ maxDependableCap: ActivePower</text>
+      <text class="attribute" x="1159.4" y="1046.9">+ maxMinLoadCost: CostRate</text>
+      <text class="attribute" x="1159.4" y="1062.9">+ maxPumpingLevel: ActivePower</text>
+      <text class="attribute" x="1159.4" y="1078.9">+ maxShutdownTime: DateTime</text>
+      <text class="attribute" x="1159.4" y="1094.9">+ maxStartUpsPerDay: Integer</text>
+      <text class="attribute" x="1159.4" y="1110.9">+ maxWeeklyEnergy: Float</text>
+      <text class="attribute" x="1159.4" y="1126.9">+ maxWeeklyStarts: Integer</text>
+      <text class="attribute" x="1159.4" y="1142.9">+ maximumAllowableSpinningReserve: ActivePower</text>
+      <text class="attribute" x="1159.4" y="1158.9">+ maximumOperatingLimit: ActivePower</text>
+      <text class="attribute" x="1159.4" y="1174.9">+ minLoadCost: CostRate</text>
+      <text class="attribute" x="1159.4" y="1190.9">+ minimumLoadCostBasis: CostBasis</text>
+      <text class="attribute" x="1159.4" y="1206.9">+ minimumLoadFuelCost: CostPerHeatUnit</text>
+      <text class="attribute" x="1159.4" y="1222.9">+ minimumOperatingLimit: ActivePower</text>
+      <text class="attribute" x="1159.4" y="1238.9">+ mustOfferRA: YesNo</text>
+      <text class="attribute" x="1159.4" y="1254.9">+ nameplateCapacity: ActivePower</text>
+      <text class="attribute" x="1159.4" y="1270.9">+ operatingMaintenanceCost: CostPerEnergyUnit</text>
+      <text class="attribute" x="1159.4" y="1286.9">+ pumpMinDownTime: Float</text>
+      <text class="attribute" x="1159.4" y="1302.9">+ pumpMinUpTime: Float</text>
+      <text class="attribute" x="1159.4" y="1318.9">+ pumpShutdownCost: Float</text>
+      <text class="attribute" x="1159.4" y="1334.9">+ pumpShutdownTime: Integer</text>
+      <text class="attribute" x="1159.4" y="1350.9">+ pumpingCost: CostRate</text>
+      <text class="attribute" x="1159.4" y="1366.9">+ pumpingFactor: Float</text>
+      <text class="attribute" x="1159.4" y="1382.9">+ quickStartFlag: YesNo</text>
+      <text class="attribute" x="1159.4" y="1398.9">+ rampCurveType: RampCurveType</text>
+      <text class="attribute" x="1159.4" y="1414.9">+ regulationDownRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="1159.4" y="1430.9">+ regulationFlag: UnitRegulationKind</text>
+      <text class="attribute" x="1159.4" y="1446.9">+ regulationUpRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="1159.4" y="1462.9">+ resourceSubType: String</text>
+      <text class="attribute" x="1159.4" y="1478.9">+ riverSystem: String</text>
+      <text class="attribute" x="1159.4" y="1494.9">+ spinRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="1159.4" y="1510.9">+ startUpCostBasis: CostBasis</text>
+      <text class="attribute" x="1159.4" y="1526.9">+ syncCondCapable: YesNo</text>
+      <text class="attribute" x="1159.4" y="1542.9">+ unitType: UnitType</text>
+      <text class="attribute" x="1159.4" y="1558.9">+ useLimitFlag: YesNo</text>
+      <text class="attribute" x="1159.4" y="1574.9">+ variableEnergyResource: YesNo</text>
+      <rect class="outline" x="1149.4" y="635" width="339" height="949" rx="3"/>
+    </g>
+    <g class="class" data-name="RegisteredInterTie" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/RegisteredInterTie">
+      <rect class="box" x="1358.2" y="1894" width="270" height="133" rx="3"/>
+      <path class="header" d="M1358.2,1937 V1897 Q1358.2,1894 1361.2,1894 H1625.2 Q1628.2,1894 1628.2,1897 V1937 Z"/>
+      <text class="parent" x="1622.2" y="1911" text-anchor="end">RegisteredResource</text>
+      <text class="name" x="1493.2" y="1926.2" text-anchor="middle">RegisteredInterTie</text>
+      <line class="separator" x1="1358.2" y1="1937" x2="1628.2" y2="1937"/>
+      <text class="attribute" x="1368.2" y="1953.9">+ direction: InterTieDirection</text>
+      <text class="attribute" x="1368.2" y="1969.9">+ energyProductType: EnergyProductType</text>
+      <text class="attribute" x="1368.2" y="1985.9">+ isDCTie: YesNo</text>
+      <text class="attribute" x="1368.2" y="2001.9">+ isDynamicInterchange: YesNo</text>
+      <text class="attribute" x="1368.2" y="2017.9">+ minHourlyBlockLimit: Integer</text>
+      <rect class="outline" x="1358.2" y="1894" width="270" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="RegisteredLoad" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/RegisteredLoad">
+      <rect class="box" x="530" y="1662" width="303" height="101" rx="3"/>
+      <path class="header" d="M530,1705 V1665 Q530,1662 533,1662 H830 Q833,1662 833,1665 V1705 Z"/>
+      <text class="parent" x="827" y="1679" text-anchor="end">RegisteredResource</text>
+      <text class="name" x="681.5" y="1694.2" text-anchor="middle">RegisteredLoad</text>
+      <line class="separator" x1="530" y1="1705" x2="833" y2="1705"/>
+      <text class="attribute" x="540" y="1721.9">+ blockLoadTransfer: Boolean</text>
+      <text class="attribute" x="540" y="1737.9">+ dynamicallyScheduledLoadResource: Boolean</text>
+      <text class="attribute" x="540" y="1753.9">+ dynamicallyScheduledQualification: Boolean</text>
+      <rect class="outline" x="530" y="1662" width="303" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="ResourceBid" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/ResourceBid">
+      <rect class="box" x="816.2" y="1313" width="209" height="280" rx="3"/>
+      <path class="header" d="M816.2,1343 V1316 Q816.2,1313 819.2,1313 H1022.2 Q1025.2,1313 1025.2,1316 V1343 Z"/>
+      <text class="name" x="920.7" y="1332.2" text-anchor="middle">ResourceBid</text>
+      <line class="separator" x1="816.2" y1="1343" x2="1025.2" y2="1343"/>
+      <text class="attribute" x="826.2" y="1359.9">+ aggregationFlag: Integer</text>
+      <text class="attribute" x="826.2" y="1375.9">+ bidStatus: String</text>
+      <text class="attribute" x="826.2" y="1391.9">+ commodityType: String</text>
+      <text class="attribute" x="826.2" y="1407.9">+ contingencyAvailFlag: YesNo</text>
+      <text class="attribute" x="826.2" y="1423.9">+ createdISO: YesNo</text>
+      <text class="attribute" x="826.2" y="1439.9">+ energyMaxDay: Float</text>
+      <text class="attribute" x="826.2" y="1455.9">+ energyMinDay: Float</text>
+      <text class="attribute" x="826.2" y="1471.9">+ marketSepFlag: String</text>
+      <text class="attribute" x="826.2" y="1487.9">+ minDispatchTime: Integer</text>
+      <text class="attribute" x="826.2" y="1503.9">+ resourceLoadingType: Integer</text>
+      <text class="attribute" x="826.2" y="1519.9">+ shutDownsMaxDay: Integer</text>
+      <text class="attribute" x="826.2" y="1535.9">+ shutDownsMaxWeek: Integer</text>
+      <text class="attribute" x="826.2" y="1551.9">+ startUpsMaxDay: Integer</text>
+      <text class="attribute" x="826.2" y="1567.9">+ startUpsMaxWeek: Integer</text>
+      <text class="attribute" x="826.2" y="1583.9">+ virtual: Boolean</text>
+      <rect class="outline" x="816.2" y="1313" width="209" height="280" rx="3"/>
+    </g>
+    <g class="class" data-name="SchedulingCoordinator" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/SchedulingCoordinator">
+      <rect class="box" x="1588.7" y="2346" width="239" height="120" rx="3"/>
+      <path class="header" d="M1588.7,2376 V2349 Q1588.7,2346 1591.7,2346 H1824.7 Q1827.7,2346 1827.7,2349 V2376 Z"/>
+      <text class="name" x="1708.2" y="2365.2" text-anchor="middle">SchedulingCoordinator</text>
+      <line class="separator" x1="1588.7" y1="2376" x2="1827.7" y2="2376"/>
+      <text class="attribute" x="1598.7" y="2392.9">+ creditFlag: YesNo</text>
+      <text class="attribute" x="1598.7" y="2408.9">+ creditStartEffectiveDate: DateTime</text>
+      <text class="attribute" x="1598.7" y="2424.9">+ lastModified: DateTime</text>
+      <text class="attribute" x="1598.7" y="2440.9">+ qualificationStatus: String</text>
+      <text class="attribute" x="1598.7" y="2456.9">+ scid: String</text>
+      <rect class="outline" x="1588.7" y="2346" width="239" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="StartUpCostCurve" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/StartUpCostCurve">
+      <rect class="box" x="1064.1" y="456" width="149" height="51" rx="3"/>
+      <rect class="header" x="1064.1" y="456" width="149" height="51" rx="3"/>
+      <text class="parent" x="1207.1" y="477" text-anchor="end">Curve</text>
+      <text class="name" x="1138.6" y="492.2" text-anchor="middle">StartUpCostCurve</text>
+      <rect class="outline" x="1064.1" y="456" width="149" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="StartUpTimeCurve" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/StartUpTimeCurve">
+      <rect class="box" x="1324.4" y="456" width="153" height="51" rx="3"/>
+      <rect class="header" x="1324.4" y="456" width="153" height="51" rx="3"/>
+      <text class="parent" x="1471.4" y="477" text-anchor="end">Curve</text>
+      <text class="name" x="1400.9" y="492.2" text-anchor="middle">StartUpTimeCurve</text>
+      <rect class="outline" x="1324.4" y="456" width="153" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="TransactionBid" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/TransactionBid">
+      <rect class="box" x="387.1" y="2367" width="205" height="88" rx="3"/>
+      <path class="header" d="M387.1,2397 V2370 Q387.1,2367 390.1,2367 H589.1 Q592.1,2367 592.1,2370 V2397 Z"/>
+      <text class="name" x="489.6" y="2386.2" text-anchor="middle">TransactionBid</text>
+      <line class="separator" x1="387.1" y1="2397" x2="592.1" y2="2397"/>
+      <text class="attribute" x="397.1" y="2413.9">+ demandTransaction: Boolean</text>
+      <text class="attribute" x="397.1" y="2429.9">+ dispatchable: Boolean</text>
+      <text class="attribute" x="397.1" y="2445.9">+ payCongestion: Boolean</text>
+      <rect class="outline" x="387.1" y="2367" width="205" height="88" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="984.6" y="219.4">+bid 0..*</text>
+    <text class="label" x="1589.3" y="58" text-anchor="end">+marketParticipant 0..1</text>
+    <text class="label" x="680.2" y="895.8">+productBids 1..*</text>
+    <text class="label" x="876" y="292.8">+bid 1</text>
+    <text class="label" x="218.3" y="1694" text-anchor="end">+bidError 0..*</text>
+    <text class="label" x="228.3" y="788">+marketProduct 0..1</text>
+    <text class="label" x="289.3" y="1672">+bidError 0..*</text>
+    <text class="label" x="880.8" y="1606" text-anchor="end">+resourceBid 0..*</text>
+    <text class="label" x="325.3" y="1074">+bidSchedule 0..*</text>
+    <text class="label" x="325.3" y="988">+bidPriceCurve 1</text>
+    <text class="label" x="352.5" y="1060.2">+bidSchedule 0..*</text>
+    <text class="label" x="607.6" y="957.3" text-anchor="end">+productBid 1</text>
+    <text class="label" x="685.3" y="1053">+bidSelfSched 0..*</text>
+    <text class="label" x="685.3" y="988">+productBid 1</text>
+    <text class="label" x="1221.2" y="1704">+generatingBids 1..*</text>
+    <text class="label" x="1578.4" y="413">+bidSet 0..1</text>
+    <text class="label" x="240" y="2556" text-anchor="end">+energyProfiles 1..*</text>
+    <text class="label" x="250" y="2339">+energyTransaction 1</text>
+    <text class="label" x="289.3" y="2534">+energyProfiles 1..*</text>
+    <text class="label" x="494.6" y="2469">+transactionBid 1</text>
+    <text class="label" x="1056.1" y="1725">+generatingBids 0..*</text>
+    <text class="label" x="1056.1" y="413">+notificationTimeCurve 0..1</text>
+    <text class="label" x="1138.6" y="1683">+generatingBids 0..*</text>
+    <text class="label" x="1323.9" y="1598">+registeredGenerator 0..1</text>
+    <text class="label" x="1097.4" y="1704">+generatingBid 0..*</text>
+    <text class="label" x="1118.7" y="521">+startUpCostCurve 0..1</text>
+    <text class="label" x="1179.9" y="1725">+generatingBid 0..*</text>
+    <text class="label" x="1431.4" y="542">+startUpTimeCurve 0..1</text>
+    <text class="label" x="1018.8" y="2106">+interTieBid 0..1</text>
+    <text class="label" x="1498.2" y="2041">+registeredInterTie 0..1</text>
+    <text class="label" x="734.2" y="2219">+loadReductionPriceCurve 0..*</text>
+    <text class="label" x="734.2" y="2127">+loadBid 1</text>
+    <text class="label" x="686.5" y="1842">+loadBids 0..*</text>
+    <text class="label" x="686.5" y="1777">+registeredLoad 0..1</text>
+    <text class="label" x="125" y="2392">+marketFactors 0..*</text>
+    <text class="label" x="125" y="596">+market 0..1</text>
+    <text class="label" x="250.3" y="682">+marketProducts 1..*</text>
+    <text class="label" x="133.3" y="609.6">+market 0..1</text>
+    <text class="label" x="1753.1" y="2339">+schedulingCoordinator 0..*</text>
+    <text class="label" x="1711.2" y="106">+marketParticipant 0..1</text>
+    <text class="label" x="609" y="913.8" text-anchor="end">+productBids 0..*</text>
+    <text class="label" x="290.6" y="804.5">+marketProduct 1</text>
+    <text class="label" x="494.6" y="2339">+deliveryTransactionBids 0..*</text>
+    <text class="label" x="487.7" y="2274">+delivery_Pnode 0..1</text>
+    <text class="label" x="433.3" y="2361" text-anchor="end">+receiptTransactionBids 0..*</text>
+    <text class="label" x="443.3" y="2253">+receipt_Pnode 0..1</text>
+    <text class="label" x="1259.4" y="629" text-anchor="end">+registeredGenerators 0..*</text>
+    <text class="label" x="1168.4" y="542">+startUpCostCurves 0..*</text>
+    <text class="label" x="1380.4" y="607">+registeredGenerator 0..1</text>
+    <text class="label" x="1370.4" y="557" text-anchor="end">+startUpTimeCurve 0..1</text>
+  </g>
+</svg>

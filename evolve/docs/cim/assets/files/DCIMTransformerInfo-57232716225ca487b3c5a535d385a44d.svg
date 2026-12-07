@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1108" height="989" viewBox="0 0 1108 989">
+  <title>DCIMTransformerInfo</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="NoLoadTest" data-target="TransformerTest" d="M90.3,646 L90.3,552 L423.9,552 L423.9,467" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="OpenCircuitTest" data-target="TransformerTest" d="M824.2,646 L824.2,552 L811.7,552 A4.5,4.5 0 0 0 802.7,552 L459.7,552 A4.5,4.5 0 0 0 450.7,552 L423.9,552"/>
+    <path class="edge generalisation" data-source="ShortCircuitTest" data-target="TransformerTest" d="M423.9,646 L423.9,552"/>
+    <path class="edge association" data-source="NoLoadTest" data-target="TransformerEndInfo" d="M231,656.7 L419.8,568.5 A4.5,4.5 0 0 1 428,564.7 L725.5,425.7"/>
+    <path class="edge association" data-source="OpenCircuitTest" data-target="TransformerEndInfo" d="M876.9,646 L876.9,582 L888.8,582 L888.8,467"/>
+    <path class="edge association" data-source="OpenCircuitTest" data-target="TransformerEndInfo" d="M929.7,646 L929.7,467"/>
+    <path class="edge association" data-source="TransformerTankInfo" data-target="PowerTransformerInfo" d="M848,145 L848,71"/>
+    <path class="edge association" data-source="ShortCircuitTest" data-target="TransformerEndInfo" d="M546.4,646 L546.4,582 L819.7,582 A4.5,4.5 0 0 1 828.7,582 L848,582 L848,467"/>
+    <path class="edge association" data-source="ShortCircuitTest" data-target="TransformerEndInfo" d="M485.2,646 L485.2,572 L807.2,572 L807.2,467"/>
+    <path class="edge association" data-source="TransformerEndInfo" data-target="TransformerTankInfo" d="M848,270 L848,196"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="NoLoadTest" data-uml-href="/cim100/TC57CIM/IEC61968/AssetInfo/NoLoadTest">
+      <rect class="box" x="20" y="646" width="211" height="120" rx="3"/>
+      <path class="header" d="M20,676 V649 Q20,646 23,646 H228 Q231,646 231,649 V676 Z"/>
+      <text class="name" x="125.5" y="665.2" text-anchor="middle">NoLoadTest</text>
+      <line class="separator" x1="20" y1="676" x2="231" y2="676"/>
+      <text class="attribute" x="30" y="692.9">+ energisedEndVoltage: Voltage</text>
+      <text class="attribute" x="30" y="708.9">+ excitingCurrent: PerCent</text>
+      <text class="attribute" x="30" y="724.9">+ excitingCurrentZero: PerCent</text>
+      <text class="attribute" x="30" y="740.9">+ loss: KiloActivePower</text>
+      <text class="attribute" x="30" y="756.9">+ lossZero: KiloActivePower</text>
+      <rect class="outline" x="20" y="646" width="211" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="OpenCircuitTest" data-uml-href="/cim100/TC57CIM/IEC61968/AssetInfo/OpenCircuitTest">
+      <rect class="box" x="771.4" y="646" width="211" height="120" rx="3"/>
+      <path class="header" d="M771.4,676 V649 Q771.4,646 774.4,646 H979.4 Q982.4,646 982.4,649 V676 Z"/>
+      <text class="name" x="876.9" y="665.2" text-anchor="middle">OpenCircuitTest</text>
+      <line class="separator" x1="771.4" y1="676" x2="982.4" y2="676"/>
+      <text class="attribute" x="781.4" y="692.9">+ energisedEndStep: Integer</text>
+      <text class="attribute" x="781.4" y="708.9">+ energisedEndVoltage: Voltage</text>
+      <text class="attribute" x="781.4" y="724.9">+ openEndStep: Integer</text>
+      <text class="attribute" x="781.4" y="740.9">+ openEndVoltage: Voltage</text>
+      <text class="attribute" x="781.4" y="756.9">+ phaseShift: AngleDegrees</text>
+      <rect class="outline" x="771.4" y="646" width="211" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="PowerTransformerInfo" data-uml-href="/cim100/TC57CIM/IEC61968/AssetInfo/PowerTransformerInfo">
+      <rect class="box" x="757" y="20" width="182" height="51" rx="3"/>
+      <rect class="header" x="757" y="20" width="182" height="51" rx="3"/>
+      <text class="parent" x="933" y="41" text-anchor="end">AssetInfo</text>
+      <text class="name" x="848" y="56.2" text-anchor="middle">PowerTransformerInfo</text>
+      <rect class="outline" x="757" y="20" width="182" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ShortCircuitTest" data-uml-href="/cim100/TC57CIM/IEC61968/AssetInfo/ShortCircuitTest">
+      <rect class="box" x="362.7" y="646" width="245" height="184" rx="3"/>
+      <path class="header" d="M362.7,676 V649 Q362.7,646 365.7,646 H604.7 Q607.7,646 607.7,649 V676 Z"/>
+      <text class="name" x="485.2" y="665.2" text-anchor="middle">ShortCircuitTest</text>
+      <line class="separator" x1="362.7" y1="676" x2="607.7" y2="676"/>
+      <text class="attribute" x="372.7" y="692.9">+ current: CurrentFlow</text>
+      <text class="attribute" x="372.7" y="708.9">+ energisedEndStep: Integer</text>
+      <text class="attribute" x="372.7" y="724.9">+ groundedEndStep: Integer</text>
+      <text class="attribute" x="372.7" y="740.9">+ leakageImpedance: Impedance</text>
+      <text class="attribute" x="372.7" y="756.9">+ leakageImpedanceZero: Impedance</text>
+      <text class="attribute" x="372.7" y="772.9">+ loss: KiloActivePower</text>
+      <text class="attribute" x="372.7" y="788.9">+ lossZero: KiloActivePower</text>
+      <text class="attribute" x="372.7" y="804.9">+ power: ApparentPower</text>
+      <text class="attribute" x="372.7" y="820.9">+ voltage: PerCent</text>
+      <rect class="outline" x="362.7" y="646" width="245" height="184" rx="3"/>
+    </g>
+    <g class="class" data-name="TransformerEndInfo" data-uml-href="/cim100/TC57CIM/IEC61968/AssetInfo/TransformerEndInfo">
+      <rect class="box" x="725.5" y="270" width="245" height="197" rx="3"/>
+      <path class="header" d="M725.5,313 V273 Q725.5,270 728.5,270 H967.5 Q970.5,270 970.5,273 V313 Z"/>
+      <text class="parent" x="964.5" y="287" text-anchor="end">AssetInfo</text>
+      <text class="name" x="848" y="302.2" text-anchor="middle">TransformerEndInfo</text>
+      <line class="separator" x1="725.5" y1="313" x2="970.5" y2="313"/>
+      <text class="attribute" x="735.5" y="329.9">+ connectionKind: WindingConnection</text>
+      <text class="attribute" x="735.5" y="345.9">+ emergencyS: ApparentPower</text>
+      <text class="attribute" x="735.5" y="361.9">+ endNumber: Integer</text>
+      <text class="attribute" x="735.5" y="377.9">+ insulationU: Voltage</text>
+      <text class="attribute" x="735.5" y="393.9">+ phaseAngleClock: Integer</text>
+      <text class="attribute" x="735.5" y="409.9">+ r: Resistance</text>
+      <text class="attribute" x="735.5" y="425.9">+ ratedS: ApparentPower</text>
+      <text class="attribute" x="735.5" y="441.9">+ ratedU: Voltage</text>
+      <text class="attribute" x="735.5" y="457.9">+ shortTermS: ApparentPower</text>
+      <rect class="outline" x="725.5" y="270" width="245" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="TransformerTankInfo" data-uml-href="/cim100/TC57CIM/IEC61968/AssetInfo/TransformerTankInfo">
+      <rect class="box" x="762" y="145" width="172" height="51" rx="3"/>
+      <rect class="header" x="762" y="145" width="172" height="51" rx="3"/>
+      <text class="parent" x="928" y="166" text-anchor="end">AssetInfo</text>
+      <text class="name" x="848" y="181.2" text-anchor="middle">TransformerTankInfo</text>
+      <rect class="outline" x="762" y="145" width="172" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="TransformerTest" data-uml-href="/cim100/TC57CIM/IEC61968/AssetInfo/TransformerTest">
+      <rect class="box" x="326.4" y="382" width="195" height="85" rx="3"/>
+      <path class="header" d="M326.4,425 V385 Q326.4,382 329.4,382 H518.4 Q521.4,382 521.4,385 V425 Z"/>
+      <text class="parent" x="515.4" y="399" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="423.9" y="414.2" text-anchor="middle">TransformerTest</text>
+      <line class="separator" x1="326.4" y1="425" x2="521.4" y2="425"/>
+      <text class="attribute" x="336.4" y="441.9">+ basePower: ApparentPower</text>
+      <text class="attribute" x="336.4" y="457.9">+ temperature: Temperature</text>
+      <rect class="outline" x="326.4" y="382" width="195" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="WindingConnection" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/WindingConnection">
+      <rect class="box" x="20" y="20" width="160" height="165" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H177 Q180,20 180,23 V63 Z"/>
+      <text class="stereotype" x="100" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="100" y="52.2" text-anchor="middle">WindingConnection</text>
+      <line class="separator" x1="20" y1="63" x2="180" y2="63"/>
+      <text class="attribute" x="30" y="79.9">A</text>
+      <text class="attribute" x="30" y="95.9">D</text>
+      <text class="attribute" x="30" y="111.9">I</text>
+      <text class="attribute" x="30" y="127.9">Y</text>
+      <text class="attribute" x="30" y="143.9">Yn</text>
+      <text class="attribute" x="30" y="159.9">Z</text>
+      <text class="attribute" x="30" y="175.9">Zn</text>
+      <rect class="outline" x="20" y="20" width="160" height="165" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="94" y="634.1">+energisedEndNoLoadTests 0..*</text>
+    <text class="label" x="721.5" y="421.3" text-anchor="end">+energisedEnd 0..1</text>
+    <text class="label" x="881.9" y="639">+energisedEndOpenCircuitTests 0..*</text>
+    <text class="label" x="893.8" y="481">+energisedEnd 1</text>
+    <text class="label" x="934.7" y="618">+openEndOpenCircuitTests 0..*</text>
+    <text class="label" x="934.7" y="502">+openEnd 1</text>
+    <text class="label" x="853" y="138">+transformerTankInfos 1..*</text>
+    <text class="label" x="853" y="85">+powerTransformerInfo 1</text>
+    <text class="label" x="551.4" y="618">+energisedEndShortCircuitTests 0..*</text>
+    <text class="label" x="843" y="480" text-anchor="end">+energisedEnd 1</text>
+    <text class="label" x="490.2" y="639">+groundedEndShortCircuitTests 0..*</text>
+    <text class="label" x="802.2" y="495" text-anchor="end">+groundedEnds 1..*</text>
+    <text class="label" x="853" y="263">+transformerEndInfos 1..*</text>
+    <text class="label" x="853" y="210">+transformerTankInfo 1</text>
+  </g>
+</svg>

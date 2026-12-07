@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1124" height="1246" viewBox="0 0 1124 1246">
+  <title>AssetsOverview</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="AssetContainer" data-target="Asset" d="M570.8,997 L570.8,880" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ComMedia" data-target="Asset" d="M452.5,980 L452.5,954 L570.8,954"/>
+    <path class="edge association" data-source="Asset" data-target="AssetContainer" d="M594.4,880 L592.8,997"/>
+    <path class="edge association" data-source="AssetFunction" data-target="Asset" d="M784.3,987 L712,880"/>
+    <path class="edge association" data-source="Asset" data-target="AssetInfo" d="M553.5,539 L553.5,465 L310.7,465 L310.7,71"/>
+    <path class="edge association" data-source="Asset" data-target="Incident" d="M596.8,539 L596.8,455 L379.2,455 L379.2,412"/>
+    <path class="edge association" data-source="Asset" data-target="AssetOrganisationRole" d="M726.8,599.1 L923.5,432"/>
+    <path class="edge association" data-source="ProcedureDataSet" data-target="Asset" d="M215.3,1008 L215.3,944 L518.8,944 L518.8,880"/>
+    <path class="edge association" data-source="Asset" data-target="Procedure" d="M510.2,539 L510.2,475 L202.7,475 L202.7,411"/>
+    <path class="edge association" data-source="Asset" data-target="ProductAssetModel" d="M640.2,539 L640.2,412"/>
+    <path class="edge association" data-source="Seal" data-target="AssetContainer" d="M592.5,1109 L592.5,1035"/>
+    <path class="edge association" data-source="ProductAssetModel" data-target="AssetInfo" d="M587.8,199 L587.8,135 L344.3,135 L344.3,71"/>
+    <path class="edge association" data-source="ProductAssetModel" data-target="Manufacturer" d="M692.5,199 L692.5,104"/>
+    <path class="edge association" data-source="ProcedureDataSet" data-target="Procedure" d="M143,1008 L143,411"/>
+    <path class="edge generalisation" data-source="AssetOwner" data-target="AssetOrganisationRole" d="M996.2,508 L984.2,508 L984.2,489 L984.2,432" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="AssetUser" data-target="AssetOrganisationRole" d="M996.2,558 L984.2,558 L984.2,508"/>
+    <path class="edge generalisation" data-source="Maintainer" data-target="AssetOrganisationRole" d="M996.2,608 L984.2,608 L984.2,558"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Asset" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Asset">
+      <rect class="box" x="466.8" y="539" width="260" height="341" rx="3"/>
+      <path class="header" d="M466.8,582 V542 Q466.8,539 469.8,539 H723.8 Q726.8,539 726.8,542 V582 Z"/>
+      <text class="parent" x="720.8" y="556" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="596.8" y="571.2" text-anchor="middle">Asset</text>
+      <line class="separator" x1="466.8" y1="582" x2="726.8" y2="582"/>
+      <text class="attribute" x="476.8" y="598.9">+ acceptanceTest: AcceptanceTest</text>
+      <text class="attribute" x="476.8" y="614.9">+ critical: Boolean</text>
+      <text class="attribute" x="476.8" y="630.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="476.8" y="646.9">+ inUseDate: InUseDate</text>
+      <text class="attribute" x="476.8" y="662.9">+ inUseState: InUseStateKind</text>
+      <text class="attribute" x="476.8" y="678.9">+ initialCondition: String</text>
+      <text class="attribute" x="476.8" y="694.9">+ initialLossOfLife: PerCent</text>
+      <text class="attribute" x="476.8" y="710.9">+ kind: AssetKind</text>
+      <text class="attribute" x="476.8" y="726.9">+ lifecycleDate: LifecycleDate</text>
+      <text class="attribute" x="476.8" y="742.9">+ lifecycleState: AssetLifecycleStateKind</text>
+      <text class="attribute" x="476.8" y="758.9">+ lotNumber: String</text>
+      <text class="attribute" x="476.8" y="774.9">+ position: String</text>
+      <text class="attribute" x="476.8" y="790.9">+ purchasePrice: Money</text>
+      <text class="attribute" x="476.8" y="806.9">+ retiredReason: RetiredReasonKind</text>
+      <text class="attribute" x="476.8" y="822.9">+ serialNumber: String</text>
+      <text class="attribute" x="476.8" y="838.9">+ status: Status</text>
+      <text class="attribute" x="476.8" y="854.9">+ type: String</text>
+      <text class="attribute" x="476.8" y="870.9">+ utcNumber: String</text>
+      <rect class="outline" x="466.8" y="539" width="260" height="341" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetContainer" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetContainer">
+      <rect class="box" x="527.5" y="997" width="130" height="38" rx="3"/>
+      <rect class="header" x="527.5" y="997" width="130" height="38" rx="3"/>
+      <text class="name" x="592.5" y="1020.2" text-anchor="middle">AssetContainer</text>
+      <rect class="outline" x="527.5" y="997" width="130" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetFunction" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetFunction">
+      <rect class="box" x="757.2" y="987" width="144" height="133" rx="3"/>
+      <path class="header" d="M757.2,1030 V990 Q757.2,987 760.2,987 H898.2 Q901.2,987 901.2,990 V1030 Z"/>
+      <text class="parent" x="895.2" y="1004" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="829.2" y="1019.2" text-anchor="middle">AssetFunction</text>
+      <line class="separator" x1="757.2" y1="1030" x2="901.2" y2="1030"/>
+      <text class="attribute" x="767.2" y="1046.9">+ configID: String</text>
+      <text class="attribute" x="767.2" y="1062.9">+ firmwareID: String</text>
+      <text class="attribute" x="767.2" y="1078.9">+ hardwareID: String</text>
+      <text class="attribute" x="767.2" y="1094.9">+ password: String</text>
+      <text class="attribute" x="767.2" y="1110.9">+ programID: String</text>
+      <rect class="outline" x="757.2" y="987" width="144" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetInfo" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetInfo">
+      <rect class="box" x="277" y="20" width="101" height="51" rx="3"/>
+      <rect class="header" x="277" y="20" width="101" height="51" rx="3"/>
+      <text class="parent" x="372" y="41" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="327.5" y="56.2" text-anchor="middle">AssetInfo</text>
+      <rect class="outline" x="277" y="20" width="101" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetLocationHazard" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetLocationHazard">
+      <rect class="box" x="45.3" y="20" width="172" height="69" rx="3"/>
+      <path class="header" d="M45.3,63 V23 Q45.3,20 48.3,20 H214.3 Q217.3,20 217.3,23 V63 Z"/>
+      <text class="parent" x="211.3" y="37" text-anchor="end">Hazard</text>
+      <text class="name" x="131.3" y="52.2" text-anchor="middle">AssetLocationHazard</text>
+      <line class="separator" x1="45.3" y1="63" x2="217.3" y2="63"/>
+      <text class="attribute" x="55.3" y="79.9">+ kind: AssetHazardKind</text>
+      <rect class="outline" x="45.3" y="20" width="172" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetOrganisationRole" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetOrganisationRole">
+      <rect class="box" x="861.5" y="381" width="184" height="51" rx="3"/>
+      <rect class="header" x="861.5" y="381" width="184" height="51" rx="3"/>
+      <text class="parent" x="1039.5" y="402" text-anchor="end">OrganisationRole</text>
+      <text class="name" x="953.5" y="417.2" text-anchor="middle">AssetOrganisationRole</text>
+      <rect class="outline" x="861.5" y="381" width="184" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetOwner" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetOwner">
+      <rect class="box" x="996.2" y="489" width="107" height="38" rx="3"/>
+      <rect class="header" x="996.2" y="489" width="107" height="38" rx="3"/>
+      <text class="name" x="1049.7" y="512.2" text-anchor="middle">AssetOwner</text>
+      <rect class="outline" x="996.2" y="489" width="107" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetUser" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetUser">
+      <rect class="box" x="996.2" y="539" width="100" height="38" rx="3"/>
+      <rect class="header" x="996.2" y="539" width="100" height="38" rx="3"/>
+      <text class="name" x="1046.2" y="562.2" text-anchor="middle">AssetUser</text>
+      <rect class="outline" x="996.2" y="539" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="ComMedia" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/ComMedia">
+      <rect class="box" x="402.5" y="980" width="100" height="38" rx="3"/>
+      <rect class="header" x="402.5" y="980" width="100" height="38" rx="3"/>
+      <text class="name" x="452.5" y="1003.2" text-anchor="middle">ComMedia</text>
+      <rect class="outline" x="402.5" y="980" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Incident" data-uml-href="/cim100/TC57CIM/IEC61968/Operations/Incident">
+      <rect class="box" x="323.7" y="343" width="111" height="69" rx="3"/>
+      <path class="header" d="M323.7,386 V346 Q323.7,343 326.7,343 H431.7 Q434.7,343 434.7,346 V386 Z"/>
+      <text class="parent" x="428.7" y="360" text-anchor="end">Document</text>
+      <text class="name" x="379.2" y="375.2" text-anchor="middle">Incident</text>
+      <line class="separator" x1="323.7" y1="386" x2="434.7" y2="386"/>
+      <text class="attribute" x="333.7" y="402.8">+ cause: String</text>
+      <rect class="outline" x="323.7" y="343" width="111" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="Maintainer" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Maintainer">
+      <rect class="box" x="996.2" y="589" width="100" height="38" rx="3"/>
+      <rect class="header" x="996.2" y="589" width="100" height="38" rx="3"/>
+      <text class="name" x="1046.2" y="612.2" text-anchor="middle">Maintainer</text>
+      <rect class="outline" x="996.2" y="589" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Manufacturer" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Manufacturer">
+      <rect class="box" x="633.5" y="53" width="118" height="51" rx="3"/>
+      <rect class="header" x="633.5" y="53" width="118" height="51" rx="3"/>
+      <text class="parent" x="745.5" y="74" text-anchor="end">OrganisationRole</text>
+      <text class="name" x="692.5" y="89.2" text-anchor="middle">Manufacturer</text>
+      <rect class="outline" x="633.5" y="53" width="118" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="Procedure" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Procedure">
+      <rect class="box" x="83.3" y="310" width="179" height="101" rx="3"/>
+      <path class="header" d="M83.3,353 V313 Q83.3,310 86.3,310 H259.3 Q262.3,310 262.3,313 V353 Z"/>
+      <text class="parent" x="256.3" y="327" text-anchor="end">Document</text>
+      <text class="name" x="172.8" y="342.2" text-anchor="middle">Procedure</text>
+      <line class="separator" x1="83.3" y1="353" x2="262.3" y2="353"/>
+      <text class="attribute" x="93.3" y="369.8">+ instruction: String</text>
+      <text class="attribute" x="93.3" y="385.8">+ kind: ProcedureKind</text>
+      <text class="attribute" x="93.3" y="401.8">+ sequenceNumber: String</text>
+      <rect class="outline" x="83.3" y="310" width="179" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="ProcedureDataSet" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/ProcedureDataSet">
+      <rect class="box" x="70.7" y="1008" width="217" height="69" rx="3"/>
+      <path class="header" d="M70.7,1051 V1011 Q70.7,1008 73.7,1008 H284.7 Q287.7,1008 287.7,1011 V1051 Z"/>
+      <text class="parent" x="281.7" y="1025" text-anchor="end">Document</text>
+      <text class="name" x="179.2" y="1040.2" text-anchor="middle">ProcedureDataSet</text>
+      <line class="separator" x1="70.7" y1="1051" x2="287.7" y2="1051"/>
+      <text class="attribute" x="80.7" y="1067.9">+ completedDateTime: DateTime</text>
+      <rect class="outline" x="70.7" y="1008" width="217" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ProductAssetModel" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/ProductAssetModel">
+      <rect class="box" x="483.2" y="199" width="314" height="213" rx="3"/>
+      <path class="header" d="M483.2,242 V202 Q483.2,199 486.2,199 H794.2 Q797.2,199 797.2,202 V242 Z"/>
+      <text class="parent" x="791.2" y="216" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="640.2" y="231.2" text-anchor="middle">ProductAssetModel</text>
+      <line class="separator" x1="483.2" y1="242" x2="797.2" y2="242"/>
+      <text class="attribute" x="493.2" y="258.8">+ catalogueNumber: String</text>
+      <text class="attribute" x="493.2" y="274.8">+ corporateStandardKind: CorporateStandardKind</text>
+      <text class="attribute" x="493.2" y="290.8">+ drawingNumber: String</text>
+      <text class="attribute" x="493.2" y="306.8">+ instructionManual: String</text>
+      <text class="attribute" x="493.2" y="322.8">+ modelNumber: String</text>
+      <text class="attribute" x="493.2" y="338.8">+ modelVersion: String</text>
+      <text class="attribute" x="493.2" y="354.8">+ overallLength: Length</text>
+      <text class="attribute" x="493.2" y="370.8">+ styleNumber: String</text>
+      <text class="attribute" x="493.2" y="386.8">+ usageKind: AssetModelUsageKind</text>
+      <text class="attribute" x="493.2" y="402.8">+ weightTotal: Mass</text>
+      <rect class="outline" x="483.2" y="199" width="314" height="213" rx="3"/>
+    </g>
+    <g class="class" data-name="Seal" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Seal">
+      <rect class="box" x="491.5" y="1109" width="202" height="117" rx="3"/>
+      <path class="header" d="M491.5,1152 V1112 Q491.5,1109 494.5,1109 H690.5 Q693.5,1109 693.5,1112 V1152 Z"/>
+      <text class="parent" x="687.5" y="1126" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="592.5" y="1141.2" text-anchor="middle">Seal</text>
+      <line class="separator" x1="491.5" y1="1152" x2="693.5" y2="1152"/>
+      <text class="attribute" x="501.5" y="1168.9">+ appliedDateTime: DateTime</text>
+      <text class="attribute" x="501.5" y="1184.9">+ condition: SealConditionKind</text>
+      <text class="attribute" x="501.5" y="1200.9">+ kind: SealKind</text>
+      <text class="attribute" x="501.5" y="1216.9">+ sealNumber: String</text>
+      <rect class="outline" x="491.5" y="1109" width="202" height="117" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="597.4" y="893">+assets 0..*</text>
+    <text class="label" x="596" y="989">+assetContainer 0..1</text>
+    <text class="label" x="785.1" y="979.8">+assetFunction 0..*</text>
+    <text class="label" x="658.6" y="906.6">+asset 0..1</text>
+    <text class="label" x="558.5" y="511">+assets 0..*</text>
+    <text class="label" x="305.7" y="84" text-anchor="end">+assetInfo 0..1</text>
+    <text class="label" x="601.8" y="532">+asset 0..*</text>
+    <text class="label" x="384.2" y="426">+incident 0..*</text>
+    <text class="label" x="731.1" y="609.4">+assets 0..*</text>
+    <text class="label" x="900.2" y="444.8" text-anchor="end">+organisationRoles 0..*</text>
+    <text class="label" x="220.3" y="980">+procedureDataSet 0..*</text>
+    <text class="label" x="513.8" y="893" text-anchor="end">+asset 0..1</text>
+    <text class="label" x="505.2" y="533" text-anchor="end">+assets 0..*</text>
+    <text class="label" x="207.7" y="446">+procedures 0..*</text>
+    <text class="label" x="645.2" y="511">+asset 0..*</text>
+    <text class="label" x="645.2" y="426">+productAssetModel 0..1</text>
+    <text class="label" x="597.5" y="1102">+seals 0..*</text>
+    <text class="label" x="597.5" y="1049">+assetContainer 0..1</text>
+    <text class="label" x="582.8" y="193" text-anchor="end">+productAssetModel 0..1</text>
+    <text class="label" x="349.3" y="106">+assetInfo 0..1</text>
+    <text class="label" x="697.5" y="171">+productAssetModels 0..*</text>
+    <text class="label" x="697.5" y="118">+manufacturer 0..1</text>
+    <text class="label" x="138" y="1002" text-anchor="end">+procedureDataSets 0..*</text>
+    <text class="label" x="138" y="424" text-anchor="end">+procedure 0..1</text>
+  </g>
+</svg>

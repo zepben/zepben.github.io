@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="808" height="772" viewBox="0 0 808 772">
+  <title>InfLocationsInheritance</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="Agreement" data-target="Document" d="M662.5,432 L662.5,392" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Document" data-target="IdentifiedObject" d="M662.5,176 L662.5,150 L262.5,150 L262.5,124" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Location" data-target="IdentifiedObject" d="M237.5,472 L237.5,150 L262.5,150"/>
+    <path class="edge generalisation" data-source="LocationGrant" data-target="Agreement" d="M483.5,556 L483.5,530 L662.5,530 L662.5,504" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="RightOfWay" data-target="Agreement" d="M662.5,556 L662.5,530"/>
+    <path class="edge generalisation" data-source="Zone" data-target="Location" d="M237.5,696 L237.5,656" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="LandProperty" data-target="IdentifiedObject" d="M274.5,228 L262.5,228 L262.5,176 L262.5,150"/>
+    <path class="edge generalisation" data-source="RedLine" data-target="IdentifiedObject" d="M274.5,320 L262.5,320 L262.5,228"/>
+    <path class="edge generalisation" data-source="Route" data-target="IdentifiedObject" d="M274.5,396 L262.5,396 L262.5,320"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Agreement" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Agreement">
+      <rect class="box" x="547.5" y="432" width="230" height="72" rx="3"/>
+      <path class="header" d="M547.5,462 V435 Q547.5,432 550.5,432 H774.5 Q777.5,432 777.5,435 V462 Z"/>
+      <text class="name" x="662.5" y="451.2" text-anchor="middle">Agreement</text>
+      <line class="separator" x1="547.5" y1="462" x2="777.5" y2="462"/>
+      <text class="attribute" x="557.5" y="478.9">+ signDate: Date</text>
+      <text class="attribute" x="557.5" y="494.9">+ validityInterval: DateTimeInterval</text>
+      <rect class="outline" x="547.5" y="432" width="230" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="DemographicKind" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfLocations/DemographicKind">
+      <rect class="box" x="20" y="20" width="148" height="101" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H165 Q168,20 168,23 V63 Z"/>
+      <text class="stereotype" x="94" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="94" y="52.2" text-anchor="middle">DemographicKind</text>
+      <line class="separator" x1="20" y1="63" x2="168" y2="63"/>
+      <text class="attribute" x="30" y="79.9">other</text>
+      <text class="attribute" x="30" y="95.9">rural</text>
+      <text class="attribute" x="30" y="111.9">urban</text>
+      <rect class="outline" x="20" y="20" width="148" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="Document" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Document">
+      <rect class="box" x="537" y="176" width="251" height="216" rx="3"/>
+      <path class="header" d="M537,206 V179 Q537,176 540,176 H785 Q788,176 788,179 V206 Z"/>
+      <text class="name" x="662.5" y="195.2" text-anchor="middle">Document</text>
+      <line class="separator" x1="537" y1="206" x2="788" y2="206"/>
+      <text class="attribute" x="547" y="222.9">+ authorName: String</text>
+      <text class="attribute" x="547" y="238.9">+ comment: String</text>
+      <text class="attribute" x="547" y="254.9">+ createdDateTime: DateTime</text>
+      <text class="attribute" x="547" y="270.9">+ docStatus: Status</text>
+      <text class="attribute" x="547" y="286.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="547" y="302.9">+ lastModifiedDateTime: DateTime</text>
+      <text class="attribute" x="547" y="318.9">+ revisionNumber: String</text>
+      <text class="attribute" x="547" y="334.9">+ status: Status</text>
+      <text class="attribute" x="547" y="350.9">+ subject: String</text>
+      <text class="attribute" x="547" y="366.9">+ title: String</text>
+      <text class="attribute" x="547" y="382.9">+ type: String</text>
+      <rect class="outline" x="537" y="176" width="251" height="216" rx="3"/>
+    </g>
+    <g class="class" data-name="IdentifiedObject" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/IdentifiedObject">
+      <rect class="box" x="192" y="20" width="141" height="104" rx="3"/>
+      <path class="header" d="M192,50 V23 Q192,20 195,20 H330 Q333,20 333,23 V50 Z"/>
+      <text class="name" x="262.5" y="39.2" text-anchor="middle">IdentifiedObject</text>
+      <line class="separator" x1="192" y1="50" x2="333" y2="50"/>
+      <text class="attribute" x="202" y="66.9">+ aliasName: String</text>
+      <text class="attribute" x="202" y="82.9">+ description: String</text>
+      <text class="attribute" x="202" y="98.9">+ mRID: String</text>
+      <text class="attribute" x="202" y="114.9">+ name: String</text>
+      <rect class="outline" x="192" y="20" width="141" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="LandProperty" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfLocations/LandProperty">
+      <rect class="box" x="274.5" y="176" width="248" height="104" rx="3"/>
+      <path class="header" d="M274.5,206 V179 Q274.5,176 277.5,176 H519.5 Q522.5,176 522.5,179 V206 Z"/>
+      <text class="name" x="398.5" y="195.2" text-anchor="middle">LandProperty</text>
+      <line class="separator" x1="274.5" y1="206" x2="522.5" y2="206"/>
+      <text class="attribute" x="284.5" y="222.9">+ demographicKind: DemographicKind</text>
+      <text class="attribute" x="284.5" y="238.9">+ externalRecordReference: String</text>
+      <text class="attribute" x="284.5" y="254.9">+ kind: LandPropertyKind</text>
+      <text class="attribute" x="284.5" y="270.9">+ status: Status</text>
+      <rect class="outline" x="274.5" y="176" width="248" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="LandPropertyKind" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfLocations/LandPropertyKind">
+      <rect class="box" x="20" y="278" width="150" height="165" rx="3"/>
+      <path class="header" d="M20,321 V281 Q20,278 23,278 H167 Q170,278 170,281 V321 Z"/>
+      <text class="stereotype" x="95" y="295" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="95" y="310.2" text-anchor="middle">LandPropertyKind</text>
+      <line class="separator" x1="20" y1="321" x2="170" y2="321"/>
+      <text class="attribute" x="30" y="337.9">building</text>
+      <text class="attribute" x="30" y="353.9">customerPremise</text>
+      <text class="attribute" x="30" y="369.9">depot</text>
+      <text class="attribute" x="30" y="385.9">external</text>
+      <text class="attribute" x="30" y="401.9">gridSupplyPoint</text>
+      <text class="attribute" x="30" y="417.9">store</text>
+      <text class="attribute" x="30" y="433.9">substation</text>
+      <rect class="outline" x="20" y="278" width="150" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="Location" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Location">
+      <rect class="box" x="112" y="472" width="251" height="184" rx="3"/>
+      <path class="header" d="M112,502 V475 Q112,472 115,472 H360 Q363,472 363,475 V502 Z"/>
+      <text class="name" x="237.5" y="491.2" text-anchor="middle">Location</text>
+      <line class="separator" x1="112" y1="502" x2="363" y2="502"/>
+      <text class="attribute" x="122" y="518.9">+ direction: String</text>
+      <text class="attribute" x="122" y="534.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="122" y="550.9">+ geoInfoReference: String</text>
+      <text class="attribute" x="122" y="566.9">+ mainAddress: StreetAddress</text>
+      <text class="attribute" x="122" y="582.9">+ phone1: TelephoneNumber</text>
+      <text class="attribute" x="122" y="598.9">+ phone2: TelephoneNumber</text>
+      <text class="attribute" x="122" y="614.9">+ secondaryAddress: StreetAddress</text>
+      <text class="attribute" x="122" y="630.9">+ status: Status</text>
+      <text class="attribute" x="122" y="646.9">+ type: String</text>
+      <rect class="outline" x="112" y="472" width="251" height="184" rx="3"/>
+    </g>
+    <g class="class" data-name="LocationGrant" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfLocations/LocationGrant">
+      <rect class="box" x="406.5" y="556" width="154" height="56" rx="3"/>
+      <path class="header" d="M406.5,586 V559 Q406.5,556 409.5,556 H557.5 Q560.5,556 560.5,559 V586 Z"/>
+      <text class="name" x="483.5" y="575.2" text-anchor="middle">LocationGrant</text>
+      <line class="separator" x1="406.5" y1="586" x2="560.5" y2="586"/>
+      <text class="attribute" x="416.5" y="602.9">+ propertyData: String</text>
+      <rect class="outline" x="406.5" y="556" width="154" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="RedLine" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfLocations/RedLine">
+      <rect class="box" x="274.5" y="292" width="115" height="56" rx="3"/>
+      <path class="header" d="M274.5,322 V295 Q274.5,292 277.5,292 H386.5 Q389.5,292 389.5,295 V322 Z"/>
+      <text class="name" x="332" y="311.2" text-anchor="middle">RedLine</text>
+      <line class="separator" x1="274.5" y1="322" x2="389.5" y2="322"/>
+      <text class="attribute" x="284.5" y="338.9">+ status: Status</text>
+      <rect class="outline" x="274.5" y="292" width="115" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="RightOfWay" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfLocations/RightOfWay">
+      <rect class="box" x="585.5" y="556" width="154" height="56" rx="3"/>
+      <path class="header" d="M585.5,586 V559 Q585.5,556 588.5,556 H736.5 Q739.5,556 739.5,559 V586 Z"/>
+      <text class="name" x="662.5" y="575.2" text-anchor="middle">RightOfWay</text>
+      <line class="separator" x1="585.5" y1="586" x2="739.5" y2="586"/>
+      <text class="attribute" x="595.5" y="602.9">+ propertyData: String</text>
+      <rect class="outline" x="585.5" y="556" width="154" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="Route" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfLocations/Route">
+      <rect class="box" x="274.5" y="360" width="115" height="72" rx="3"/>
+      <path class="header" d="M274.5,390 V363 Q274.5,360 277.5,360 H386.5 Q389.5,360 389.5,363 V390 Z"/>
+      <text class="name" x="332" y="379.2" text-anchor="middle">Route</text>
+      <line class="separator" x1="274.5" y1="390" x2="389.5" y2="390"/>
+      <text class="attribute" x="284.5" y="406.9">+ status: Status</text>
+      <text class="attribute" x="284.5" y="422.9">+ type: String</text>
+      <rect class="outline" x="274.5" y="360" width="115" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="Zone" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfLocations/Zone">
+      <rect class="box" x="176.5" y="696" width="122" height="56" rx="3"/>
+      <path class="header" d="M176.5,726 V699 Q176.5,696 179.5,696 H295.5 Q298.5,696 298.5,699 V726 Z"/>
+      <text class="name" x="237.5" y="715.2" text-anchor="middle">Zone</text>
+      <line class="separator" x1="176.5" y1="726" x2="298.5" y2="726"/>
+      <text class="attribute" x="186.5" y="742.9">+ kind: ZoneKind</text>
+      <rect class="outline" x="176.5" y="696" width="122" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="ZoneKind" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfLocations/ZoneKind">
+      <rect class="box" x="20" y="141" width="152" height="117" rx="3"/>
+      <path class="header" d="M20,184 V144 Q20,141 23,141 H169 Q172,141 172,144 V184 Z"/>
+      <text class="stereotype" x="96" y="158" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="96" y="173.2" text-anchor="middle">ZoneKind</text>
+      <line class="separator" x1="20" y1="184" x2="172" y2="184"/>
+      <text class="attribute" x="30" y="200.9">electricalNetwork</text>
+      <text class="attribute" x="30" y="216.9">other</text>
+      <text class="attribute" x="30" y="232.9">specialRestrictionLand</text>
+      <text class="attribute" x="30" y="248.9">weatherZone</text>
+      <rect class="outline" x="20" y="141" width="152" height="117" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+  </g>
+</svg>

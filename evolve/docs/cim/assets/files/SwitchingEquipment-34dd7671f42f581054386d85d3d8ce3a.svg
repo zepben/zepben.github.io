@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="583" height="357" viewBox="0 0 583 357">
+  <title>SwitchingEquipment</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="Breaker" data-target="ProtectedSwitch" d="M453,281 L453,229" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="LoadBreakSwitch" data-target="ProtectedSwitch" d="M256.5,281 L256.5,255 L453,255"/>
+    <path class="edge generalisation" data-source="ProtectedSwitch" data-target="Switch" d="M453,173 L453,121" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Disconnector" data-target="Switch" d="M44,192 L32,192 L32,173 L32,147 L453,147"/>
+    <path class="edge generalisation" data-source="Fuse" data-target="Switch" d="M44,242 L32,242 L32,192"/>
+    <path class="edge generalisation" data-source="Jumper" data-target="Switch" d="M44,292 L32,292 L32,242"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Breaker" data-uml-href="/ewb/IEC61970/Base/Wires/Breaker">
+      <rect class="box" x="354" y="281" width="198" height="56" rx="3"/>
+      <path class="header" d="M354,311 V284 Q354,281 357,281 H549 Q552,281 552,284 V311 Z"/>
+      <text class="name" x="453" y="300.2" text-anchor="middle">Breaker</text>
+      <line class="separator" x1="354" y1="311" x2="552" y2="311"/>
+      <text class="attribute" x="364" y="327.9">+ inTransitTime: Double [0..1]</text>
+      <rect class="outline" x="354" y="281" width="198" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="Disconnector" data-uml-href="/ewb/IEC61970/Base/Wires/Disconnector">
+      <rect class="box" x="44" y="173" width="115" height="38" rx="3"/>
+      <rect class="header" x="44" y="173" width="115" height="38" rx="3"/>
+      <text class="name" x="101.5" y="196.2" text-anchor="middle">Disconnector</text>
+      <rect class="outline" x="44" y="173" width="115" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Fuse" data-uml-href="/ewb/IEC61970/Base/Wires/Fuse">
+      <rect class="box" x="44" y="223" width="100" height="38" rx="3"/>
+      <rect class="header" x="44" y="223" width="100" height="38" rx="3"/>
+      <text class="name" x="94" y="246.2" text-anchor="middle">Fuse</text>
+      <rect class="outline" x="44" y="223" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Jumper" data-uml-href="/ewb/IEC61970/Base/Wires/Jumper">
+      <rect class="box" x="44" y="273" width="100" height="38" rx="3"/>
+      <rect class="header" x="44" y="273" width="100" height="38" rx="3"/>
+      <text class="name" x="94" y="296.2" text-anchor="middle">Jumper</text>
+      <rect class="outline" x="44" y="273" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="LoadBreakSwitch" data-uml-href="/ewb/IEC61970/Base/Wires/LoadBreakSwitch">
+      <rect class="box" x="184" y="281" width="145" height="38" rx="3"/>
+      <rect class="header" x="184" y="281" width="145" height="38" rx="3"/>
+      <text class="name" x="256.5" y="304.2" text-anchor="middle">LoadBreakSwitch</text>
+      <rect class="outline" x="184" y="281" width="145" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="ProtectedSwitch" data-uml-href="/ewb/IEC61970/Base/Wires/ProtectedSwitch">
+      <rect class="box" x="343" y="173" width="220" height="56" rx="3"/>
+      <path class="header" d="M343,203 V176 Q343,173 346,173 H560 Q563,173 563,176 V203 Z"/>
+      <text class="name" x="453" y="192.2" text-anchor="middle">ProtectedSwitch</text>
+      <line class="separator" x1="343" y1="203" x2="563" y2="203"/>
+      <text class="attribute" x="353" y="219.9">+ breakingCapacity: Double [0..1]</text>
+      <rect class="outline" x="343" y="173" width="220" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="Switch" data-uml-href="/ewb/IEC61970/Base/Wires/Switch">
+      <rect class="box" x="356.5" y="20" width="193" height="101" rx="3"/>
+      <path class="header" d="M356.5,63 V23 Q356.5,20 359.5,20 H546.5 Q549.5,20 549.5,23 V63 Z"/>
+      <text class="parent" x="543.5" y="37" text-anchor="end">ConductingEquipment</text>
+      <text class="name" x="453" y="52.2" text-anchor="middle">Switch</text>
+      <line class="separator" x1="356.5" y1="63" x2="549.5" y2="63"/>
+      <text class="attribute" x="366.5" y="79.9">+ normalOpen: Boolean</text>
+      <text class="attribute" x="366.5" y="95.9">+ open: Boolean</text>
+      <text class="attribute" x="366.5" y="111.9">+ ratedCurrent: Double [0..1]</text>
+      <rect class="outline" x="356.5" y="20" width="193" height="101" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+  </g>
+</svg>

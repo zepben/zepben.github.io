@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="4457" height="1196" viewBox="0 0 4457 1196">
+  <title>ProprietaryUserDefinedModels</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="AsynchronousMachineUserDefined" d="M354,1072 L354,616 L2937.5,616 L2937.5,587"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="CSCUserDefined" d="M410.1,1072 L410.1,666 L3971.5,666 L3971.5,521"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="DiscontinuousExcitationControlUserDefined" d="M208,1072 L208,467"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="ExcitationSystemUserDefined" d="M398.9,1072 L398.9,656 L3673.5,656 L3673.5,355"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="LoadUserDefined" d="M320.3,1072 L320.3,586 L2465,586 L2465,421"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="MechanicalLoadUserDefined" d="M365.2,1072 L365.2,626 L3171.5,626 L3171.5,461"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="OverexcitationLimiterUserDefined" d="M275.4,1072 L275.4,546 L1533.5,546 L1533.5,517"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="PFVArControllerType1UserDefined" d="M342.7,1072 L342.7,606 L2789.5,606 L2789.5,441"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="PFVArControllerType2UserDefined" d="M252.9,1072 L252.9,526 L1297.5,526 L1297.5,89"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="PowerSystemStabilizerUserDefined" d="M286.6,1072 L286.6,556 L1762.5,556 L1762.5,391"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="SVCUserDefined" d="M387.6,1072 L387.6,646 L3540.5,646 L3540.5,481"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="SynchronousMachineUserDefined" d="M297.8,1072 L297.8,566 L1906.5,566 L1906.5,537"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="TurbineGovernorUserDefined" d="M309,1072 L309,576 L2262,576 L2262,547"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="TurbineLoadControllerUserDefined" d="M241.7,1072 L241.7,516 L1065.5,516 L1065.5,215"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="UnderexcitationLimiterUserDefined" d="M219.2,1072 L219.2,496 L638.5,496 L638.5,467"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="VoltageAdjusterUserDefined" d="M331.5,1072 L331.5,596 L2590.5,596 L2590.5,567"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="VoltageCompensatorUserDefined" d="M376.4,1072 L376.4,636 L3314.5,636 L3314.5,607"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="VSCUserDefined" d="M264.1,1072 L264.1,536 L1387.5,536 L1387.5,391"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="WindPlantUserDefined" d="M432.5,1072 L432.5,686 L4282,686 L4282,521"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="WindType1or2UserDefined" d="M230.5,1072 L230.5,506 L874.5,506 L874.5,341"/>
+    <path class="edge association" data-source="ProprietaryParameterDynamics" data-target="WindType3or4UserDefined" d="M421.3,1072 L421.3,676 L4091,676 L4091,647"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="AsynchronousMachineUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/AsynchronousMachineUserDefined">
+      <rect class="box" x="2802.5" y="518" width="270" height="69" rx="3"/>
+      <path class="header" d="M2802.5,561 V521 Q2802.5,518 2805.5,518 H3069.5 Q3072.5,518 3072.5,521 V561 Z"/>
+      <text class="parent" x="3066.5" y="535" text-anchor="end">AsynchronousMachineDynamics</text>
+      <text class="name" x="2937.5" y="550.2" text-anchor="middle">AsynchronousMachineUserDefined</text>
+      <line class="separator" x1="2802.5" y1="561" x2="3072.5" y2="561"/>
+      <text class="attribute" x="2812.5" y="577.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="2802.5" y="518" width="270" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="CSCUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/CSCUserDefined">
+      <rect class="box" x="3894.5" y="452" width="154" height="69" rx="3"/>
+      <path class="header" d="M3894.5,495 V455 Q3894.5,452 3897.5,452 H4045.5 Q4048.5,452 4048.5,455 V495 Z"/>
+      <text class="parent" x="4042.5" y="469" text-anchor="end">CSCDynamics</text>
+      <text class="name" x="3971.5" y="484.2" text-anchor="middle">CSCUserDefined</text>
+      <line class="separator" x1="3894.5" y1="495" x2="4048.5" y2="495"/>
+      <text class="attribute" x="3904.5" y="511.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="3894.5" y="452" width="154" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="DiscontinuousExcitationControlUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/DiscontinuousExcitationControlUserDefined">
+      <rect class="box" x="40.5" y="398" width="335" height="69" rx="3"/>
+      <path class="header" d="M40.5,441 V401 Q40.5,398 43.5,398 H372.5 Q375.5,398 375.5,401 V441 Z"/>
+      <text class="parent" x="369.5" y="415" text-anchor="end">DiscontinuousExcitationControlDynamics</text>
+      <text class="name" x="208" y="430.2" text-anchor="middle">DiscontinuousExcitationControlUserDefined</text>
+      <line class="separator" x1="40.5" y1="441" x2="375.5" y2="441"/>
+      <text class="attribute" x="50.5" y="457.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="40.5" y="398" width="335" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ExcitationSystemUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/ExcitationSystemUserDefined">
+      <rect class="box" x="3556.5" y="286" width="234" height="69" rx="3"/>
+      <path class="header" d="M3556.5,329 V289 Q3556.5,286 3559.5,286 H3787.5 Q3790.5,286 3790.5,289 V329 Z"/>
+      <text class="parent" x="3784.5" y="303" text-anchor="end">ExcitationSystemDynamics</text>
+      <text class="name" x="3673.5" y="318.2" text-anchor="middle">ExcitationSystemUserDefined</text>
+      <line class="separator" x1="3556.5" y1="329" x2="3790.5" y2="329"/>
+      <text class="attribute" x="3566.5" y="345.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="3556.5" y="286" width="234" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="LoadUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/LoadUserDefined">
+      <rect class="box" x="2388" y="352" width="154" height="69" rx="3"/>
+      <path class="header" d="M2388,395 V355 Q2388,352 2391,352 H2539 Q2542,352 2542,355 V395 Z"/>
+      <text class="parent" x="2536" y="369" text-anchor="end">LoadDynamics</text>
+      <text class="name" x="2465" y="384.2" text-anchor="middle">LoadUserDefined</text>
+      <line class="separator" x1="2388" y1="395" x2="2542" y2="395"/>
+      <text class="attribute" x="2398" y="411.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="2388" y="352" width="154" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="MechanicalLoadUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/MechanicalLoadUserDefined">
+      <rect class="box" x="3059.5" y="392" width="224" height="69" rx="3"/>
+      <path class="header" d="M3059.5,435 V395 Q3059.5,392 3062.5,392 H3280.5 Q3283.5,392 3283.5,395 V435 Z"/>
+      <text class="parent" x="3277.5" y="409" text-anchor="end">MechanicalLoadDynamics</text>
+      <text class="name" x="3171.5" y="424.2" text-anchor="middle">MechanicalLoadUserDefined</text>
+      <line class="separator" x1="3059.5" y1="435" x2="3283.5" y2="435"/>
+      <text class="attribute" x="3069.5" y="451.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="3059.5" y="392" width="224" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="OverexcitationLimiterUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/OverexcitationLimiterUserDefined">
+      <rect class="box" x="1400.5" y="448" width="266" height="69" rx="3"/>
+      <path class="header" d="M1400.5,491 V451 Q1400.5,448 1403.5,448 H1663.5 Q1666.5,448 1666.5,451 V491 Z"/>
+      <text class="parent" x="1660.5" y="465" text-anchor="end">OverexcitationLimiterDynamics</text>
+      <text class="name" x="1533.5" y="480.2" text-anchor="middle">OverexcitationLimiterUserDefined</text>
+      <line class="separator" x1="1400.5" y1="491" x2="1666.5" y2="491"/>
+      <text class="attribute" x="1410.5" y="507.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="1400.5" y="448" width="266" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="PFVArControllerType1UserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/PFVArControllerType1UserDefined">
+      <rect class="box" x="2655" y="372" width="269" height="69" rx="3"/>
+      <path class="header" d="M2655,415 V375 Q2655,372 2658,372 H2921 Q2924,372 2924,375 V415 Z"/>
+      <text class="parent" x="2918" y="389" text-anchor="end">PFVArControllerType1Dynamics</text>
+      <text class="name" x="2789.5" y="404.2" text-anchor="middle">PFVArControllerType1UserDefined</text>
+      <line class="separator" x1="2655" y1="415" x2="2924" y2="415"/>
+      <text class="attribute" x="2665" y="431.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="2655" y="372" width="269" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="PFVArControllerType2UserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/PFVArControllerType2UserDefined">
+      <rect class="box" x="1163" y="20" width="269" height="69" rx="3"/>
+      <path class="header" d="M1163,63 V23 Q1163,20 1166,20 H1429 Q1432,20 1432,23 V63 Z"/>
+      <text class="parent" x="1426" y="37" text-anchor="end">PFVArControllerType2Dynamics</text>
+      <text class="name" x="1297.5" y="52.2" text-anchor="middle">PFVArControllerType2UserDefined</text>
+      <line class="separator" x1="1163" y1="63" x2="1432" y2="63"/>
+      <text class="attribute" x="1173" y="79.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="1163" y="20" width="269" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="PowerSystemStabilizerUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/PowerSystemStabilizerUserDefined">
+      <rect class="box" x="1625" y="322" width="275" height="69" rx="3"/>
+      <path class="header" d="M1625,365 V325 Q1625,322 1628,322 H1897 Q1900,322 1900,325 V365 Z"/>
+      <text class="parent" x="1894" y="339" text-anchor="end">PowerSystemStabilizerDynamics</text>
+      <text class="name" x="1762.5" y="354.2" text-anchor="middle">PowerSystemStabilizerUserDefined</text>
+      <line class="separator" x1="1625" y1="365" x2="1900" y2="365"/>
+      <text class="attribute" x="1635" y="381.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="1625" y="322" width="275" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ProprietaryParameterDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/ProprietaryParameterDynamics">
+      <rect class="box" x="196.8" y="1072" width="247" height="104" rx="3"/>
+      <path class="header" d="M196.8,1102 V1075 Q196.8,1072 199.8,1072 H440.8 Q443.8,1072 443.8,1075 V1102 Z"/>
+      <text class="name" x="320.3" y="1091.2" text-anchor="middle">ProprietaryParameterDynamics</text>
+      <line class="separator" x1="196.8" y1="1102" x2="443.8" y2="1102"/>
+      <text class="attribute" x="206.8" y="1118.9">+ booleanParameterValue: Boolean</text>
+      <text class="attribute" x="206.8" y="1134.9">+ floatParameterValue: Float</text>
+      <text class="attribute" x="206.8" y="1150.9">+ integerParameterValue: Integer</text>
+      <text class="attribute" x="206.8" y="1166.9">+ parameterNumber: Integer</text>
+      <rect class="outline" x="196.8" y="1072" width="247" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="SVCUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/SVCUserDefined">
+      <rect class="box" x="3446.5" y="412" width="188" height="69" rx="3"/>
+      <path class="header" d="M3446.5,455 V415 Q3446.5,412 3449.5,412 H3631.5 Q3634.5,412 3634.5,415 V455 Z"/>
+      <text class="parent" x="3628.5" y="429" text-anchor="end">StaticVarCompensatorDynamics</text>
+      <text class="name" x="3540.5" y="444.2" text-anchor="middle">SVCUserDefined</text>
+      <line class="separator" x1="3446.5" y1="455" x2="3634.5" y2="455"/>
+      <text class="attribute" x="3456.5" y="471.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="3446.5" y="412" width="188" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachineUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/SynchronousMachineUserDefined">
+      <rect class="box" x="1775.5" y="468" width="262" height="69" rx="3"/>
+      <path class="header" d="M1775.5,511 V471 Q1775.5,468 1778.5,468 H2034.5 Q2037.5,468 2037.5,471 V511 Z"/>
+      <text class="parent" x="2031.5" y="485" text-anchor="end">SynchronousMachineDynamics</text>
+      <text class="name" x="1906.5" y="500.2" text-anchor="middle">SynchronousMachineUserDefined</text>
+      <line class="separator" x1="1775.5" y1="511" x2="2037.5" y2="511"/>
+      <text class="attribute" x="1785.5" y="527.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="1775.5" y="468" width="262" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="TurbineGovernorUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/TurbineGovernorUserDefined">
+      <rect class="box" x="2146.5" y="478" width="231" height="69" rx="3"/>
+      <path class="header" d="M2146.5,521 V481 Q2146.5,478 2149.5,478 H2374.5 Q2377.5,478 2377.5,481 V521 Z"/>
+      <text class="parent" x="2371.5" y="495" text-anchor="end">TurbineGovernorDynamics</text>
+      <text class="name" x="2262" y="510.2" text-anchor="middle">TurbineGovernorUserDefined</text>
+      <line class="separator" x1="2146.5" y1="521" x2="2377.5" y2="521"/>
+      <text class="attribute" x="2156.5" y="537.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="2146.5" y="478" width="231" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="TurbineLoadControllerUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/TurbineLoadControllerUserDefined">
+      <rect class="box" x="930" y="146" width="271" height="69" rx="3"/>
+      <path class="header" d="M930,189 V149 Q930,146 933,146 H1198 Q1201,146 1201,149 V189 Z"/>
+      <text class="parent" x="1195" y="163" text-anchor="end">TurbineLoadControllerDynamics</text>
+      <text class="name" x="1065.5" y="178.2" text-anchor="middle">TurbineLoadControllerUserDefined</text>
+      <line class="separator" x1="930" y1="189" x2="1201" y2="189"/>
+      <text class="attribute" x="940" y="205.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="930" y="146" width="271" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="UnderexcitationLimiterUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/UnderexcitationLimiterUserDefined">
+      <rect class="box" x="501" y="398" width="275" height="69" rx="3"/>
+      <path class="header" d="M501,441 V401 Q501,398 504,398 H773 Q776,398 776,401 V441 Z"/>
+      <text class="parent" x="770" y="415" text-anchor="end">UnderexcitationLimiterDynamics</text>
+      <text class="name" x="638.5" y="430.2" text-anchor="middle">UnderexcitationLimiterUserDefined</text>
+      <line class="separator" x1="501" y1="441" x2="776" y2="441"/>
+      <text class="attribute" x="511" y="457.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="501" y="398" width="275" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="VSCUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/VSCUserDefined">
+      <rect class="box" x="1310.5" y="322" width="154" height="69" rx="3"/>
+      <path class="header" d="M1310.5,365 V325 Q1310.5,322 1313.5,322 H1461.5 Q1464.5,322 1464.5,325 V365 Z"/>
+      <text class="parent" x="1458.5" y="339" text-anchor="end">VSCDynamics</text>
+      <text class="name" x="1387.5" y="354.2" text-anchor="middle">VSCUserDefined</text>
+      <line class="separator" x1="1310.5" y1="365" x2="1464.5" y2="365"/>
+      <text class="attribute" x="1320.5" y="381.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="1310.5" y="322" width="154" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="VoltageAdjusterUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/VoltageAdjusterUserDefined">
+      <rect class="box" x="2478" y="498" width="225" height="69" rx="3"/>
+      <path class="header" d="M2478,541 V501 Q2478,498 2481,498 H2700 Q2703,498 2703,501 V541 Z"/>
+      <text class="parent" x="2697" y="515" text-anchor="end">VoltageAdjusterDynamics</text>
+      <text class="name" x="2590.5" y="530.2" text-anchor="middle">VoltageAdjusterUserDefined</text>
+      <line class="separator" x1="2478" y1="541" x2="2703" y2="541"/>
+      <text class="attribute" x="2488" y="557.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="2478" y="498" width="225" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="VoltageCompensatorUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/VoltageCompensatorUserDefined">
+      <rect class="box" x="3184.5" y="538" width="260" height="69" rx="3"/>
+      <path class="header" d="M3184.5,581 V541 Q3184.5,538 3187.5,538 H3441.5 Q3444.5,538 3444.5,541 V581 Z"/>
+      <text class="parent" x="3438.5" y="555" text-anchor="end">VoltageCompensatorDynamics</text>
+      <text class="name" x="3314.5" y="570.2" text-anchor="middle">VoltageCompensatorUserDefined</text>
+      <line class="separator" x1="3184.5" y1="581" x2="3444.5" y2="581"/>
+      <text class="attribute" x="3194.5" y="597.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="3184.5" y="538" width="260" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="WindPlantUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/WindPlantUserDefined">
+      <rect class="box" x="4190.5" y="452" width="183" height="69" rx="3"/>
+      <path class="header" d="M4190.5,495 V455 Q4190.5,452 4193.5,452 H4370.5 Q4373.5,452 4373.5,455 V495 Z"/>
+      <text class="parent" x="4367.5" y="469" text-anchor="end">WindPlantDynamics</text>
+      <text class="name" x="4282" y="484.2" text-anchor="middle">WindPlantUserDefined</text>
+      <line class="separator" x1="4190.5" y1="495" x2="4373.5" y2="495"/>
+      <text class="attribute" x="4200.5" y="511.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="4190.5" y="452" width="183" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="WindType1or2UserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/WindType1or2UserDefined">
+      <rect class="box" x="768" y="272" width="213" height="69" rx="3"/>
+      <path class="header" d="M768,315 V275 Q768,272 771,272 H978 Q981,272 981,275 V315 Z"/>
+      <text class="parent" x="975" y="289" text-anchor="end">WindTurbineType1or2Dynamics</text>
+      <text class="name" x="874.5" y="304.2" text-anchor="middle">WindType1or2UserDefined</text>
+      <line class="separator" x1="768" y1="315" x2="981" y2="315"/>
+      <text class="attribute" x="778" y="331.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="768" y="272" width="213" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="WindType3or4UserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/WindType3or4UserDefined">
+      <rect class="box" x="3984.5" y="578" width="213" height="69" rx="3"/>
+      <path class="header" d="M3984.5,621 V581 Q3984.5,578 3987.5,578 H4194.5 Q4197.5,578 4197.5,581 V621 Z"/>
+      <text class="parent" x="4191.5" y="595" text-anchor="end">WindTurbineType3or4Dynamics</text>
+      <text class="name" x="4091" y="610.2" text-anchor="middle">WindType3or4UserDefined</text>
+      <line class="separator" x1="3984.5" y1="621" x2="4197.5" y2="621"/>
+      <text class="attribute" x="3994.5" y="637.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="3984.5" y="578" width="213" height="69" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="359" y="792">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="2942.5" y="601">+asynchronousMachineUserDefined 0..1</text>
+    <text class="label" x="432.1" y="1066">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="3976.5" y="535">+cscUserDefined 0..1</text>
+    <text class="label" x="203" y="1066" text-anchor="end">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="213" y="481">+discontinuousExcitationControlUserDefined 0..1</text>
+    <text class="label" x="420.9" y="1066">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="3678.5" y="369">+excitationSystemUserDefined 0..1</text>
+    <text class="label" x="298.3" y="1066" text-anchor="end">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="2470" y="435">+loadUserDefined 0..1</text>
+    <text class="label" x="370.2" y="771">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="3176.5" y="475">+mechanicalLoadUserDefined 0..1</text>
+    <text class="label" x="253.4" y="1051" text-anchor="end">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="1538.5" y="531">+overexcitationLimiterUserDefined 0..1</text>
+    <text class="label" x="347.7" y="813">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="2794.5" y="455">+pfVArControllerType1UserDefined 0..1</text>
+    <text class="label" x="230.9" y="1029" text-anchor="end">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="1302.5" y="103">+pfVArControllerType2UserDefined 0..1</text>
+    <text class="label" x="264.6" y="1066" text-anchor="end">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="1767.5" y="405">+powerSystemStabilizerUserDefined 0..1</text>
+    <text class="label" x="392.6" y="729">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="3545.5" y="495">+svcUserDefined 0..1</text>
+    <text class="label" x="275.8" y="1051" text-anchor="end">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="1911.5" y="551">+synchronousMachineUserDefined 0..1</text>
+    <text class="label" x="287" y="1029" text-anchor="end">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="2267" y="561">+turbineGovernorUserDefined 0..1</text>
+    <text class="label" x="219.7" y="1051" text-anchor="end">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="1070.5" y="229">+turbineLoadControllerUserDefined 0..1</text>
+    <text class="label" x="207.2" y="1029" text-anchor="end">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="643.5" y="481">+underexcitationLimiterUserDefined 0..1</text>
+    <text class="label" x="353.5" y="1051">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="2595.5" y="581">+voltageAdjusterUserDefined 0..1</text>
+    <text class="label" x="381.4" y="750">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="3319.5" y="621">+voltageCompensatorUserDefined 0..1</text>
+    <text class="label" x="242.1" y="1066" text-anchor="end">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="1392.5" y="405">+vscUserDefined 0..1</text>
+    <text class="label" x="437.5" y="1023">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="4287" y="535">+windPlantUserDefined 0..1</text>
+    <text class="label" x="208.5" y="1051" text-anchor="end">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="879.5" y="355">+windType1or2UserDefined 0..1</text>
+    <text class="label" x="433.3" y="1051">+proprietaryParameterDynamics 0..*</text>
+    <text class="label" x="4096" y="661">+windType3or4UserDefined 0..1</text>
+  </g>
+</svg>

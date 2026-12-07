@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1086" height="1148" viewBox="0 0 1086 1148">
+  <title>NamingHierarchyPart1</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="Bay" data-target="EquipmentContainer" d="M431.5,1024 L431.5,382" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ConnectivityNodeContainer" data-target="PowerSystemResource" d="M389.5,266 L389.5,240 L112,240 L112,214" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Equipment" data-target="PowerSystemResource" d="M112,520 L112,240"/>
+    <path class="edge generalisation" data-source="EquipmentContainer" data-target="ConnectivityNodeContainer" d="M389.5,344 L389.5,304" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Feeder" data-target="EquipmentContainer" d="M494.5,472 L494.5,446 L431.5,446"/>
+    <path class="edge generalisation" data-source="GeographicalRegion" data-target="IdentifiedObject" d="M982.7,220 L982.7,150 L112,150 L112,124" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Line" data-target="EquipmentContainer" d="M844.8,489 L844.8,446 L494.5,446"/>
+    <path class="edge generalisation" data-source="Plant" data-target="EquipmentContainer" d="M736.5,472 L736.5,446"/>
+    <path class="edge generalisation" data-source="PowerSystemResource" data-target="IdentifiedObject" d="M112,176 L112,150"/>
+    <path class="edge generalisation" data-source="SubGeographicalRegion" data-target="IdentifiedObject" d="M887.2,344 L887.2,150"/>
+    <path class="edge generalisation" data-source="Substation" data-target="EquipmentContainer" d="M798.5,721 L798.5,446"/>
+    <path class="edge generalisation" data-source="VoltageLevel" data-target="EquipmentContainer" d="M506.2,866 L506.2,823 L431.5,823"/>
+    <path class="edge association" data-source="Bay" data-target="Substation" d="M577,1024 L577,981 L798.5,981 L798.5,759"/>
+    <path class="edge association" data-source="Bay" data-target="VoltageLevel" d="M514,1024 L530.2,938"/>
+    <path class="edge association" data-source="Equipment" data-target="EquipmentContainer" d="M227.5,520 L227.5,456 L389.5,456 L389.5,382"/>
+    <path class="edge association" data-source="Equipment" data-target="EquipmentContainer" d="M169.8,520 L169.8,446 L347.5,446 L347.5,382"/>
+    <path class="edge association" data-source="Substation" data-target="Feeder" d="M781.8,721 L781.8,595 L519.5,595 L519.5,510"/>
+    <path class="edge association" data-source="Substation" data-target="Feeder" d="M765.2,721 L765.2,605 L494.5,605 L494.5,510"/>
+    <path class="edge association" data-source="Feeder" data-target="Substation" d="M469.5,510 L469.5,615 L748.5,615 L748.5,721"/>
+    <path class="edge association" data-source="SubGeographicalRegion" data-target="GeographicalRegion" d="M928.9,344 L972.9,258"/>
+    <path class="edge association" data-source="Line" data-target="SubGeographicalRegion" d="M869.1,489 L911.6,382"/>
+    <path class="edge association" data-source="Substation" data-target="SubGeographicalRegion" d="M815.2,721 L815.2,553 L951.2,553 L951.2,382"/>
+    <path class="edge association" data-source="VoltageLevel" data-target="Substation" d="M591.4,866 L753.1,759"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Bay" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Bay">
+      <rect class="box" x="358.8" y="1024" width="291" height="104" rx="3"/>
+      <path class="header" d="M358.8,1054 V1027 Q358.8,1024 361.8,1024 H646.8 Q649.8,1024 649.8,1027 V1054 Z"/>
+      <text class="name" x="504.3" y="1043.2" text-anchor="middle">Bay</text>
+      <line class="separator" x1="358.8" y1="1054" x2="649.8" y2="1054"/>
+      <text class="attribute" x="368.8" y="1070.9">+ bayEnergyMeasFlag: Boolean</text>
+      <text class="attribute" x="368.8" y="1086.9">+ bayPowerMeasFlag: Boolean</text>
+      <text class="attribute" x="368.8" y="1102.9">+ breakerConfiguration: BreakerConfiguration</text>
+      <text class="attribute" x="368.8" y="1118.9">+ busBarConfiguration: BusbarConfiguration</text>
+      <rect class="outline" x="358.8" y="1024" width="291" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="ConnectivityNodeContainer" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/ConnectivityNodeContainer">
+      <rect class="box" x="280.5" y="266" width="218" height="38" rx="3"/>
+      <rect class="header" x="280.5" y="266" width="218" height="38" rx="3"/>
+      <text class="name" x="389.5" y="289.2" text-anchor="middle">ConnectivityNodeContainer</text>
+      <rect class="outline" x="280.5" y="266" width="218" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Equipment" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Equipment">
+      <rect class="box" x="54.3" y="520" width="231" height="104" rx="3"/>
+      <path class="header" d="M54.3,550 V523 Q54.3,520 57.3,520 H282.3 Q285.3,520 285.3,523 V550 Z"/>
+      <text class="name" x="169.8" y="539.2" text-anchor="middle">Equipment</text>
+      <line class="separator" x1="54.3" y1="550" x2="285.3" y2="550"/>
+      <text class="attribute" x="64.3" y="566.9">+ aggregate: Boolean</text>
+      <text class="attribute" x="64.3" y="582.9">+ inService: Boolean</text>
+      <text class="attribute" x="64.3" y="598.9">+ networkAnalysisEnabled: Boolean</text>
+      <text class="attribute" x="64.3" y="614.9">+ normallyInService: Boolean</text>
+      <rect class="outline" x="54.3" y="520" width="231" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="EquipmentContainer" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/EquipmentContainer">
+      <rect class="box" x="305.5" y="344" width="168" height="38" rx="3"/>
+      <rect class="header" x="305.5" y="344" width="168" height="38" rx="3"/>
+      <text class="name" x="389.5" y="367.2" text-anchor="middle">EquipmentContainer</text>
+      <rect class="outline" x="305.5" y="344" width="168" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Feeder" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Feeder">
+      <rect class="box" x="444.5" y="472" width="100" height="38" rx="3"/>
+      <rect class="header" x="444.5" y="472" width="100" height="38" rx="3"/>
+      <text class="name" x="494.5" y="495.2" text-anchor="middle">Feeder</text>
+      <rect class="outline" x="444.5" y="472" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="GeographicalRegion" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/GeographicalRegion">
+      <rect class="box" x="900.2" y="220" width="165" height="38" rx="3"/>
+      <rect class="header" x="900.2" y="220" width="165" height="38" rx="3"/>
+      <text class="name" x="982.7" y="243.2" text-anchor="middle">GeographicalRegion</text>
+      <rect class="outline" x="900.2" y="220" width="165" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="IdentifiedObject" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/IdentifiedObject">
+      <rect class="box" x="41.5" y="20" width="141" height="104" rx="3"/>
+      <path class="header" d="M41.5,50 V23 Q41.5,20 44.5,20 H179.5 Q182.5,20 182.5,23 V50 Z"/>
+      <text class="name" x="112" y="39.2" text-anchor="middle">IdentifiedObject</text>
+      <line class="separator" x1="41.5" y1="50" x2="182.5" y2="50"/>
+      <text class="attribute" x="51.5" y="66.9">+ aliasName: String</text>
+      <text class="attribute" x="51.5" y="82.9">+ description: String</text>
+      <text class="attribute" x="51.5" y="98.9">+ mRID: String</text>
+      <text class="attribute" x="51.5" y="114.9">+ name: String</text>
+      <rect class="outline" x="41.5" y="20" width="141" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="Line" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Line">
+      <rect class="box" x="811.5" y="489" width="100" height="38" rx="3"/>
+      <rect class="header" x="811.5" y="489" width="100" height="38" rx="3"/>
+      <text class="name" x="861.5" y="512.2" text-anchor="middle">Line</text>
+      <rect class="outline" x="811.5" y="489" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Plant" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Plant">
+      <rect class="box" x="686.5" y="472" width="100" height="38" rx="3"/>
+      <rect class="header" x="686.5" y="472" width="100" height="38" rx="3"/>
+      <text class="name" x="736.5" y="495.2" text-anchor="middle">Plant</text>
+      <rect class="outline" x="686.5" y="472" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="PowerSystemResource" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/PowerSystemResource">
+      <rect class="box" x="20" y="176" width="184" height="38" rx="3"/>
+      <rect class="header" x="20" y="176" width="184" height="38" rx="3"/>
+      <text class="name" x="112" y="199.2" text-anchor="middle">PowerSystemResource</text>
+      <rect class="outline" x="20" y="176" width="184" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="SubGeographicalRegion" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/SubGeographicalRegion">
+      <rect class="box" x="823.2" y="344" width="192" height="38" rx="3"/>
+      <rect class="header" x="823.2" y="344" width="192" height="38" rx="3"/>
+      <text class="name" x="919.2" y="367.2" text-anchor="middle">SubGeographicalRegion</text>
+      <rect class="outline" x="823.2" y="344" width="192" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Substation" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Substation">
+      <rect class="box" x="731.8" y="721" width="100" height="38" rx="3"/>
+      <rect class="header" x="731.8" y="721" width="100" height="38" rx="3"/>
+      <text class="name" x="781.8" y="744.2" text-anchor="middle">Substation</text>
+      <rect class="outline" x="731.8" y="721" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="VoltageLevel" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/VoltageLevel">
+      <rect class="box" x="444.5" y="866" width="185" height="72" rx="3"/>
+      <path class="header" d="M444.5,896 V869 Q444.5,866 447.5,866 H626.5 Q629.5,866 629.5,869 V896 Z"/>
+      <text class="name" x="537" y="885.2" text-anchor="middle">VoltageLevel</text>
+      <line class="separator" x1="444.5" y1="896" x2="629.5" y2="896"/>
+      <text class="attribute" x="454.5" y="912.9">+ highVoltageLimit: Voltage</text>
+      <text class="attribute" x="454.5" y="928.9">+ lowVoltageLimit: Voltage</text>
+      <rect class="outline" x="444.5" y="866" width="185" height="72" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="582" y="1017">+bays 0..*</text>
+    <text class="label" x="803.5" y="794">+substation 0..1</text>
+    <text class="label" x="511.6" y="1017.5" text-anchor="end">+bays 0..*</text>
+    <text class="label" x="532.6" y="951.5">+voltageLevel 0..1</text>
+    <text class="label" x="232.5" y="492">+additionalGroupedEquipment 0..*</text>
+    <text class="label" x="384.5" y="410" text-anchor="end">+additionalEquipmentContainer 0..*</text>
+    <text class="label" x="174.8" y="513">+equipments 0..*</text>
+    <text class="label" x="342.5" y="395" text-anchor="end">+equipmentContainer 0..1</text>
+    <text class="label" x="759.8" y="700" text-anchor="end">+namingSecondarySubstation 0..*</text>
+    <text class="label" x="524.5" y="566">+namingFeeder 0..1</text>
+    <text class="label" x="743.2" y="715" text-anchor="end">+normalEnergizedSubstation 0..*</text>
+    <text class="label" x="499.5" y="545">+normalEnergizingFeeder 0..*</text>
+    <text class="label" x="474.5" y="524">+normalEnergizedFeeder 0..*</text>
+    <text class="label" x="743.5" y="678" text-anchor="end">+normalEnergizingSubstation 0..1</text>
+    <text class="label" x="939.8" y="339.3">+regions 0..*</text>
+    <text class="label" x="974.2" y="272">+region 0..1</text>
+    <text class="label" x="878.5" y="483.4">+lines 0..*</text>
+    <text class="label" x="902.2" y="394.6" text-anchor="end">+region 0..1</text>
+    <text class="label" x="820.2" y="651">+substations 0..*</text>
+    <text class="label" x="956.2" y="417">+region 0..1</text>
+    <text class="label" x="616.4" y="863.1">+voltageLevels 0..*</text>
+    <text class="label" x="728.1" y="768.9" text-anchor="end">+substation 1</text>
+  </g>
+</svg>

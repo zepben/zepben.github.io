@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1287" height="1088" viewBox="0 0 1287 1088">
+  <title>RASGate</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="PinBranchGroup" data-target="GateInputPin" d="M1187.7,1012 L1187.7,407 L931.7,407 L931.7,381" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="PinEquipment" data-target="GateInputPin" d="M1117.8,636 L1117.8,593 L1187.7,593"/>
+    <path class="edge generalisation" data-source="PinGate" data-target="GateInputPin" d="M556,450 L556,407 L931.7,407"/>
+    <path class="edge generalisation" data-source="PinMeasurement" data-target="GateInputPin" d="M789.2,640 L789.2,576 L931.7,576 L931.7,407"/>
+    <path class="edge generalisation" data-source="PinTerminal" data-target="GateInputPin" d="M931.7,794 L931.7,576"/>
+    <path class="edge association" data-source="PinBranchGroup" data-target="BranchGroup" d="M1083.2,1012 L799.3,903.6"/>
+    <path class="edge association" data-source="PinEquipment" data-target="Equipment" d="M1060.2,636 L1060.2,550"/>
+    <path class="edge association" data-source="GateInputPin" data-target="Gate" d="M931.7,232 L931.7,125"/>
+    <path class="edge association" data-source="PinGate" data-target="Gate" d="M522.7,450 L522.7,189 L881.3,189 L881.3,125"/>
+    <path class="edge association" data-source="MeasurementCalculatorInput" data-target="Measurement" d="M286.7,640 L286.7,502"/>
+    <path class="edge association" data-source="PinMeasurement" data-target="Measurement" d="M715.4,640 L418,492.4"/>
+    <path class="edge association" data-source="MeasurementCalculatorInput" data-target="MeasurementCalculator" d="M363.3,640 L363.3,566 L561.8,566 A4.5,4.5 0 0 1 570.8,566 L689.7,566 L689.7,502"/>
+    <path class="edge association" data-source="PinMeasurement" data-target="MeasurementCalculator" d="M753.7,640 L753.7,502"/>
+    <path class="edge association" data-source="PinTerminal" data-target="Terminal" d="M878,794 L878,751 L111,751 L111,708"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="AnalogToDigitalLogicKind" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/AnalogToDigitalLogicKind">
+      <rect class="box" x="337" y="20" width="205" height="149" rx="3"/>
+      <path class="header" d="M337,63 V23 Q337,20 340,20 H539 Q542,20 542,23 V63 Z"/>
+      <text class="stereotype" x="439.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="439.5" y="52.2" text-anchor="middle">AnalogToDigitalLogicKind</text>
+      <line class="separator" x1="337" y1="63" x2="542" y2="63"/>
+      <text class="attribute" x="347" y="79.9">eq</text>
+      <text class="attribute" x="347" y="95.9">ge</text>
+      <text class="attribute" x="347" y="111.9">gt</text>
+      <text class="attribute" x="347" y="127.9">le</text>
+      <text class="attribute" x="347" y="143.9">lt</text>
+      <text class="attribute" x="347" y="159.9">ne</text>
+      <rect class="outline" x="337" y="20" width="205" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="BranchGroup" data-uml-href="/cim100/TC57CIM/IEC61970/Base/OperationalLimits/BranchGroup">
+      <rect class="box" x="526.3" y="777" width="273" height="149" rx="3"/>
+      <path class="header" d="M526.3,820 V780 Q526.3,777 529.3,777 H796.3 Q799.3,777 799.3,780 V820 Z"/>
+      <text class="parent" x="793.3" y="794" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="662.8" y="809.2" text-anchor="middle">BranchGroup</text>
+      <line class="separator" x1="526.3" y1="820" x2="799.3" y2="820"/>
+      <text class="attribute" x="536.3" y="836.9">+ maximumActivePower: ActivePower</text>
+      <text class="attribute" x="536.3" y="852.9">+ maximumReactivePower: ReactivePower</text>
+      <text class="attribute" x="536.3" y="868.9">+ minimumActivePower: ActivePower</text>
+      <text class="attribute" x="536.3" y="884.9">+ minimumReactivePower: ReactivePower</text>
+      <text class="attribute" x="536.3" y="900.9">+ monitorActivePower: Boolean</text>
+      <text class="attribute" x="536.3" y="916.9">+ monitorReactivePower: Boolean</text>
+      <rect class="outline" x="526.3" y="777" width="273" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="CalculationKind" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/CalculationKind">
+      <rect class="box" x="209" y="205" width="133" height="117" rx="3"/>
+      <path class="header" d="M209,248 V208 Q209,205 212,205 H339 Q342,205 342,208 V248 Z"/>
+      <text class="stereotype" x="275.5" y="222" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="275.5" y="237.2" text-anchor="middle">CalculationKind</text>
+      <line class="separator" x1="209" y1="248" x2="342" y2="248"/>
+      <text class="attribute" x="219" y="264.9">div</text>
+      <text class="attribute" x="219" y="280.9">mul</text>
+      <text class="attribute" x="219" y="296.9">sqrt</text>
+      <text class="attribute" x="219" y="312.9">sum</text>
+      <rect class="outline" x="209" y="205" width="133" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="Equipment" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Equipment">
+      <rect class="box" x="944.7" y="433" width="231" height="117" rx="3"/>
+      <path class="header" d="M944.7,476 V436 Q944.7,433 947.7,433 H1172.7 Q1175.7,433 1175.7,436 V476 Z"/>
+      <text class="parent" x="1169.7" y="450" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="1060.2" y="465.2" text-anchor="middle">Equipment</text>
+      <line class="separator" x1="944.7" y1="476" x2="1175.7" y2="476"/>
+      <text class="attribute" x="954.7" y="492.9">+ aggregate: Boolean</text>
+      <text class="attribute" x="954.7" y="508.9">+ inService: Boolean</text>
+      <text class="attribute" x="954.7" y="524.9">+ networkAnalysisEnabled: Boolean</text>
+      <text class="attribute" x="954.7" y="540.9">+ normallyInService: Boolean</text>
+      <rect class="outline" x="944.7" y="433" width="231" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="Gate" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/Gate">
+      <rect class="box" x="831" y="56" width="151" height="69" rx="3"/>
+      <path class="header" d="M831,99 V59 Q831,56 834,56 H979 Q982,56 982,59 V99 Z"/>
+      <text class="parent" x="976" y="73" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="906.5" y="88.2" text-anchor="middle">Gate</text>
+      <line class="separator" x1="831" y1="99" x2="982" y2="99"/>
+      <text class="attribute" x="841" y="115.9">+ kind: GateLogicKind</text>
+      <rect class="outline" x="831" y="56" width="151" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="GateInputPin" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/GateInputPin">
+      <rect class="box" x="800.2" y="232" width="263" height="149" rx="3"/>
+      <path class="header" d="M800.2,275 V235 Q800.2,232 803.2,232 H1060.2 Q1063.2,232 1063.2,235 V275 Z"/>
+      <text class="parent" x="1057.2" y="249" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="931.7" y="264.2" text-anchor="middle">GateInputPin</text>
+      <line class="separator" x1="800.2" y1="275" x2="1063.2" y2="275"/>
+      <text class="attribute" x="810.2" y="291.9">+ aDLogicKind: AnalogToDigitalLogicKind</text>
+      <text class="attribute" x="810.2" y="307.9">+ absoluteValue: Boolean</text>
+      <text class="attribute" x="810.2" y="323.9">+ duration: Seconds</text>
+      <text class="attribute" x="810.2" y="339.9">+ negate: Boolean</text>
+      <text class="attribute" x="810.2" y="355.9">+ thresholdPercentage: PerCent</text>
+      <text class="attribute" x="810.2" y="371.9">+ thresholdValue: Float</text>
+      <rect class="outline" x="800.2" y="232" width="263" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="GateLogicKind" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/GateLogicKind">
+      <rect class="box" x="20" y="20" width="124" height="165" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H141 Q144,20 144,23 V63 Z"/>
+      <text class="stereotype" x="82" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="82" y="52.2" text-anchor="middle">GateLogicKind</text>
+      <line class="separator" x1="20" y1="63" x2="144" y2="63"/>
+      <text class="attribute" x="30" y="79.9">and</text>
+      <text class="attribute" x="30" y="95.9">nand</text>
+      <text class="attribute" x="30" y="111.9">nor</text>
+      <text class="attribute" x="30" y="127.9">not</text>
+      <text class="attribute" x="30" y="143.9">or</text>
+      <text class="attribute" x="30" y="159.9">xnor</text>
+      <text class="attribute" x="30" y="175.9">xor</text>
+      <rect class="outline" x="20" y="20" width="124" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="Measurement" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Meas/Measurement">
+      <rect class="box" x="221" y="385" width="197" height="117" rx="3"/>
+      <path class="header" d="M221,428 V388 Q221,385 224,385 H415 Q418,385 418,388 V428 Z"/>
+      <text class="parent" x="412" y="402" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="319.5" y="417.2" text-anchor="middle">Measurement</text>
+      <line class="separator" x1="221" y1="428" x2="418" y2="428"/>
+      <text class="attribute" x="231" y="444.9">+ measurementType: String</text>
+      <text class="attribute" x="231" y="460.9">+ phases: PhaseCode</text>
+      <text class="attribute" x="231" y="476.9">+ unitMultiplier: UnitMultiplier</text>
+      <text class="attribute" x="231" y="492.9">+ unitSymbol: UnitSymbol</text>
+      <rect class="outline" x="221" y="385" width="197" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="MeasurementCalculator" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/MeasurementCalculator">
+      <rect class="box" x="625.7" y="433" width="192" height="69" rx="3"/>
+      <path class="header" d="M625.7,476 V436 Q625.7,433 628.7,433 H814.7 Q817.7,433 817.7,436 V476 Z"/>
+      <text class="parent" x="811.7" y="450" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="721.7" y="465.2" text-anchor="middle">MeasurementCalculator</text>
+      <line class="separator" x1="625.7" y1="476" x2="817.7" y2="476"/>
+      <text class="attribute" x="635.7" y="492.9">+ kind: CalculationKind</text>
+      <rect class="outline" x="625.7" y="433" width="192" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="MeasurementCalculatorInput" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/MeasurementCalculatorInput">
+      <rect class="box" x="210" y="640" width="230" height="85" rx="3"/>
+      <path class="header" d="M210,683 V643 Q210,640 213,640 H437 Q440,640 440,643 V683 Z"/>
+      <text class="parent" x="434" y="657" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="325" y="672.2" text-anchor="middle">MeasurementCalculatorInput</text>
+      <line class="separator" x1="210" y1="683" x2="440" y2="683"/>
+      <text class="attribute" x="220" y="699.9">+ absoluteValue: Boolean</text>
+      <text class="attribute" x="220" y="715.9">+ order: Integer</text>
+      <rect class="outline" x="210" y="640" width="230" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="PinBranchGroup" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/PinBranchGroup">
+      <rect class="box" x="1063" y="1012" width="187" height="56" rx="3"/>
+      <path class="header" d="M1063,1042 V1015 Q1063,1012 1066,1012 H1247 Q1250,1012 1250,1015 V1042 Z"/>
+      <text class="name" x="1156.5" y="1031.2" text-anchor="middle">PinBranchGroup</text>
+      <line class="separator" x1="1063" y1="1042" x2="1250" y2="1042"/>
+      <text class="attribute" x="1073" y="1058.9">+ kind: PinBranchGroupKind</text>
+      <rect class="outline" x="1063" y="1012" width="187" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="PinBranchGroupKind" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/PinBranchGroupKind">
+      <rect class="box" x="20" y="205" width="169" height="85" rx="3"/>
+      <path class="header" d="M20,248 V208 Q20,205 23,205 H186 Q189,205 189,208 V248 Z"/>
+      <text class="stereotype" x="104.5" y="222" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="104.5" y="237.2" text-anchor="middle">PinBranchGroupKind</text>
+      <line class="separator" x1="20" y1="248" x2="189" y2="248"/>
+      <text class="attribute" x="30" y="264.9">activePower</text>
+      <text class="attribute" x="30" y="280.9">reactivePower</text>
+      <rect class="outline" x="20" y="205" width="169" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="PinEquipment" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/PinEquipment">
+      <rect class="box" x="1002.5" y="636" width="173" height="56" rx="3"/>
+      <path class="header" d="M1002.5,666 V639 Q1002.5,636 1005.5,636 H1172.5 Q1175.5,636 1175.5,639 V666 Z"/>
+      <text class="name" x="1089" y="655.2" text-anchor="middle">PinEquipment</text>
+      <line class="separator" x1="1002.5" y1="666" x2="1175.5" y2="666"/>
+      <text class="attribute" x="1012.5" y="682.9">+ kind: PinEquipmentKind</text>
+      <rect class="outline" x="1002.5" y="636" width="173" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="PinEquipmentKind" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/PinEquipmentKind">
+      <rect class="box" x="164" y="20" width="153" height="165" rx="3"/>
+      <path class="header" d="M164,63 V23 Q164,20 167,20 H314 Q317,20 317,23 V63 Z"/>
+      <text class="stereotype" x="240.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="240.5" y="52.2" text-anchor="middle">PinEquipmentKind</text>
+      <line class="separator" x1="164" y1="63" x2="317" y2="63"/>
+      <text class="attribute" x="174" y="79.9">activePowerLimit</text>
+      <text class="attribute" x="174" y="95.9">apparentPowerLimit</text>
+      <text class="attribute" x="174" y="111.9">connected</text>
+      <text class="attribute" x="174" y="127.9">currentLimit</text>
+      <text class="attribute" x="174" y="143.9">inService</text>
+      <text class="attribute" x="174" y="159.9">ratedCurrent</text>
+      <text class="attribute" x="174" y="175.9">voltageLimit</text>
+      <rect class="outline" x="164" y="20" width="153" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="PinGate" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/PinGate">
+      <rect class="box" x="489.3" y="450" width="100" height="38" rx="3"/>
+      <rect class="header" x="489.3" y="450" width="100" height="38" rx="3"/>
+      <text class="name" x="539.3" y="473.2" text-anchor="middle">PinGate</text>
+      <rect class="outline" x="489.3" y="450" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="PinMeasurement" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/PinMeasurement">
+      <rect class="box" x="682.7" y="640" width="142" height="38" rx="3"/>
+      <rect class="header" x="682.7" y="640" width="142" height="38" rx="3"/>
+      <text class="name" x="753.7" y="663.2" text-anchor="middle">PinMeasurement</text>
+      <rect class="outline" x="682.7" y="640" width="142" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="PinTerminal" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/PinTerminal">
+      <rect class="box" x="824.3" y="794" width="161" height="56" rx="3"/>
+      <path class="header" d="M824.3,824 V797 Q824.3,794 827.3,794 H982.3 Q985.3,794 985.3,797 V824 Z"/>
+      <text class="name" x="904.8" y="813.2" text-anchor="middle">PinTerminal</text>
+      <line class="separator" x1="824.3" y1="824" x2="985.3" y2="824"/>
+      <text class="attribute" x="834.3" y="840.9">+ kind: PinTerminalKind</text>
+      <rect class="outline" x="824.3" y="794" width="161" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="PinTerminalKind" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/PinTerminalKind">
+      <rect class="box" x="362" y="189" width="139" height="117" rx="3"/>
+      <path class="header" d="M362,232 V192 Q362,189 365,189 H498 Q501,189 501,192 V232 Z"/>
+      <text class="stereotype" x="431.5" y="206" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="431.5" y="221.2" text-anchor="middle">PinTerminalKind</text>
+      <line class="separator" x1="362" y1="232" x2="501" y2="232"/>
+      <text class="attribute" x="372" y="248.9">activePower</text>
+      <text class="attribute" x="372" y="264.9">apparentPower</text>
+      <text class="attribute" x="372" y="280.9">reactivePower</text>
+      <text class="attribute" x="372" y="296.9">voltage</text>
+      <rect class="outline" x="362" y="189" width="139" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="Terminal" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Terminal">
+      <rect class="box" x="37" y="639" width="148" height="69" rx="3"/>
+      <path class="header" d="M37,682 V642 Q37,639 40,639 H182 Q185,639 185,642 V682 Z"/>
+      <text class="parent" x="179" y="656" text-anchor="end">ACDCTerminal</text>
+      <text class="name" x="111" y="671.2" text-anchor="middle">Terminal</text>
+      <line class="separator" x1="37" y1="682" x2="185" y2="682"/>
+      <text class="attribute" x="47" y="698.9">+ phases: PhaseCode</text>
+      <rect class="outline" x="37" y="639" width="148" height="69" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="1067.4" y="999.8">+pinBranchGroup 0..*</text>
+    <text class="label" x="803.2" y="898.9">+branchGroup 1</text>
+    <text class="label" x="1055.2" y="630" text-anchor="end">+pinEquipment 0..*</text>
+    <text class="label" x="1065.2" y="564">+equipment 1</text>
+    <text class="label" x="936.7" y="225">+gateInputPin 1..*</text>
+    <text class="label" x="936.7" y="160">+gate 1</text>
+    <text class="label" x="517.7" y="444" text-anchor="end">+pinGate 0..*</text>
+    <text class="label" x="876.3" y="138" text-anchor="end">+gateOutput 1</text>
+    <text class="label" x="281.7" y="634" text-anchor="end">+measurementCalculatorInput 0..*</text>
+    <text class="label" x="291.7" y="516">+measurement 1</text>
+    <text class="label" x="678.2" y="634.9" text-anchor="end">+pinMeasurement 0..*</text>
+    <text class="label" x="444.4" y="499.2">+measurement 0..1</text>
+    <text class="label" x="368.3" y="612">+measurementCalculatorInput 1..*</text>
+    <text class="label" x="684.7" y="515" text-anchor="end">+measurementCalculator 1</text>
+    <text class="label" x="758.7" y="612">+pinMeasurement 0..*</text>
+    <text class="label" x="758.7" y="537">+measurementCalculator 0..1</text>
+    <text class="label" x="873" y="773" text-anchor="end">+pinTerminal 0..*</text>
+    <text class="label" x="116" y="722">+terminal 1</text>
+  </g>
+</svg>

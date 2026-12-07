@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1190" height="882" viewBox="0 0 1190 882">
+  <title>RASCore</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge association" data-source="ProtectiveAction" data-target="Gate" d="M397.5,484 L397.5,413 L422.9,413 L422.9,89"/>
+    <path class="edge association" data-source="ProtectiveAction" data-target="Gate" d="M441.8,484 L441.8,89"/>
+    <path class="edge association" data-source="RemedialActionScheme" data-target="Gate" d="M921.9,283 L921.9,254 L517.3,254 L517.3,89"/>
+    <path class="edge association" data-source="StageTrigger" data-target="Gate" d="M754.3,685 L754.3,397 L771.4,397 L771.4,284 L460.6,284 L460.6,89"/>
+    <path class="edge association" data-source="StageTrigger" data-target="Gate" d="M782.4,685 L782.4,274 L479.5,274 L479.5,89"/>
+    <path class="edge association" data-source="StageTrigger" data-target="Gate" d="M810.6,685 L810.6,434 L793.4,434 L793.4,264 L498.4,264 L498.4,89"/>
+    <path class="edge association" data-source="TriggerCondition" data-target="Gate" d="M1062.4,500 L1062.4,434 L1119.4,434 L1119.4,244 L536.1,244 L536.1,89"/>
+    <path class="edge association" data-source="ProtectiveAction" data-target="ProtectiveActionCollection" d="M486,484 L486,397 L525.1,397 L525.1,347"/>
+    <path class="edge association" data-source="StageTrigger" data-target="ProtectiveActionCollection" d="M726.1,685 L726.1,413 L595.4,413 L595.4,347"/>
+    <path class="edge association" data-source="Stage" data-target="RemedialActionScheme" d="M883.4,479 L883.4,384"/>
+    <path class="edge association" data-source="TriggerCondition" data-target="RemedialActionScheme" d="M1015.1,500 L1015.1,434 L960.4,434 L960.4,384"/>
+    <path class="edge association" data-source="StageTrigger" data-target="Stage" d="M838.8,685 L838.8,577 L883.4,577 L883.4,548"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Gate" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/Gate">
+      <rect class="box" x="404" y="20" width="151" height="69" rx="3"/>
+      <path class="header" d="M404,63 V23 Q404,20 407,20 H552 Q555,20 555,23 V63 Z"/>
+      <text class="parent" x="549" y="37" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="479.5" y="52.2" text-anchor="middle">Gate</text>
+      <line class="separator" x1="404" y1="63" x2="555" y2="63"/>
+      <text class="attribute" x="414" y="79.9">+ kind: GateLogicKind</text>
+      <rect class="outline" x="404" y="20" width="151" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ProtectiveAction" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/ProtectiveAction">
+      <rect class="box" x="353.3" y="484" width="177" height="85" rx="3"/>
+      <path class="header" d="M353.3,527 V487 Q353.3,484 356.3,484 H527.3 Q530.3,484 530.3,487 V527 Z"/>
+      <text class="parent" x="524.3" y="501" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="441.8" y="516.2" text-anchor="middle">ProtectiveAction</text>
+      <line class="separator" x1="353.3" y1="527" x2="530.3" y2="527"/>
+      <text class="attribute" x="363.3" y="543.9">+ enabled: Boolean</text>
+      <text class="attribute" x="363.3" y="559.9">+ normalEnabled: Boolean</text>
+      <rect class="outline" x="353.3" y="484" width="177" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="ProtectiveActionCollection" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/ProtectiveActionCollection">
+      <rect class="box" x="454.8" y="296" width="211" height="51" rx="3"/>
+      <rect class="header" x="454.8" y="296" width="211" height="51" rx="3"/>
+      <text class="parent" x="659.8" y="317" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="560.3" y="332.2" text-anchor="middle">ProtectiveActionCollection</text>
+      <rect class="outline" x="454.8" y="296" width="211" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="RemedialActionScheme" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/RemedialActionScheme">
+      <rect class="box" x="806.4" y="283" width="231" height="101" rx="3"/>
+      <path class="header" d="M806.4,326 V286 Q806.4,283 809.4,283 H1034.4 Q1037.4,283 1037.4,286 V326 Z"/>
+      <text class="parent" x="1031.4" y="300" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="921.9" y="315.2" text-anchor="middle">RemedialActionScheme</text>
+      <line class="separator" x1="806.4" y1="326" x2="1037.4" y2="326"/>
+      <text class="attribute" x="816.4" y="342.9">+ armed: Boolean</text>
+      <text class="attribute" x="816.4" y="358.9">+ kind: RemedialActionSchemeKind</text>
+      <text class="attribute" x="816.4" y="374.9">+ normalArmed: Boolean</text>
+      <rect class="outline" x="806.4" y="283" width="231" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="RemedialActionSchemeKind" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/RemedialActionSchemeKind">
+      <rect class="box" x="20" y="20" width="221" height="85" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H238 Q241,20 241,23 V63 Z"/>
+      <text class="stereotype" x="130.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="130.5" y="52.2" text-anchor="middle">RemedialActionSchemeKind</text>
+      <line class="separator" x1="20" y1="63" x2="241" y2="63"/>
+      <text class="attribute" x="30" y="79.9">rAP</text>
+      <text class="attribute" x="30" y="95.9">rAS</text>
+      <rect class="outline" x="20" y="20" width="221" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="Stage" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/Stage">
+      <rect class="box" x="820.4" y="479" width="126" height="69" rx="3"/>
+      <path class="header" d="M820.4,522 V482 Q820.4,479 823.4,479 H943.4 Q946.4,479 946.4,482 V522 Z"/>
+      <text class="parent" x="940.4" y="496" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="883.4" y="511.2" text-anchor="middle">Stage</text>
+      <line class="separator" x1="820.4" y1="522" x2="946.4" y2="522"/>
+      <text class="attribute" x="830.4" y="538.9">+ priority: Integer</text>
+      <rect class="outline" x="820.4" y="479" width="126" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="StageTrigger" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/StageTrigger">
+      <rect class="box" x="697.9" y="685" width="169" height="101" rx="3"/>
+      <path class="header" d="M697.9,728 V688 Q697.9,685 700.9,685 H863.9 Q866.9,685 866.9,688 V728 Z"/>
+      <text class="parent" x="860.9" y="702" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="782.4" y="717.2" text-anchor="middle">StageTrigger</text>
+      <line class="separator" x1="697.9" y1="728" x2="866.9" y2="728"/>
+      <text class="attribute" x="707.9" y="744.9">+ armed: Boolean</text>
+      <text class="attribute" x="707.9" y="760.9">+ normalArmed: Boolean</text>
+      <text class="attribute" x="707.9" y="776.9">+ priority: Integer</text>
+      <rect class="outline" x="697.9" y="685" width="169" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="TriggerCondition" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfSIPS/TriggerCondition">
+      <rect class="box" x="967.8" y="500" width="142" height="51" rx="3"/>
+      <rect class="header" x="967.8" y="500" width="142" height="51" rx="3"/>
+      <text class="parent" x="1103.8" y="521" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1038.8" y="536.2" text-anchor="middle">TriggerCondition</text>
+      <rect class="outline" x="967.8" y="500" width="142" height="51" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="392.5" y="478" text-anchor="end">+protectiveActionCom 0..*</text>
+    <text class="label" x="417.9" y="102" text-anchor="end">+gateComCondition 0..1</text>
+    <text class="label" x="446.8" y="456">+protectiveActionEnabled 0..*</text>
+    <text class="label" x="419.8" y="117" text-anchor="end">+gateEnabledCondition 0..1</text>
+    <text class="label" x="926.9" y="276">+remedialActionScheme 0..*</text>
+    <text class="label" x="539.3" y="102">+gateArmed 0..1</text>
+    <text class="label" x="749.3" y="664" text-anchor="end">+stageTrigger 0..*</text>
+    <text class="label" x="438.6" y="139" text-anchor="end">+gateTrigger 0..1</text>
+    <text class="label" x="787.4" y="636">+stageTriggerArmed 0..*</text>
+    <text class="label" x="501.5" y="117">+gateArmed 0..1</text>
+    <text class="label" x="815.6" y="615">+stageTriggerCom 0..*</text>
+    <text class="label" x="520.4" y="139">+gateComCondition 0..1</text>
+    <text class="label" x="1067.4" y="472">+triggerCondition 0..*</text>
+    <text class="label" x="541.1" y="229">+gateTrigger 1</text>
+    <text class="label" x="491" y="435">+protectiveAction 1..*</text>
+    <text class="label" x="530.1" y="361">+protectiveActionCollection 1</text>
+    <text class="label" x="721.1" y="679" text-anchor="end">+stageTrigger 0..*</text>
+    <text class="label" x="600.4" y="382">+protectiveActionCollection 1</text>
+    <text class="label" x="888.4" y="472">+stage 1..*</text>
+    <text class="label" x="888.4" y="398">+remedialActionScheme 1</text>
+    <text class="label" x="1010.1" y="457" text-anchor="end">+triggerCondition 0..*</text>
+    <text class="label" x="965.4" y="419">+remedialActionScheme 1</text>
+    <text class="label" x="843.8" y="678">+stageTrigger 1..*</text>
+    <text class="label" x="888.4" y="562">+stage 1</text>
+  </g>
+</svg>

@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="2702" height="1671" viewBox="0 0 2702 1671">
+  <title>Main</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="CurrentEmergencyScheduledInterchange" data-target="IdentifiedObject" d="M771.3,836 L771.3,793 L978.3,793 L978.3,528 L638.8,528 L638.8,271" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="CurtailmentProfile" data-target="Profile" d="M1637,1023 L1637,980 L1577.5,980 A4.5,4.5 0 0 0 1568.5,980 L1250.5,980 A4.5,4.5 0 0 0 1241.5,980 L1206.7,980 L1206.7,934" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Document" data-target="IdentifiedObject" d="M1510.3,323 L1510.3,297 L638.8,297"/>
+    <path class="edge generalisation" data-source="EnergyProfile" data-target="Profile" d="M1206.7,1023 L1206.7,980"/>
+    <path class="edge generalisation" data-source="EnergyTransaction" data-target="Document" d="M1510.3,670 L1510.3,539" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="InternalControlArea" data-target="IdentifiedObject" d="M638.8,712 L638.8,528"/>
+    <path class="edge generalisation" data-source="LossProfile" data-target="Profile" d="M1154.4,1174 L1154.4,980 L1206.7,980"/>
+    <path class="edge generalisation" data-source="Profile" data-target="IdentifiedObject" d="M1223.4,896 L1223.4,853 L1303,853 L1303,297"/>
+    <path class="edge generalisation" data-source="ServicePoint" data-target="IdentifiedObject" d="M978.3,819 L978.3,793"/>
+    <path class="edge generalisation" data-source="TieLine" data-target="IdentifiedObject" d="M1116.4,1513 L1116.4,518 L638.8,518"/>
+    <path class="edge generalisation" data-source="TransmissionPath" data-target="IdentifiedObject" d="M201.6,1047 L201.6,528 L638.8,528"/>
+    <path class="edge association" data-source="SubControlArea" data-target="AreaReserveSpec" d="M2237.4,230 L2237.4,156"/>
+    <path class="edge association" data-source="TieLine" data-target="ControlAreaOperator" d="M1159.2,1513 L1159.2,1366 L1935.5,1366 L1935.5,1323"/>
+    <path class="edge association" data-source="CurrentEmergencyScheduledInterchange" data-target="InternalControlArea" d="M665.9,836 L665.9,750"/>
+    <path class="edge association" data-source="InternalControlArea" data-target="CurrentScheduledInterchange" d="M680,712 L743.6,626"/>
+    <path class="edge association" data-source="CurtailmentProfile" data-target="EnergyTransaction" d="M1688,1023 L1688,970 L1607.9,970 L1607.9,854"/>
+    <path class="edge association" data-source="TieLine" data-target="CustomerConsumer" d="M1130.7,1513 L1130.7,1346 L1209.9,1346 L1209.9,1303"/>
+    <path class="edge association" data-source="DynamicSchedule" data-target="MktMeasurement" d="M2465.2,1566 L2465.2,1481 L2502.7,1481 L2502.7,1438"/>
+    <path class="edge association" data-source="DynamicSchedule" data-target="SubControlArea" d="M2416.7,1566 L2416.7,1386 L2289.9,1386 L2289.9,427"/>
+    <path class="edge association" data-source="DynamicSchedule" data-target="SubControlArea" d="M2513.7,1566 L2513.7,1481 L2632.7,1481 L2632.7,1361 L2316.2,1361 L2316.2,427"/>
+    <path class="edge association" data-source="EnergyTransaction" data-target="EnergyProduct" d="M1552.1,670 L1552.1,565 L1724.3,565 L1724.3,522"/>
+    <path class="edge association" data-source="EnergyProduct" data-target="GenerationProvider" d="M1756.1,471 L1756.1,386 L1967.4,386 L1967.4,343"/>
+    <path class="edge association" data-source="EnergyProduct" data-target="Marketer" d="M1724.3,471 L1724.3,386 L1725.9,386 L1725.9,322"/>
+    <path class="edge association" data-source="EnergyProduct" data-target="Marketer" d="M1692.6,471 L1692.6,322"/>
+    <path class="edge association" data-source="EnergyProfile" data-target="EnergyTransaction" d="M1246,1023 L1246,970 L1538.2,970 L1538.2,854"/>
+    <path class="edge association" data-source="EnergyTransaction" data-target="SubControlArea" d="M1677.5,684.3 L2132.4,387.5"/>
+    <path class="edge association" data-source="EnergyTransaction" data-target="SubControlArea" d="M1677.5,703.4 L2132.4,406.6"/>
+    <path class="edge association" data-source="LossProfile" data-target="EnergyTransaction" d="M1204.4,1174 L1204.4,1110 L1573,1110 L1573,854"/>
+    <path class="edge association" data-source="TieLine" data-target="EnergyTransaction" d="M1144.9,1513 L1144.9,1356 L1837,1356 L1837,960 L1642.7,960 L1642.7,854"/>
+    <path class="edge association" data-source="TransmissionReservation" data-target="EnergyTransaction" d="M260.2,1304 L260.2,1198 L1105.4,1198 L1105.4,960 L1111.9,960 A4.5,4.5 0 0 1 1120.9,960 L1202.2,960 A4.5,4.5 0 0 1 1211.2,960 L1503.4,960 L1503.4,854"/>
+    <path class="edge association" data-source="InadvertentAccount" data-target="SubControlArea" d="M2263.7,1429 L2263.7,427"/>
+    <path class="edge association" data-source="LossProfile" data-target="TransmissionProvider" d="M1179.4,1174 L1179.4,1100 L1472.5,1100 L1472.5,1057"/>
+    <path class="edge association" data-source="MktLine" data-target="TransmissionRightOfWay" d="M386.4,836 L386.4,762"/>
+    <path class="edge association" data-source="Profile" data-target="ProfileData" d="M1190,896 L1190,475"/>
+    <path class="edge association" data-source="TransmissionPath" data-target="ServicePoint" d="M300.8,1047 L300.8,973 L967.2,973 L967.2,857"/>
+    <path class="edge association" data-source="TransmissionPath" data-target="ServicePoint" d="M350.4,1047 L350.4,983 L989.4,983 L989.4,857"/>
+    <path class="edge association" data-source="TransmissionReservation" data-target="ServicePoint" d="M219.8,1304 L219.8,1188 L510.4,1188 L1011.6,1188 L1011.6,857"/>
+    <path class="edge association" data-source="TransmissionReservation" data-target="ServicePoint" d="M139,1304 L139,963 L197.1,963 A4.5,4.5 0 0 1 206.1,963 L268.4,963 A4.5,4.5 0 0 1 277.4,963 L945,963 L945,857"/>
+    <path class="edge association" data-source="TieLine" data-target="SubControlArea" d="M1187.8,1513 L1187.8,1386 L2237.4,1386 L2237.4,427"/>
+    <path class="edge association" data-source="TieLine" data-target="SubControlArea" d="M1173.5,1513 L1173.5,1376 L2038.5,1376 L2211.2,1376 L2211.2,427"/>
+    <path class="edge association" data-source="TransmissionPath" data-target="TransmissionCorridor" d="M251.2,1047 L251.2,983 L272.9,983 L272.9,625"/>
+    <path class="edge association" data-source="TransmissionRightOfWay" data-target="TransmissionCorridor" d="M370.7,711 L317.8,625"/>
+    <path class="edge association" data-source="TransmissionReservation" data-target="TransmissionPath" d="M179.4,1304 L179.4,1178 L276,1178 L276,1135"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="AreaReserveSpec" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/AreaReserveSpec">
+      <rect class="box" x="2118.4" y="20" width="238" height="136" rx="3"/>
+      <path class="header" d="M2118.4,50 V23 Q2118.4,20 2121.4,20 H2353.4 Q2356.4,20 2356.4,23 V50 Z"/>
+      <text class="name" x="2237.4" y="39.2" text-anchor="middle">AreaReserveSpec</text>
+      <line class="separator" x1="2118.4" y1="50" x2="2356.4" y2="50"/>
+      <text class="attribute" x="2128.4" y="66.9">+ Description: String</text>
+      <text class="attribute" x="2128.4" y="82.9">+ lowerRegMarginReqt: ActivePower</text>
+      <text class="attribute" x="2128.4" y="98.9">+ opReserveReqt: ActivePower</text>
+      <text class="attribute" x="2128.4" y="114.9">+ primaryReserveReqt: ActivePower</text>
+      <text class="attribute" x="2128.4" y="130.9">+ raiseRegMarginReqt: ActivePower</text>
+      <text class="attribute" x="2128.4" y="146.9">+ spinningReserveReqt: ActivePower</text>
+      <rect class="outline" x="2118.4" y="20" width="238" height="136" rx="3"/>
+    </g>
+    <g class="class" data-name="ControlAreaOperator" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfFinancial/ControlAreaOperator">
+      <rect class="box" x="1850" y="1272" width="171" height="51" rx="3"/>
+      <rect class="header" x="1850" y="1272" width="171" height="51" rx="3"/>
+      <text class="parent" x="2015" y="1293" text-anchor="end">Organisation</text>
+      <text class="name" x="1935.5" y="1308.2" text-anchor="middle">ControlAreaOperator</text>
+      <rect class="outline" x="1850" y="1272" width="171" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="CurrentEmergencyScheduledInterchange" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/CurrentEmergencyScheduledInterchange">
+      <rect class="box" x="560.6" y="836" width="316" height="88" rx="3"/>
+      <path class="header" d="M560.6,866 V839 Q560.6,836 563.6,836 H873.6 Q876.6,836 876.6,839 V866 Z"/>
+      <text class="name" x="718.6" y="855.2" text-anchor="middle">CurrentEmergencyScheduledInterchange</text>
+      <line class="separator" x1="560.6" y1="866" x2="876.6" y2="866"/>
+      <text class="attribute" x="570.6" y="882.9">+ emergencyScheduleMW: Float</text>
+      <text class="attribute" x="570.6" y="898.9">+ emergencyScheduleRampTime: Integer</text>
+      <text class="attribute" x="570.6" y="914.9">+ emergencyScheduleStartTime: DateTime</text>
+      <rect class="outline" x="560.6" y="836" width="316" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="CurrentScheduledInterchange" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/CurrentScheduledInterchange">
+      <rect class="box" x="651.8" y="554" width="237" height="72" rx="3"/>
+      <path class="header" d="M651.8,584 V557 Q651.8,554 654.8,554 H885.8 Q888.8,554 888.8,557 V584 Z"/>
+      <text class="name" x="770.3" y="573.2" text-anchor="middle">CurrentScheduledInterchange</text>
+      <line class="separator" x1="651.8" y1="584" x2="888.8" y2="584"/>
+      <text class="attribute" x="661.8" y="600.9">+ currentNetTieMW: Float</text>
+      <text class="attribute" x="661.8" y="616.9">+ useEmergencySchedule: Boolean</text>
+      <rect class="outline" x="651.8" y="554" width="237" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="CurtailmentProfile" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/CurtailmentProfile">
+      <rect class="box" x="1586" y="1023" width="153" height="38" rx="3"/>
+      <rect class="header" x="1586" y="1023" width="153" height="38" rx="3"/>
+      <text class="name" x="1662.5" y="1046.2" text-anchor="middle">CurtailmentProfile</text>
+      <rect class="outline" x="1586" y="1023" width="153" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="CustomerConsumer" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfFinancial/CustomerConsumer">
+      <rect class="box" x="1129.4" y="1252" width="161" height="51" rx="3"/>
+      <rect class="header" x="1129.4" y="1252" width="161" height="51" rx="3"/>
+      <text class="parent" x="1284.4" y="1273" text-anchor="end">Organisation</text>
+      <text class="name" x="1209.9" y="1288.2" text-anchor="middle">CustomerConsumer</text>
+      <rect class="outline" x="1129.4" y="1252" width="161" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="Document" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Document">
+      <rect class="box" x="1384.8" y="323" width="251" height="216" rx="3"/>
+      <path class="header" d="M1384.8,353 V326 Q1384.8,323 1387.8,323 H1632.8 Q1635.8,323 1635.8,326 V353 Z"/>
+      <text class="name" x="1510.3" y="342.2" text-anchor="middle">Document</text>
+      <line class="separator" x1="1384.8" y1="353" x2="1635.8" y2="353"/>
+      <text class="attribute" x="1394.8" y="369.9">+ authorName: String</text>
+      <text class="attribute" x="1394.8" y="385.9">+ comment: String</text>
+      <text class="attribute" x="1394.8" y="401.9">+ createdDateTime: DateTime</text>
+      <text class="attribute" x="1394.8" y="417.9">+ docStatus: Status</text>
+      <text class="attribute" x="1394.8" y="433.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="1394.8" y="449.9">+ lastModifiedDateTime: DateTime</text>
+      <text class="attribute" x="1394.8" y="465.9">+ revisionNumber: String</text>
+      <text class="attribute" x="1394.8" y="481.9">+ status: Status</text>
+      <text class="attribute" x="1394.8" y="497.9">+ subject: String</text>
+      <text class="attribute" x="1394.8" y="513.9">+ title: String</text>
+      <text class="attribute" x="1394.8" y="529.9">+ type: String</text>
+      <rect class="outline" x="1384.8" y="323" width="251" height="216" rx="3"/>
+    </g>
+    <g class="class" data-name="DynamicSchedule" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/DynamicSchedule">
+      <rect class="box" x="2368.2" y="1566" width="194" height="85" rx="3"/>
+      <path class="header" d="M2368.2,1609 V1569 Q2368.2,1566 2371.2,1566 H2559.2 Q2562.2,1566 2562.2,1569 V1609 Z"/>
+      <text class="parent" x="2556.2" y="1583" text-anchor="end">BasicIntervalSchedule</text>
+      <text class="name" x="2465.2" y="1598.2" text-anchor="middle">DynamicSchedule</text>
+      <line class="separator" x1="2368.2" y1="1609" x2="2562.2" y2="1609"/>
+      <text class="attribute" x="2378.2" y="1625.9">+ dynSchedSignRev: Boolean</text>
+      <text class="attribute" x="2378.2" y="1641.9">+ dynSchedStatus: String</text>
+      <rect class="outline" x="2368.2" y="1566" width="194" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyProduct" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/EnergyProduct">
+      <rect class="box" x="1660.8" y="471" width="127" height="51" rx="3"/>
+      <rect class="header" x="1660.8" y="471" width="127" height="51" rx="3"/>
+      <text class="parent" x="1781.8" y="492" text-anchor="end">Agreement</text>
+      <text class="name" x="1724.3" y="507.2" text-anchor="middle">EnergyProduct</text>
+      <rect class="outline" x="1660.8" y="471" width="127" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyProfile" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/EnergyProfile">
+      <rect class="box" x="1167.4" y="1023" width="118" height="38" rx="3"/>
+      <rect class="header" x="1167.4" y="1023" width="118" height="38" rx="3"/>
+      <text class="name" x="1226.4" y="1046.2" text-anchor="middle">EnergyProfile</text>
+      <rect class="outline" x="1167.4" y="1023" width="118" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyTransaction" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/EnergyTransaction">
+      <rect class="box" x="1468.5" y="670" width="209" height="184" rx="3"/>
+      <path class="header" d="M1468.5,700 V673 Q1468.5,670 1471.5,670 H1674.5 Q1677.5,670 1677.5,673 V700 Z"/>
+      <text class="name" x="1573" y="689.2" text-anchor="middle">EnergyTransaction</text>
+      <line class="separator" x1="1468.5" y1="700" x2="1677.5" y2="700"/>
+      <text class="attribute" x="1478.5" y="716.9">+ capacityBacked: Boolean</text>
+      <text class="attribute" x="1478.5" y="732.9">+ congestChargeMax: Money</text>
+      <text class="attribute" x="1478.5" y="748.9">+ deliveryPointP: ActivePower</text>
+      <text class="attribute" x="1478.5" y="764.9">+ energyMin: ActivePower</text>
+      <text class="attribute" x="1478.5" y="780.9">+ firmInterchangeFlag: Boolean</text>
+      <text class="attribute" x="1478.5" y="796.9">+ payCongestion: Boolean</text>
+      <text class="attribute" x="1478.5" y="812.9">+ reason: String</text>
+      <text class="attribute" x="1478.5" y="828.9">+ receiptPointP: ActivePower</text>
+      <text class="attribute" x="1478.5" y="844.9">+ state: EnergyTransactionType</text>
+      <rect class="outline" x="1468.5" y="670" width="209" height="184" rx="3"/>
+    </g>
+    <g class="class" data-name="GenerationProvider" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfFinancial/GenerationProvider">
+      <rect class="box" x="1886.9" y="292" width="161" height="51" rx="3"/>
+      <rect class="header" x="1886.9" y="292" width="161" height="51" rx="3"/>
+      <text class="parent" x="2041.9" y="313" text-anchor="end">Organisation</text>
+      <text class="name" x="1967.4" y="328.2" text-anchor="middle">GenerationProvider</text>
+      <rect class="outline" x="1886.9" y="292" width="161" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="IdentifiedObject" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/IdentifiedObject">
+      <rect class="box" x="568.3" y="167" width="141" height="104" rx="3"/>
+      <path class="header" d="M568.3,197 V170 Q568.3,167 571.3,167 H706.3 Q709.3,167 709.3,170 V197 Z"/>
+      <text class="name" x="638.8" y="186.2" text-anchor="middle">IdentifiedObject</text>
+      <line class="separator" x1="568.3" y1="197" x2="709.3" y2="197"/>
+      <text class="attribute" x="578.3" y="213.9">+ aliasName: String</text>
+      <text class="attribute" x="578.3" y="229.9">+ description: String</text>
+      <text class="attribute" x="578.3" y="245.9">+ mRID: String</text>
+      <text class="attribute" x="578.3" y="261.9">+ name: String</text>
+      <rect class="outline" x="568.3" y="167" width="141" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="InadvertentAccount" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/InadvertentAccount">
+      <rect class="box" x="2182.2" y="1429" width="163" height="38" rx="3"/>
+      <rect class="header" x="2182.2" y="1429" width="163" height="38" rx="3"/>
+      <text class="name" x="2263.7" y="1452.2" text-anchor="middle">InadvertentAccount</text>
+      <rect class="outline" x="2182.2" y="1429" width="163" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="InternalControlArea" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/InternalControlArea">
+      <rect class="box" x="584.4" y="712" width="163" height="38" rx="3"/>
+      <rect class="header" x="584.4" y="712" width="163" height="38" rx="3"/>
+      <text class="name" x="665.9" y="735.2" text-anchor="middle">InternalControlArea</text>
+      <rect class="outline" x="584.4" y="712" width="163" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="LossProfile" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/LossProfile">
+      <rect class="box" x="1129.4" y="1174" width="100" height="38" rx="3"/>
+      <rect class="header" x="1129.4" y="1174" width="100" height="38" rx="3"/>
+      <text class="name" x="1179.4" y="1197.2" text-anchor="middle">LossProfile</text>
+      <rect class="outline" x="1129.4" y="1174" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Marketer" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfFinancial/Marketer">
+      <rect class="box" x="1659.3" y="271" width="100" height="51" rx="3"/>
+      <rect class="header" x="1659.3" y="271" width="100" height="51" rx="3"/>
+      <text class="parent" x="1753.3" y="292" text-anchor="end">Organisation</text>
+      <text class="name" x="1709.3" y="307.2" text-anchor="middle">Marketer</text>
+      <rect class="outline" x="1659.3" y="271" width="100" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="MktLine" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketOpCommon/MktLine">
+      <rect class="box" x="336.4" y="836" width="100" height="51" rx="3"/>
+      <rect class="header" x="336.4" y="836" width="100" height="51" rx="3"/>
+      <text class="parent" x="430.4" y="857" text-anchor="end">Line</text>
+      <text class="name" x="386.4" y="872.2" text-anchor="middle">MktLine</text>
+      <rect class="outline" x="336.4" y="836" width="100" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="MktMeasurement" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketOpCommon/MktMeasurement">
+      <rect class="box" x="2429.7" y="1387" width="146" height="51" rx="3"/>
+      <rect class="header" x="2429.7" y="1387" width="146" height="51" rx="3"/>
+      <text class="parent" x="2569.7" y="1408" text-anchor="end">Measurement</text>
+      <text class="name" x="2502.7" y="1423.2" text-anchor="middle">MktMeasurement</text>
+      <rect class="outline" x="2429.7" y="1387" width="146" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="Profile" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/Profile">
+      <rect class="box" x="1156.7" y="896" width="100" height="38" rx="3"/>
+      <rect class="header" x="1156.7" y="896" width="100" height="38" rx="3"/>
+      <text class="name" x="1206.7" y="919.2" text-anchor="middle">Profile</text>
+      <rect class="outline" x="1156.7" y="896" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="ProfileData" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/ProfileData">
+      <rect class="box" x="1093" y="323" width="194" height="152" rx="3"/>
+      <path class="header" d="M1093,353 V326 Q1093,323 1096,323 H1284 Q1287,323 1287,326 V353 Z"/>
+      <text class="name" x="1190" y="342.2" text-anchor="middle">ProfileData</text>
+      <line class="separator" x1="1093" y1="353" x2="1287" y2="353"/>
+      <text class="attribute" x="1103" y="369.9">+ bidPrice: Float</text>
+      <text class="attribute" x="1103" y="385.9">+ capacityLevel: ActivePower</text>
+      <text class="attribute" x="1103" y="401.9">+ energyLevel: RealEnergy</text>
+      <text class="attribute" x="1103" y="417.9">+ minimumLevel: Float</text>
+      <text class="attribute" x="1103" y="433.9">+ sequenceNumber: Integer</text>
+      <text class="attribute" x="1103" y="449.9">+ startDateTime: DateTime</text>
+      <text class="attribute" x="1103" y="465.9">+ stopDateTime: DateTime</text>
+      <rect class="outline" x="1093" y="323" width="194" height="152" rx="3"/>
+    </g>
+    <g class="class" data-name="ServicePoint" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/ServicePoint">
+      <rect class="box" x="922.8" y="819" width="111" height="38" rx="3"/>
+      <rect class="header" x="922.8" y="819" width="111" height="38" rx="3"/>
+      <text class="name" x="978.3" y="842.2" text-anchor="middle">ServicePoint</text>
+      <rect class="outline" x="922.8" y="819" width="111" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="SubControlArea" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/SubControlArea">
+      <rect class="box" x="2132.4" y="230" width="210" height="197" rx="3"/>
+      <path class="header" d="M2132.4,273 V233 Q2132.4,230 2135.4,230 H2339.4 Q2342.4,230 2342.4,233 V273 Z"/>
+      <text class="parent" x="2336.4" y="247" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="2237.4" y="262.2" text-anchor="middle">SubControlArea</text>
+      <line class="separator" x1="2132.4" y1="273" x2="2342.4" y2="273"/>
+      <text class="attribute" x="2142.4" y="289.9">+ areaShortName: String</text>
+      <text class="attribute" x="2142.4" y="305.9">+ constantCoefficient: Float</text>
+      <text class="attribute" x="2142.4" y="321.9">+ embeddedControlArea: YesNo</text>
+      <text class="attribute" x="2142.4" y="337.9">+ internalCA: YesNo</text>
+      <text class="attribute" x="2142.4" y="353.9">+ linearCoefficient: Float</text>
+      <text class="attribute" x="2142.4" y="369.9">+ localCA: YesNo</text>
+      <text class="attribute" x="2142.4" y="385.9">+ maxSelfSchedMW: Float</text>
+      <text class="attribute" x="2142.4" y="401.9">+ minSelfSchedMW: Float</text>
+      <text class="attribute" x="2142.4" y="417.9">+ quadraticCoefficient: Float</text>
+      <rect class="outline" x="2132.4" y="230" width="210" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="TieLine" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/TieLine">
+      <rect class="box" x="1102.1" y="1513" width="100" height="38" rx="3"/>
+      <rect class="header" x="1102.1" y="1513" width="100" height="38" rx="3"/>
+      <text class="name" x="1152.1" y="1536.2" text-anchor="middle">TieLine</text>
+      <rect class="outline" x="1102.1" y="1513" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="TransmissionCorridor" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/TransmissionCorridor">
+      <rect class="box" x="214.6" y="574" width="175" height="51" rx="3"/>
+      <rect class="header" x="214.6" y="574" width="175" height="51" rx="3"/>
+      <text class="parent" x="383.6" y="595" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="302.1" y="610.2" text-anchor="middle">TransmissionCorridor</text>
+      <rect class="outline" x="214.6" y="574" width="175" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="TransmissionPath" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/TransmissionPath">
+      <rect class="box" x="152" y="1047" width="248" height="88" rx="3"/>
+      <path class="header" d="M152,1077 V1050 Q152,1047 155,1047 H397 Q400,1047 400,1050 V1077 Z"/>
+      <text class="name" x="276" y="1066.2" text-anchor="middle">TransmissionPath</text>
+      <line class="separator" x1="152" y1="1077" x2="400" y2="1077"/>
+      <text class="attribute" x="162" y="1093.9">+ availTransferCapability: ActivePower</text>
+      <text class="attribute" x="162" y="1109.9">+ parallelPathFlag: Boolean</text>
+      <text class="attribute" x="162" y="1125.9">+ totalTransferCapability: ActivePower</text>
+      <rect class="outline" x="152" y="1047" width="248" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="TransmissionProvider" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfFinancial/TransmissionProvider">
+      <rect class="box" x="1384" y="1006" width="177" height="51" rx="3"/>
+      <rect class="header" x="1384" y="1006" width="177" height="51" rx="3"/>
+      <text class="parent" x="1555" y="1027" text-anchor="end">Organisation</text>
+      <text class="name" x="1472.5" y="1042.2" text-anchor="middle">TransmissionProvider</text>
+      <rect class="outline" x="1384" y="1006" width="177" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="TransmissionReservation" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/TransmissionReservation">
+      <rect class="box" x="98.6" y="1304" width="202" height="38" rx="3"/>
+      <rect class="header" x="98.6" y="1304" width="202" height="38" rx="3"/>
+      <text class="name" x="199.6" y="1327.2" text-anchor="middle">TransmissionReservation</text>
+      <rect class="outline" x="98.6" y="1304" width="202" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="TransmissionRightOfWay" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfEnergyScheduling/TransmissionRightOfWay">
+      <rect class="box" x="285.9" y="711" width="201" height="51" rx="3"/>
+      <rect class="header" x="285.9" y="711" width="201" height="51" rx="3"/>
+      <text class="parent" x="480.9" y="732" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="386.4" y="747.2" text-anchor="middle">TransmissionRightOfWay</text>
+      <rect class="outline" x="285.9" y="711" width="201" height="51" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="2242.4" y="223">+subControlArea 0..*</text>
+    <text class="label" x="2242.4" y="170">+areaReserveSpecification 1</text>
+    <text class="label" x="1181.2" y="1470">+caChildOf 0..*</text>
+    <text class="label" x="1940.5" y="1337">+parentOfA 0..*</text>
+    <text class="label" x="660.9" y="830" text-anchor="end">+currentEmergencySI 0..*</text>
+    <text class="label" x="670.9" y="764">+internalControlArea 1</text>
+    <text class="label" x="693.1" y="709.3">+internalControlArea 1</text>
+    <text class="label" x="744.3" y="640.2">+currentScheduledInterchange 0..1</text>
+    <text class="label" x="1693" y="1016">+curtailmentProfiles 0..*</text>
+    <text class="label" x="1612.9" y="931">+energyTransaction 1</text>
+    <text class="label" x="1108.7" y="1507" text-anchor="end">+custChildOf 0..*</text>
+    <text class="label" x="1214.9" y="1317">+parentOfB 0..1</text>
+    <text class="label" x="2470.2" y="1538">+dynamicSchedule 0..*</text>
+    <text class="label" x="2507.7" y="1452">+mktMeasurement 1</text>
+    <text class="label" x="2411.7" y="1560" text-anchor="end">+receive_DynamicSchedules 0..*</text>
+    <text class="label" x="2294.9" y="546">+receive_SubControlArea 1</text>
+    <text class="label" x="2518.7" y="1517">+send_DynamicSchedules 0..*</text>
+    <text class="label" x="2321.2" y="441">+send_SubControlArea 1</text>
+    <text class="label" x="1557.1" y="663">+energyTransactions 1..*</text>
+    <text class="label" x="1729.3" y="536">+energyProduct 1</text>
+    <text class="label" x="1761.1" y="422">+providedBy 1..*</text>
+    <text class="label" x="1972.4" y="357">+generationProvider 1</text>
+    <text class="label" x="1729.3" y="443">+resells_EnergyProduct 0..*</text>
+    <text class="label" x="1730.9" y="357">+resoldBy_Marketer 0..*</text>
+    <text class="label" x="1687.6" y="465" text-anchor="end">+holdsTitleTo_EnergyProducts 0..*</text>
+    <text class="label" x="1697.6" y="336">+titleHeldBy_Marketer 0..1</text>
+    <text class="label" x="1251" y="1016">+energyProfiles 1..*</text>
+    <text class="label" x="1533.2" y="882" text-anchor="end">+energyTransaction 1</text>
+    <text class="label" x="1692.1" y="711">+export_EnergyTransactions 0..*</text>
+    <text class="label" x="2128.3" y="383.6" text-anchor="end">+export_SubControlArea 1</text>
+    <text class="label" x="1712.7" y="694">+import_EnergyTransactions 0..*</text>
+    <text class="label" x="2096.9" y="400.4" text-anchor="end">+import_SubControlArea 1</text>
+    <text class="label" x="1209.4" y="1146">+lossProfiles 0..*</text>
+    <text class="label" x="1578" y="910">+energyTransaction 1</text>
+    <text class="label" x="1122.9" y="1492" text-anchor="end">+tieLines 0..*</text>
+    <text class="label" x="1647.7" y="868">+energyTransaction 0..1</text>
+    <text class="label" x="265.2" y="1234">+transmissionReservation 0..1</text>
+    <text class="label" x="1498.4" y="867" text-anchor="end">+energyTransaction 0..1</text>
+    <text class="label" x="2268.7" y="1422">+inadvertentAccount 0..*</text>
+    <text class="label" x="2268.7" y="525">+subControlArea 1</text>
+    <text class="label" x="1184.4" y="1167">+for 0..*</text>
+    <text class="label" x="1477.5" y="1071">+hasLoss_ 0..1</text>
+    <text class="label" x="391.4" y="829">+mktLine 0..*</text>
+    <text class="label" x="391.4" y="776">+transmissionRightOfWay 0..1</text>
+    <text class="label" x="1185" y="890" text-anchor="end">+profile 0..*</text>
+    <text class="label" x="1195" y="489">+profileDatas 0..*</text>
+    <text class="label" x="305.8" y="1019">+podTransmissionPath 0..*</text>
+    <text class="label" x="945.2" y="870" text-anchor="end">+deliveryPoint 1</text>
+    <text class="label" x="355.4" y="1040">+porTransmissionPath 0..*</text>
+    <text class="label" x="1011.4" y="885">+pointOfReceipt 1</text>
+    <text class="label" x="224.8" y="1255">+sinkReservation 0..*</text>
+    <text class="label" x="1016.6" y="934">+sink 0..1</text>
+    <text class="label" x="134" y="1298" text-anchor="end">+sourceReservation 0..*</text>
+    <text class="label" x="940" y="885" text-anchor="end">+source 0..1</text>
+    <text class="label" x="1192.8" y="1422">+sideA_TieLines 0..*</text>
+    <text class="label" x="2232.4" y="440" text-anchor="end">+sideA_SubControlArea 1</text>
+    <text class="label" x="1195.5" y="1507">+sideB_TieLines 0..*</text>
+    <text class="label" x="2206.2" y="465" text-anchor="end">+sideB_SubControlArea 1</text>
+    <text class="label" x="256.2" y="1040">+containedIn 0..*</text>
+    <text class="label" x="277.9" y="639">+for 1</text>
+    <text class="label" x="371.7" y="703.9">+transmissionRightOfWays 1..*</text>
+    <text class="label" x="329.8" y="635.8">+transmissionCorridor 1</text>
+    <text class="label" x="174.4" y="1283" text-anchor="end">+transmissionReservation 0..*</text>
+    <text class="label" x="281" y="1149">+transmissionPath 1</text>
+  </g>
+</svg>

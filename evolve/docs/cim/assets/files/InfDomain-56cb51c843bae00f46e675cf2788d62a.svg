@@ -1,0 +1,1000 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="2170" height="2506" viewBox="0 0 2170 2506">
+  <title>InfDomain</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+  </g>
+  <g class="classes">
+    <g class="class" data-name="ADSInstructionTypeCommitment" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/ADSInstructionTypeCommitment">
+      <rect class="box" x="1209" y="262" width="255" height="85" rx="3"/>
+      <path class="header" d="M1209,305 V265 Q1209,262 1212,262 H1461 Q1464,262 1464,265 V305 Z"/>
+      <text class="stereotype" x="1336.5" y="279" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1336.5" y="294.2" text-anchor="middle">ADSInstructionTypeCommitment</text>
+      <line class="separator" x1="1209" y1="305" x2="1464" y2="305"/>
+      <text class="attribute" x="1219" y="321.9">SHUT_DOWN</text>
+      <text class="attribute" x="1219" y="337.9">START_UP</text>
+      <rect class="outline" x="1209" y="262" width="255" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="ADSInstructionTypeOOS" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/ADSInstructionTypeOOS">
+      <rect class="box" x="767" y="294" width="194" height="101" rx="3"/>
+      <path class="header" d="M767,337 V297 Q767,294 770,294 H958 Q961,294 961,297 V337 Z"/>
+      <text class="stereotype" x="864" y="311" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="864" y="326.2" text-anchor="middle">ADSInstructionTypeOOS</text>
+      <line class="separator" x1="767" y1="337" x2="961" y2="337"/>
+      <text class="attribute" x="777" y="353.9">FIXED_CONSTRAINT</text>
+      <text class="attribute" x="777" y="369.9">MAX_CONSTRAINT</text>
+      <text class="attribute" x="777" y="385.9">MIN_CONSTRAINT</text>
+      <rect class="outline" x="767" y="294" width="194" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="AdderType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/AdderType">
+      <rect class="box" x="148" y="230" width="102" height="85" rx="3"/>
+      <path class="header" d="M148,273 V233 Q148,230 151,230 H247 Q250,230 250,233 V273 Z"/>
+      <text class="stereotype" x="199" y="247" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="199" y="262.2" text-anchor="middle">AdderType</text>
+      <line class="separator" x1="148" y1="273" x2="250" y2="273"/>
+      <text class="attribute" x="158" y="289.9">BASELINE</text>
+      <text class="attribute" x="158" y="305.9">NEGOTIATED</text>
+      <rect class="outline" x="148" y="230" width="102" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="AlarmDisplayType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/AlarmDisplayType">
+      <rect class="box" x="1689" y="125" width="150" height="101" rx="3"/>
+      <path class="header" d="M1689,168 V128 Q1689,125 1692,125 H1836 Q1839,125 1839,128 V168 Z"/>
+      <text class="stereotype" x="1764" y="142" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1764" y="157.2" text-anchor="middle">AlarmDisplayType</text>
+      <line class="separator" x1="1689" y1="168" x2="1839" y2="168"/>
+      <text class="attribute" x="1699" y="184.9">Appear</text>
+      <text class="attribute" x="1699" y="200.9">Disappear</text>
+      <text class="attribute" x="1699" y="216.9">Fleeting</text>
+      <rect class="outline" x="1689" y="125" width="150" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="AllocationEnergyTypeCode" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/AllocationEnergyTypeCode">
+      <rect class="box" x="562" y="737" width="213" height="629" rx="3"/>
+      <path class="header" d="M562,780 V740 Q562,737 565,737 H772 Q775,737 775,740 V780 Z"/>
+      <text class="stereotype" x="668.5" y="754" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="668.5" y="769.2" text-anchor="middle">AllocationEnergyTypeCode</text>
+      <line class="separator" x1="562" y1="780" x2="775" y2="780"/>
+      <text class="attribute" x="572" y="796.9">ACNG</text>
+      <text class="attribute" x="572" y="812.9">BS</text>
+      <text class="attribute" x="572" y="828.9">DAPE</text>
+      <text class="attribute" x="572" y="844.9">DASE</text>
+      <text class="attribute" x="572" y="860.9">ESRT</text>
+      <text class="attribute" x="572" y="876.9">ESYS</text>
+      <text class="attribute" x="572" y="892.9">ETC</text>
+      <text class="attribute" x="572" y="908.9">HASE</text>
+      <text class="attribute" x="572" y="924.9">LMPM</text>
+      <text class="attribute" x="572" y="940.9">MINL</text>
+      <text class="attribute" x="572" y="956.9">MLE</text>
+      <text class="attribute" x="572" y="972.9">MSSLFE</text>
+      <text class="attribute" x="572" y="988.9">OE</text>
+      <text class="attribute" x="572" y="1004.9">OTHER</text>
+      <text class="attribute" x="572" y="1020.9">OVGN</text>
+      <text class="attribute" x="572" y="1036.9">PE</text>
+      <text class="attribute" x="572" y="1052.9">RCNG</text>
+      <text class="attribute" x="572" y="1068.9">RE</text>
+      <text class="attribute" x="572" y="1084.9">RED</text>
+      <text class="attribute" x="572" y="1100.9">RMRD</text>
+      <text class="attribute" x="572" y="1116.9">RMRH</text>
+      <text class="attribute" x="572" y="1132.9">RMRR</text>
+      <text class="attribute" x="572" y="1148.9">RMRS</text>
+      <text class="attribute" x="572" y="1164.9">RMRT</text>
+      <text class="attribute" x="572" y="1180.9">RSYS</text>
+      <text class="attribute" x="572" y="1196.9">RTSSE</text>
+      <text class="attribute" x="572" y="1212.9">SDWN</text>
+      <text class="attribute" x="572" y="1228.9">SE</text>
+      <text class="attribute" x="572" y="1244.9">SLIC</text>
+      <text class="attribute" x="572" y="1260.9">SRE</text>
+      <text class="attribute" x="572" y="1276.9">STRT</text>
+      <text class="attribute" x="572" y="1292.9">SUMR</text>
+      <text class="attribute" x="572" y="1308.9">TCNG</text>
+      <text class="attribute" x="572" y="1324.9">TEST</text>
+      <text class="attribute" x="572" y="1340.9">TOR</text>
+      <text class="attribute" x="572" y="1356.9">VS</text>
+      <rect class="outline" x="562" y="737" width="213" height="629" rx="3"/>
+    </g>
+    <g class="class" data-name="AncillaryCommodityType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/AncillaryCommodityType">
+      <rect class="box" x="1796" y="246" width="199" height="117" rx="3"/>
+      <path class="header" d="M1796,289 V249 Q1796,246 1799,246 H1992 Q1995,246 1995,249 V289 Z"/>
+      <text class="stereotype" x="1895.5" y="263" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1895.5" y="278.2" text-anchor="middle">AncillaryCommodityType</text>
+      <line class="separator" x1="1796" y1="289" x2="1995" y2="289"/>
+      <text class="attribute" x="1806" y="305.9">NONSPIN</text>
+      <text class="attribute" x="1806" y="321.9">REGDN</text>
+      <text class="attribute" x="1806" y="337.9">REGUP</text>
+      <text class="attribute" x="1806" y="353.9">SPIN</text>
+      <rect class="outline" x="1796" y="246" width="199" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="BidPriceCapType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/BidPriceCapType">
+      <rect class="box" x="1527" y="109" width="142" height="101" rx="3"/>
+      <path class="header" d="M1527,152 V112 Q1527,109 1530,109 H1666 Q1669,109 1669,112 V152 Z"/>
+      <text class="stereotype" x="1598" y="126" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1598" y="141.2" text-anchor="middle">BidPriceCapType</text>
+      <line class="separator" x1="1527" y1="152" x2="1669" y2="152"/>
+      <text class="attribute" x="1537" y="168.9">AS</text>
+      <text class="attribute" x="1537" y="184.9">ENERGY</text>
+      <text class="attribute" x="1537" y="200.9">RUC</text>
+      <rect class="outline" x="1527" y="109" width="142" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="CRRRoleType" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MktDomain/CRRRoleType">
+      <rect class="box" x="1151" y="20" width="116" height="101" rx="3"/>
+      <path class="header" d="M1151,63 V23 Q1151,20 1154,20 H1264 Q1267,20 1267,23 V63 Z"/>
+      <text class="stereotype" x="1209" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1209" y="52.2" text-anchor="middle">CRRRoleType</text>
+      <line class="separator" x1="1151" y1="63" x2="1267" y2="63"/>
+      <text class="attribute" x="1161" y="79.9">BUYER</text>
+      <text class="attribute" x="1161" y="95.9">OWNER</text>
+      <text class="attribute" x="1161" y="111.9">SELLER</text>
+      <rect class="outline" x="1151" y="20" width="116" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="CleanTradeProductType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/CleanTradeProductType">
+      <rect class="box" x="20" y="682" width="193" height="165" rx="3"/>
+      <path class="header" d="M20,725 V685 Q20,682 23,682 H210 Q213,682 213,685 V725 Z"/>
+      <text class="stereotype" x="116.5" y="699" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="116.5" y="714.2" text-anchor="middle">CleanTradeProductType</text>
+      <line class="separator" x1="20" y1="725" x2="213" y2="725"/>
+      <text class="attribute" x="30" y="741.9">APN</text>
+      <text class="attribute" x="30" y="757.9">CPT</text>
+      <text class="attribute" x="30" y="773.9">NRT</text>
+      <text class="attribute" x="30" y="789.9">PHY</text>
+      <text class="attribute" x="30" y="805.9">RDT</text>
+      <text class="attribute" x="30" y="821.9">RUT</text>
+      <text class="attribute" x="30" y="837.9">SRT</text>
+      <rect class="outline" x="20" y="682" width="193" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="CurrentStatusSC" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/CurrentStatusSC">
+      <rect class="box" x="1669" y="20" width="140" height="85" rx="3"/>
+      <path class="header" d="M1669,63 V23 Q1669,20 1672,20 H1806 Q1809,20 1809,23 V63 Z"/>
+      <text class="stereotype" x="1739" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1739" y="52.2" text-anchor="middle">CurrentStatusSC</text>
+      <line class="separator" x1="1669" y1="63" x2="1809" y2="63"/>
+      <text class="attribute" x="1679" y="79.9">ACTIVE</text>
+      <text class="attribute" x="1679" y="95.9">INACTIVE</text>
+      <rect class="outline" x="1669" y="20" width="140" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="DAMMarketType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/DAMMarketType">
+      <rect class="box" x="166" y="20" width="139" height="69" rx="3"/>
+      <path class="header" d="M166,63 V23 Q166,20 169,20 H302 Q305,20 305,23 V63 Z"/>
+      <text class="stereotype" x="235.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="235.5" y="52.2" text-anchor="middle">DAMMarketType</text>
+      <line class="separator" x1="166" y1="63" x2="305" y2="63"/>
+      <text class="attribute" x="176" y="79.9">DAM</text>
+      <rect class="outline" x="166" y="20" width="139" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="DispatchAcceptStatus" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/DispatchAcceptStatus">
+      <rect class="box" x="412" y="335" width="179" height="149" rx="3"/>
+      <path class="header" d="M412,378 V338 Q412,335 415,335 H588 Q591,335 591,338 V378 Z"/>
+      <text class="stereotype" x="501.5" y="352" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="501.5" y="367.2" text-anchor="middle">DispatchAcceptStatus</text>
+      <line class="separator" x1="412" y1="378" x2="591" y2="378"/>
+      <text class="attribute" x="422" y="394.9">ACCEPT</text>
+      <text class="attribute" x="422" y="410.9">CANNOT</text>
+      <text class="attribute" x="422" y="426.9">DECLINE</text>
+      <text class="attribute" x="422" y="442.9">NON_RESPONSE</text>
+      <text class="attribute" x="422" y="458.9">OK</text>
+      <text class="attribute" x="422" y="474.9">PARTIAL</text>
+      <rect class="outline" x="412" y="335" width="179" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="DispatchTransactionType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/DispatchTransactionType">
+      <rect class="box" x="20" y="440" width="203" height="85" rx="3"/>
+      <path class="header" d="M20,483 V443 Q20,440 23,440 H220 Q223,440 223,443 V483 Z"/>
+      <text class="stereotype" x="121.5" y="457" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="121.5" y="472.2" text-anchor="middle">DispatchTransactionType</text>
+      <line class="separator" x1="20" y1="483" x2="223" y2="483"/>
+      <text class="attribute" x="30" y="499.9">Purchase</text>
+      <text class="attribute" x="30" y="515.9">Sale</text>
+      <rect class="outline" x="20" y="440" width="203" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyTypeCode" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/EnergyTypeCode">
+      <rect class="box" x="1377" y="504" width="141" height="341" rx="3"/>
+      <path class="header" d="M1377,547 V507 Q1377,504 1380,504 H1515 Q1518,504 1518,507 V547 Z"/>
+      <text class="stereotype" x="1447.5" y="521" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1447.5" y="536.2" text-anchor="middle">EnergyTypeCode</text>
+      <line class="separator" x1="1377" y1="547" x2="1518" y2="547"/>
+      <text class="attribute" x="1387" y="563.9">DABE</text>
+      <text class="attribute" x="1387" y="579.9">DAPE</text>
+      <text class="attribute" x="1387" y="595.9">DASE</text>
+      <text class="attribute" x="1387" y="611.9">DMLE</text>
+      <text class="attribute" x="1387" y="627.9">DSSE</text>
+      <text class="attribute" x="1387" y="643.9">EDE</text>
+      <text class="attribute" x="1387" y="659.9">HASE</text>
+      <text class="attribute" x="1387" y="675.9">MLE</text>
+      <text class="attribute" x="1387" y="691.9">MSSLFE</text>
+      <text class="attribute" x="1387" y="707.9">OE</text>
+      <text class="attribute" x="1387" y="723.9">PE</text>
+      <text class="attribute" x="1387" y="739.9">RE</text>
+      <text class="attribute" x="1387" y="755.9">RED</text>
+      <text class="attribute" x="1387" y="771.9">RMRE</text>
+      <text class="attribute" x="1387" y="787.9">RTSSE</text>
+      <text class="attribute" x="1387" y="803.9">SE</text>
+      <text class="attribute" x="1387" y="819.9">SRE</text>
+      <text class="attribute" x="1387" y="835.9">TEE</text>
+      <rect class="outline" x="1377" y="504" width="141" height="341" rx="3"/>
+    </g>
+    <g class="class" data-name="JobFlagType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/JobFlagType">
+      <rect class="box" x="604" y="20" width="109" height="101" rx="3"/>
+      <path class="header" d="M604,63 V23 Q604,20 607,20 H710 Q713,20 713,23 V63 Z"/>
+      <text class="stereotype" x="658.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="658.5" y="52.2" text-anchor="middle">JobFlagType</text>
+      <line class="separator" x1="604" y1="63" x2="713" y2="63"/>
+      <text class="attribute" x="614" y="79.9">CREATED</text>
+      <text class="attribute" x="614" y="95.9">DELETED</text>
+      <text class="attribute" x="614" y="111.9">MODIFIED</text>
+      <rect class="outline" x="604" y="20" width="109" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="JobScheduleType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/JobScheduleType">
+      <rect class="box" x="20" y="335" width="143" height="85" rx="3"/>
+      <path class="header" d="M20,378 V338 Q20,335 23,335 H160 Q163,335 163,338 V378 Z"/>
+      <text class="stereotype" x="91.5" y="352" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="91.5" y="367.2" text-anchor="middle">JobScheduleType</text>
+      <line class="separator" x1="20" y1="378" x2="163" y2="378"/>
+      <text class="attribute" x="30" y="394.9">CRITICAL</text>
+      <text class="attribute" x="30" y="410.9">NONCRITICAL</text>
+      <rect class="outline" x="20" y="335" width="143" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="JobStartEndType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/JobStartEndType">
+      <rect class="box" x="1366" y="109" width="141" height="101" rx="3"/>
+      <path class="header" d="M1366,152 V112 Q1366,109 1369,109 H1504 Q1507,109 1507,112 V152 Z"/>
+      <text class="stereotype" x="1436.5" y="126" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1436.5" y="141.2" text-anchor="middle">JobStartEndType</text>
+      <line class="separator" x1="1366" y1="152" x2="1507" y2="152"/>
+      <text class="attribute" x="1376" y="168.9">END</text>
+      <text class="attribute" x="1376" y="184.9">NA</text>
+      <text class="attribute" x="1376" y="200.9">START</text>
+      <rect class="outline" x="1366" y="109" width="141" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="LFCResourceType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/LFCResourceType">
+      <rect class="box" x="183" y="335" width="148" height="85" rx="3"/>
+      <path class="header" d="M183,378 V338 Q183,335 186,335 H328 Q331,335 331,338 V378 Z"/>
+      <text class="stereotype" x="257" y="352" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="257" y="367.2" text-anchor="middle">LFCResourceType</text>
+      <line class="separator" x1="183" y1="378" x2="331" y2="378"/>
+      <text class="attribute" x="193" y="394.9">GEN</text>
+      <text class="attribute" x="193" y="410.9">PUMP</text>
+      <rect class="outline" x="183" y="335" width="148" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="LoadFollowingCapacityType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/LoadFollowingCapacityType">
+      <rect class="box" x="510" y="230" width="221" height="85" rx="3"/>
+      <path class="header" d="M510,273 V233 Q510,230 513,230 H728 Q731,230 731,233 V273 Z"/>
+      <text class="stereotype" x="620.5" y="247" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="620.5" y="262.2" text-anchor="middle">LoadFollowingCapacityType</text>
+      <line class="separator" x1="510" y1="273" x2="731" y2="273"/>
+      <text class="attribute" x="520" y="289.9">DOWN</text>
+      <text class="attribute" x="520" y="305.9">UP</text>
+      <rect class="outline" x="510" y="230" width="221" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="MQSDELType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/MQSDELType">
+      <rect class="box" x="1016" y="20" width="115" height="101" rx="3"/>
+      <path class="header" d="M1016,63 V23 Q1016,20 1019,20 H1128 Q1131,20 1131,23 V63 Z"/>
+      <text class="stereotype" x="1073.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1073.5" y="52.2" text-anchor="middle">MQSDELType</text>
+      <line class="separator" x1="1016" y1="63" x2="1131" y2="63"/>
+      <text class="attribute" x="1026" y="79.9">ADD</text>
+      <text class="attribute" x="1026" y="95.9">CHG</text>
+      <text class="attribute" x="1026" y="111.9">DEL</text>
+      <rect class="outline" x="1016" y="20" width="115" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketProductTypeAsReq" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/MarketProductTypeAsReq">
+      <rect class="box" x="767" y="415" width="207" height="133" rx="3"/>
+      <path class="header" d="M767,458 V418 Q767,415 770,415 H971 Q974,415 974,418 V458 Z"/>
+      <text class="stereotype" x="870.5" y="432" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="870.5" y="447.2" text-anchor="middle">MarketProductTypeAsReq</text>
+      <line class="separator" x1="767" y1="458" x2="974" y2="458"/>
+      <text class="attribute" x="777" y="474.9">AS</text>
+      <text class="attribute" x="777" y="490.9">NR</text>
+      <text class="attribute" x="777" y="506.9">RD</text>
+      <text class="attribute" x="777" y="522.9">RU</text>
+      <text class="attribute" x="777" y="538.9">SR</text>
+      <rect class="outline" x="767" y="415" width="207" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketScheduleServices" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/MarketScheduleServices">
+      <rect class="box" x="1911" y="390" width="239" height="133" rx="3"/>
+      <path class="header" d="M1911,433 V393 Q1911,390 1914,390 H2147 Q2150,390 2150,393 V433 Z"/>
+      <text class="stereotype" x="2030.5" y="407" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="2030.5" y="422.2" text-anchor="middle">MarketScheduleServices</text>
+      <line class="separator" x1="1911" y1="433" x2="2150" y2="433"/>
+      <text class="attribute" x="1921" y="449.9">retrieveDefaultBidCurves</text>
+      <text class="attribute" x="1921" y="465.9">retrieveMPMResults</text>
+      <text class="attribute" x="1921" y="481.9">retrieveMarketAwards</text>
+      <text class="attribute" x="1921" y="497.9">retrieveSchedulePrices</text>
+      <text class="attribute" x="1921" y="513.9">retrieveStartUpShutDownInstructions</text>
+      <rect class="outline" x="1911" y="390" width="239" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketStatementDescription" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/MarketStatementDescription">
+      <rect class="box" x="1626" y="415" width="229" height="133" rx="3"/>
+      <path class="header" d="M1626,458 V418 Q1626,415 1629,415 H1852 Q1855,415 1855,418 V458 Z"/>
+      <text class="stereotype" x="1740.5" y="432" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1740.5" y="447.2" text-anchor="middle">MarketStatementDescription</text>
+      <line class="separator" x1="1626" y1="458" x2="1855" y2="458"/>
+      <text class="attribute" x="1636" y="474.9">DAILY_INITIAL_CREDIT</text>
+      <text class="attribute" x="1636" y="490.9">DAILY_INITIAL_MARKET</text>
+      <text class="attribute" x="1636" y="506.9">DAILY_RECALC_MARKET</text>
+      <text class="attribute" x="1636" y="522.9">MONTHLY_INITIAL_MARKET</text>
+      <text class="attribute" x="1636" y="538.9">MONTHLY_RECALC_MARKET</text>
+      <rect class="outline" x="1626" y="415" width="229" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketStatementDocStatus" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/MarketStatementDocStatus">
+      <rect class="box" x="270" y="230" width="220" height="85" rx="3"/>
+      <path class="header" d="M270,273 V233 Q270,230 273,230 H487 Q490,230 490,233 V273 Z"/>
+      <text class="stereotype" x="380" y="247" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="380" y="262.2" text-anchor="middle">MarketStatementDocStatus</text>
+      <line class="separator" x1="270" y1="273" x2="490" y2="273"/>
+      <text class="attribute" x="280" y="289.9">APPROVED</text>
+      <text class="attribute" x="280" y="305.9">CANCELLED</text>
+      <rect class="outline" x="270" y="230" width="220" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketStatementDocType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/MarketStatementDocType">
+      <rect class="box" x="981" y="262" width="208" height="101" rx="3"/>
+      <path class="header" d="M981,305 V265 Q981,262 984,262 H1186 Q1189,262 1189,265 V305 Z"/>
+      <text class="stereotype" x="1085" y="279" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1085" y="294.2" text-anchor="middle">MarketStatementDocType</text>
+      <line class="separator" x1="981" y1="305" x2="1189" y2="305"/>
+      <text class="attribute" x="991" y="321.9">CREDIT</text>
+      <text class="attribute" x="991" y="337.9">MARKET_INITIAL</text>
+      <text class="attribute" x="991" y="353.9">MARKET_RECALC</text>
+      <rect class="outline" x="981" y="262" width="208" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketStatementLineItemAliasName" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/MarketStatementLineItemAliasName">
+      <rect class="box" x="613" y="568" width="285" height="149" rx="3"/>
+      <path class="header" d="M613,611 V571 Q613,568 616,568 H895 Q898,568 898,571 V611 Z"/>
+      <text class="stereotype" x="755.5" y="585" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="755.5" y="600.2" text-anchor="middle">MarketStatementLineItemAliasName</text>
+      <line class="separator" x1="613" y1="611" x2="898" y2="611"/>
+      <text class="attribute" x="623" y="627.9">CHARGE_CODE_INTERVAL_DETAIL</text>
+      <text class="attribute" x="623" y="643.9">CHARGE_CODE_INTERVAL_TOTAL</text>
+      <text class="attribute" x="623" y="659.9">CHARGE_CODE_SUMMARY</text>
+      <text class="attribute" x="623" y="675.9">CHARGE_GROUP</text>
+      <text class="attribute" x="623" y="691.9">PARENT_CHARGE_GROUP</text>
+      <text class="attribute" x="623" y="707.9">TRADE_DATE</text>
+      <rect class="outline" x="613" y="568" width="285" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="MeasurementTypeEMS" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/MeasurementTypeEMS">
+      <rect class="box" x="1707" y="568" width="184" height="309" rx="3"/>
+      <path class="header" d="M1707,611 V571 Q1707,568 1710,568 H1888 Q1891,568 1891,571 V611 Z"/>
+      <text class="stereotype" x="1799" y="585" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1799" y="600.2" text-anchor="middle">MeasurementTypeEMS</text>
+      <line class="separator" x1="1707" y1="611" x2="1891" y2="611"/>
+      <text class="attribute" x="1717" y="627.9">ACE</text>
+      <text class="attribute" x="1717" y="643.9">GMOL</text>
+      <text class="attribute" x="1717" y="659.9">GNOL</text>
+      <text class="attribute" x="1717" y="675.9">GO</text>
+      <text class="attribute" x="1717" y="691.9">GR</text>
+      <text class="attribute" x="1717" y="707.9">GS</text>
+      <text class="attribute" x="1717" y="723.9">INADV</text>
+      <text class="attribute" x="1717" y="739.9">OARL</text>
+      <text class="attribute" x="1717" y="755.9">PF</text>
+      <text class="attribute" x="1717" y="771.9">PIAL</text>
+      <text class="attribute" x="1717" y="787.9">PIL</text>
+      <text class="attribute" x="1717" y="803.9">PIML</text>
+      <text class="attribute" x="1717" y="819.9">POAL</text>
+      <text class="attribute" x="1717" y="835.9">POL</text>
+      <text class="attribute" x="1717" y="851.9">PP</text>
+      <text class="attribute" x="1717" y="867.9">SL</text>
+      <rect class="outline" x="1707" y="568" width="184" height="309" rx="3"/>
+    </g>
+    <g class="class" data-name="MktSubClassType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/MktSubClassType">
+      <rect class="box" x="1911" y="543" width="238" height="245" rx="3"/>
+      <path class="header" d="M1911,586 V546 Q1911,543 1914,543 H2146 Q2149,543 2149,546 V586 Z"/>
+      <text class="stereotype" x="2030" y="560" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="2030" y="575.2" text-anchor="middle">MktSubClassType</text>
+      <line class="separator" x1="1911" y1="586" x2="2149" y2="586"/>
+      <text class="attribute" x="1921" y="602.9">Branch_Group_Derates</text>
+      <text class="attribute" x="1921" y="618.9">Day_Ahead_Final_Market_Info</text>
+      <text class="attribute" x="1921" y="634.9">Day_Ahead_Forecast_Information</text>
+      <text class="attribute" x="1921" y="650.9">Day_Ahead_Interim_Market_Info</text>
+      <text class="attribute" x="1921" y="666.9">Day_Ahead_RMR</text>
+      <text class="attribute" x="1921" y="682.9">Forecasted_UDC_Direct_Access_Load</text>
+      <text class="attribute" x="1921" y="698.9">Hour_Ahead_Market_Info</text>
+      <text class="attribute" x="1921" y="714.9">Hourly_Expost_Market_Info</text>
+      <text class="attribute" x="1921" y="730.9">Public_Bid_Data</text>
+      <text class="attribute" x="1921" y="746.9">TTC/ATC_Forecast_Information</text>
+      <text class="attribute" x="1921" y="762.9">TTC/ATC_Hourly_Forecast</text>
+      <text class="attribute" x="1921" y="778.9">Ten_Min_Expost_Market_Info</text>
+      <rect class="outline" x="1911" y="543" width="238" height="245" rx="3"/>
+    </g>
+    <g class="class" data-name="OASISBidReportType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OASISBidReportType">
+      <rect class="box" x="1287" y="20" width="171" height="69" rx="3"/>
+      <path class="header" d="M1287,63 V23 Q1287,20 1290,20 H1455 Q1458,20 1458,23 V63 Z"/>
+      <text class="stereotype" x="1372.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1372.5" y="52.2" text-anchor="middle">OASISBidReportType</text>
+      <line class="separator" x1="1287" y1="63" x2="1458" y2="63"/>
+      <text class="attribute" x="1297" y="79.9">BIDS_PUBLIC</text>
+      <rect class="outline" x="1287" y="20" width="171" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="OASISDataItems" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OASISDataItems">
+      <rect class="box" x="795" y="737" width="185" height="1749" rx="3"/>
+      <path class="header" d="M795,780 V740 Q795,737 798,737 H977 Q980,737 980,740 V780 Z"/>
+      <text class="stereotype" x="887.5" y="754" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="887.5" y="769.2" text-anchor="middle">OASISDataItems</text>
+      <line class="separator" x1="795" y1="780" x2="980" y2="780"/>
+      <text class="attribute" x="805" y="796.9">AS_CLEAR_ASMP_IFM</text>
+      <text class="attribute" x="805" y="812.9">AS_CLEAR_ASMP_RTM</text>
+      <text class="attribute" x="805" y="828.9">AS_CLEAR_COST_IFM</text>
+      <text class="attribute" x="805" y="844.9">AS_CLEAR_COST_RTM</text>
+      <text class="attribute" x="805" y="860.9">AS_CLEAR_MW_IFM</text>
+      <text class="attribute" x="805" y="876.9">AS_CLEAR_MW_RTM</text>
+      <text class="attribute" x="805" y="892.9">AS_GEN_TOTAL_MW_IFM</text>
+      <text class="attribute" x="805" y="908.9">AS_GEN_TOTAL_MW_RTM</text>
+      <text class="attribute" x="805" y="924.9">AS_IMP_TOTAL_MW_IFM</text>
+      <text class="attribute" x="805" y="940.9">AS_IMP_TOTAL_MW_RTM</text>
+      <text class="attribute" x="805" y="956.9">AS_LOAD_TOTAL_MW_IFM</text>
+      <text class="attribute" x="805" y="972.9">AS_LOAD_TOTAL_MW_RTM</text>
+      <text class="attribute" x="805" y="988.9">AS_REGION_REQ_MAX</text>
+      <text class="attribute" x="805" y="1004.9">AS_REGION_REQ_MIN</text>
+      <text class="attribute" x="805" y="1020.9">AS_REGION_value</text>
+      <text class="attribute" x="805" y="1036.9">AS_SELF_MW_IFM</text>
+      <text class="attribute" x="805" y="1052.9">AS_SELF_MW_RTM</text>
+      <text class="attribute" x="805" y="1068.9">AS_TOTAL_MW</text>
+      <text class="attribute" x="805" y="1084.9">AS_TOTAL_MW_IFM</text>
+      <text class="attribute" x="805" y="1100.9">AS_TOTAL_MW_RTM</text>
+      <text class="attribute" x="805" y="1116.9">AS_TYPE</text>
+      <text class="attribute" x="805" y="1132.9">AS_USER_RATE</text>
+      <text class="attribute" x="805" y="1148.9">CA_value</text>
+      <text class="attribute" x="805" y="1164.9">CMMT_MINLOAD_MLC</text>
+      <text class="attribute" x="805" y="1180.9">CMMT_MINLOAD_MW</text>
+      <text class="attribute" x="805" y="1196.9">CMMT_RA_MLC</text>
+      <text class="attribute" x="805" y="1212.9">CMMT_RA_MW</text>
+      <text class="attribute" x="805" y="1228.9">CMMT_RA_START_COST</text>
+      <text class="attribute" x="805" y="1244.9">CMMT_RA_UNITS</text>
+      <text class="attribute" x="805" y="1260.9">CMMT_TOTAL_MW</text>
+      <text class="attribute" x="805" y="1276.9">CMMT_TOTAL_START_COST</text>
+      <text class="attribute" x="805" y="1292.9">CMMT_TOTAL_UNITS</text>
+      <text class="attribute" x="805" y="1308.9">CRR_CAT</text>
+      <text class="attribute" x="805" y="1324.9">CRR_MARKET_value</text>
+      <text class="attribute" x="805" y="1340.9">CRR_MW</text>
+      <text class="attribute" x="805" y="1356.9">CRR_NSR</text>
+      <text class="attribute" x="805" y="1372.9">CRR_OPTION</text>
+      <text class="attribute" x="805" y="1388.9">CRR_OWNER</text>
+      <text class="attribute" x="805" y="1404.9">CRR_SEGMENT</text>
+      <text class="attribute" x="805" y="1420.9">CRR_TERM</text>
+      <text class="attribute" x="805" y="1436.9">CRR_TOU</text>
+      <text class="attribute" x="805" y="1452.9">CRR_TYPE</text>
+      <text class="attribute" x="805" y="1468.9">ENE_EA_DA</text>
+      <text class="attribute" x="805" y="1484.9">ENE_EA_EXCEPT</text>
+      <text class="attribute" x="805" y="1500.9">ENE_EA_HASP</text>
+      <text class="attribute" x="805" y="1516.9">ENE_EA_MLE</text>
+      <text class="attribute" x="805" y="1532.9">ENE_EA_MSSLF</text>
+      <text class="attribute" x="805" y="1548.9">ENE_EA_OPTIMAL</text>
+      <text class="attribute" x="805" y="1564.9">ENE_EA_RAMP_DEV</text>
+      <text class="attribute" x="805" y="1580.9">ENE_EA_RAMP_STD</text>
+      <text class="attribute" x="805" y="1596.9">ENE_EA_RESIDUAL</text>
+      <text class="attribute" x="805" y="1612.9">ENE_EA_RMR</text>
+      <text class="attribute" x="805" y="1628.9">ENE_EA_SELF</text>
+      <text class="attribute" x="805" y="1644.9">ENE_EA_SLIC</text>
+      <text class="attribute" x="805" y="1660.9">ENE_EXP_CLEAR_HASP</text>
+      <text class="attribute" x="805" y="1676.9">ENE_EXP_CLEAR_IFM</text>
+      <text class="attribute" x="805" y="1692.9">ENE_EXP_CLEAR_RTM</text>
+      <text class="attribute" x="805" y="1708.9">ENE_GEN_CLEAR_HASP</text>
+      <text class="attribute" x="805" y="1724.9">ENE_GEN_CLEAR_IFM</text>
+      <text class="attribute" x="805" y="1740.9">ENE_GEN_CLEAR_RTM</text>
+      <text class="attribute" x="805" y="1756.9">ENE_IMP_CLEAR_HASP</text>
+      <text class="attribute" x="805" y="1772.9">ENE_IMP_CLEAR_IFM</text>
+      <text class="attribute" x="805" y="1788.9">ENE_IMP_CLEAR_RTM</text>
+      <text class="attribute" x="805" y="1804.9">ENE_LOAD_ACTUAL</text>
+      <text class="attribute" x="805" y="1820.9">ENE_LOAD_CLEAR_HASP</text>
+      <text class="attribute" x="805" y="1836.9">ENE_LOAD_CLEAR_IFM</text>
+      <text class="attribute" x="805" y="1852.9">ENE_LOAD_CLEAR_RTM</text>
+      <text class="attribute" x="805" y="1868.9">ENE_LOAD_FCST</text>
+      <text class="attribute" x="805" y="1884.9">ENE_PEAK_HOUR</text>
+      <text class="attribute" x="805" y="1900.9">ENE_PEAK_LOAD</text>
+      <text class="attribute" x="805" y="1916.9">FUEL_REGION_value</text>
+      <text class="attribute" x="805" y="1932.9">INVT_DATETIME</text>
+      <text class="attribute" x="805" y="1948.9">LOAD_ACTUAL</text>
+      <text class="attribute" x="805" y="1964.9">LOAD_CLEAR_RTM</text>
+      <text class="attribute" x="805" y="1980.9">LOSS_TOTAL_COST_HASP</text>
+      <text class="attribute" x="805" y="1996.9">LOSS_TOTAL_COST_RTM</text>
+      <text class="attribute" x="805" y="2012.9">LOSS_TOTAL_MW_HASP</text>
+      <text class="attribute" x="805" y="2028.9">LOSS_TOTAL_MW_RTM</text>
+      <text class="attribute" x="805" y="2044.9">MPM_FLAG</text>
+      <text class="attribute" x="805" y="2060.9">OP_RSRV_TOTAL</text>
+      <text class="attribute" x="805" y="2076.9">PRC_NG</text>
+      <text class="attribute" x="805" y="2092.9">PRC_SHADOW</text>
+      <text class="attribute" x="805" y="2108.9">RATING_ATC</text>
+      <text class="attribute" x="805" y="2124.9">RMR_DETER_DAM</text>
+      <text class="attribute" x="805" y="2140.9">RMR_DETER_HASP</text>
+      <text class="attribute" x="805" y="2156.9">RMR_DISPATCH_DAM</text>
+      <text class="attribute" x="805" y="2172.9">RMR_DISPATCH_HASP</text>
+      <text class="attribute" x="805" y="2188.9">RMR_TOTAL</text>
+      <text class="attribute" x="805" y="2204.9">RMR_TOTAL_AVAIL</text>
+      <text class="attribute" x="805" y="2220.9">RUC_GEN_CLEAR_RUC</text>
+      <text class="attribute" x="805" y="2236.9">RUC_IMP_CLEAR_RUC</text>
+      <text class="attribute" x="805" y="2252.9">RUC_LOAD_CLEAR_RUC</text>
+      <text class="attribute" x="805" y="2268.9">RUC_ZONE_value</text>
+      <text class="attribute" x="805" y="2284.9">TAC_AREA_value</text>
+      <text class="attribute" x="805" y="2300.9">TINTRFCE_value</text>
+      <text class="attribute" x="805" y="2316.9">TRNS_AS_IMPORT</text>
+      <text class="attribute" x="805" y="2332.9">TRNS_ENE_IMPORT</text>
+      <text class="attribute" x="805" y="2348.9">TRNS_EQUIP_value</text>
+      <text class="attribute" x="805" y="2364.9">TRNS_RATING_CBM</text>
+      <text class="attribute" x="805" y="2380.9">TRNS_RATING_DIRECTION</text>
+      <text class="attribute" x="805" y="2396.9">TRNS_RATING_OTC</text>
+      <text class="attribute" x="805" y="2412.9">TRNS_RATING_OTC_DERATE</text>
+      <text class="attribute" x="805" y="2428.9">TRNS_RATING_TTC</text>
+      <text class="attribute" x="805" y="2444.9">TRNS_TI_value</text>
+      <text class="attribute" x="805" y="2460.9">TRNS_TR_ENTMTS</text>
+      <text class="attribute" x="805" y="2476.9">TRNS_TR_USEAGE</text>
+      <rect class="outline" x="795" y="737" width="185" height="1749" rx="3"/>
+    </g>
+    <g class="class" data-name="OASISErrCode" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OASISErrCode">
+      <rect class="box" x="994" y="383" width="121" height="229" rx="3"/>
+      <path class="header" d="M994,426 V386 Q994,383 997,383 H1112 Q1115,383 1115,386 V426 Z"/>
+      <text class="stereotype" x="1054.5" y="400" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1054.5" y="415.2" text-anchor="middle">OASISErrCode</text>
+      <line class="separator" x1="994" y1="426" x2="1115" y2="426"/>
+      <text class="attribute" x="1004" y="442.9">1000</text>
+      <text class="attribute" x="1004" y="458.9">1001</text>
+      <text class="attribute" x="1004" y="474.9">1002</text>
+      <text class="attribute" x="1004" y="490.9">1003</text>
+      <text class="attribute" x="1004" y="506.9">1004</text>
+      <text class="attribute" x="1004" y="522.9">1005</text>
+      <text class="attribute" x="1004" y="538.9">1006</text>
+      <text class="attribute" x="1004" y="554.9">1007</text>
+      <text class="attribute" x="1004" y="570.9">1008</text>
+      <text class="attribute" x="1004" y="586.9">1009</text>
+      <text class="attribute" x="1004" y="602.9">1010</text>
+      <rect class="outline" x="994" y="383" width="121" height="229" rx="3"/>
+    </g>
+    <g class="class" data-name="OASISErrDescription" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OASISErrDescription">
+      <rect class="box" x="188" y="931" width="354" height="213" rx="3"/>
+      <path class="header" d="M188,974 V934 Q188,931 191,931 H539 Q542,931 542,934 V974 Z"/>
+      <text class="stereotype" x="365" y="948" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="365" y="963.2" text-anchor="middle">OASISErrDescription</text>
+      <line class="separator" x1="188" y1="974" x2="542" y2="974"/>
+      <text class="attribute" x="198" y="990.9">Data can be requested for period of 31 days only</text>
+      <text class="attribute" x="198" y="1006.9">Exceptions in reading and writing of XML files</text>
+      <text class="attribute" x="198" y="1022.9">Invalid date format, please use valid date format</text>
+      <text class="attribute" x="198" y="1038.9">No data returned for the specified selection</text>
+      <text class="attribute" x="198" y="1054.9">Out of memory exception</text>
+      <text class="attribute" x="198" y="1070.9">Report name does not exit, please use valid report name</text>
+      <text class="attribute" x="198" y="1086.9">Required file does not exist</text>
+      <text class="attribute" x="198" y="1102.9">System Error</text>
+      <text class="attribute" x="198" y="1118.9">Timed out waiting for query response</text>
+      <text class="attribute" x="198" y="1134.9">Validation exception during transformation of XML</text>
+      <rect class="outline" x="188" y="931" width="354" height="213" rx="3"/>
+    </g>
+    <g class="class" data-name="OASISIntervalType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OASISIntervalType">
+      <rect class="box" x="188" y="125" width="155" height="85" rx="3"/>
+      <path class="header" d="M188,168 V128 Q188,125 191,125 H340 Q343,125 343,128 V168 Z"/>
+      <text class="stereotype" x="265.5" y="142" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="265.5" y="157.2" text-anchor="middle">OASISIntervalType</text>
+      <line class="separator" x1="188" y1="168" x2="343" y2="168"/>
+      <text class="attribute" x="198" y="184.9">BEGINNING</text>
+      <text class="attribute" x="198" y="200.9">ENDING</text>
+      <rect class="outline" x="188" y="125" width="155" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="OASISMarketType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OASISMarketType">
+      <rect class="box" x="1626" y="246" width="150" height="149" rx="3"/>
+      <path class="header" d="M1626,289 V249 Q1626,246 1629,246 H1773 Q1776,246 1776,249 V289 Z"/>
+      <text class="stereotype" x="1701" y="263" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1701" y="278.2" text-anchor="middle">OASISMarketType</text>
+      <line class="separator" x1="1626" y1="289" x2="1776" y2="289"/>
+      <text class="attribute" x="1636" y="305.9">All</text>
+      <text class="attribute" x="1636" y="321.9">HASP</text>
+      <text class="attribute" x="1636" y="337.9">IFM</text>
+      <text class="attribute" x="1636" y="353.9">N/A</text>
+      <text class="attribute" x="1636" y="369.9">RTM</text>
+      <text class="attribute" x="1636" y="385.9">RUC</text>
+      <rect class="outline" x="1626" y="246" width="150" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="OASISMasterType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OASISMasterType">
+      <rect class="box" x="1538" y="568" width="149" height="357" rx="3"/>
+      <path class="header" d="M1538,611 V571 Q1538,568 1541,568 H1684 Q1687,568 1687,571 V611 Z"/>
+      <text class="stereotype" x="1612.5" y="585" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1612.5" y="600.2" text-anchor="middle">OASISMasterType</text>
+      <line class="separator" x1="1538" y1="611" x2="1687" y2="611"/>
+      <text class="attribute" x="1548" y="627.9">ATL_APNODE</text>
+      <text class="attribute" x="1548" y="643.9">ATL_AS_REGION</text>
+      <text class="attribute" x="1548" y="659.9">ATL_AS_REGION_MAP</text>
+      <text class="attribute" x="1548" y="675.9">ATL_HUB</text>
+      <text class="attribute" x="1548" y="691.9">ATL_LAP</text>
+      <text class="attribute" x="1548" y="707.9">ATL_LDF</text>
+      <text class="attribute" x="1548" y="723.9">ATL_PNODE</text>
+      <text class="attribute" x="1548" y="739.9">ATL_PNODE_MAP</text>
+      <text class="attribute" x="1548" y="755.9">ATL_PUB</text>
+      <text class="attribute" x="1548" y="771.9">ATL_PUB_SCHED</text>
+      <text class="attribute" x="1548" y="787.9">ATL_RESOURCE</text>
+      <text class="attribute" x="1548" y="803.9">ATL_RUC_ZONE</text>
+      <text class="attribute" x="1548" y="819.9">ATL_RUC_ZONE_MAP</text>
+      <text class="attribute" x="1548" y="835.9">ATL_STAT</text>
+      <text class="attribute" x="1548" y="851.9">ATL_TAC_AREA</text>
+      <text class="attribute" x="1548" y="867.9">ATL_TAC_AREA_MAP</text>
+      <text class="attribute" x="1548" y="883.9">ATL_TI</text>
+      <text class="attribute" x="1548" y="899.9">ATL_TIEPOINT</text>
+      <text class="attribute" x="1548" y="915.9">ATL_XREF</text>
+      <rect class="outline" x="1538" y="568" width="149" height="357" rx="3"/>
+    </g>
+    <g class="class" data-name="OASISMeasType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OASISMeasType">
+      <rect class="box" x="611" y="335" width="136" height="197" rx="3"/>
+      <path class="header" d="M611,378 V338 Q611,335 614,335 H744 Q747,335 747,338 V378 Z"/>
+      <text class="stereotype" x="679" y="352" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="679" y="367.2" text-anchor="middle">OASISMeasType</text>
+      <line class="separator" x1="611" y1="378" x2="747" y2="378"/>
+      <text class="attribute" x="621" y="394.9">%</text>
+      <text class="attribute" x="621" y="410.9">FACTOR</text>
+      <text class="attribute" x="621" y="426.9">FLAG</text>
+      <text class="attribute" x="621" y="442.9">INTEGER</text>
+      <text class="attribute" x="621" y="458.9">MW</text>
+      <text class="attribute" x="621" y="474.9">MWh</text>
+      <text class="attribute" x="621" y="490.9">US$</text>
+      <text class="attribute" x="621" y="506.9">US$/MW</text>
+      <text class="attribute" x="621" y="522.9">US$/MWh</text>
+      <rect class="outline" x="611" y="335" width="136" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="OASISReportType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OASISReportType">
+      <rect class="box" x="20" y="867" width="148" height="501" rx="3"/>
+      <path class="header" d="M20,910 V870 Q20,867 23,867 H165 Q168,867 168,870 V910 Z"/>
+      <text class="stereotype" x="94" y="884" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="94" y="899.2" text-anchor="middle">OASISReportType</text>
+      <line class="separator" x1="20" y1="910" x2="168" y2="910"/>
+      <text class="attribute" x="30" y="926.9">AS_DA_RESULT</text>
+      <text class="attribute" x="30" y="942.9">AS_OP_RSRV</text>
+      <text class="attribute" x="30" y="958.9">AS_REQ</text>
+      <text class="attribute" x="30" y="974.9">AS_RTM_RESULT</text>
+      <text class="attribute" x="30" y="990.9">BIDS_PUBLIC</text>
+      <text class="attribute" x="30" y="1006.9">CMMT_RA_MLC</text>
+      <text class="attribute" x="30" y="1022.9">CMMT_RMR</text>
+      <text class="attribute" x="30" y="1038.9">CRR_CLEARING</text>
+      <text class="attribute" x="30" y="1054.9">CRR_INVENTORY</text>
+      <text class="attribute" x="30" y="1070.9">ENE_EA</text>
+      <text class="attribute" x="30" y="1086.9">ENE_HASP</text>
+      <text class="attribute" x="30" y="1102.9">ENE_IFM</text>
+      <text class="attribute" x="30" y="1118.9">ENE_MPM</text>
+      <text class="attribute" x="30" y="1134.9">ENE_RTM</text>
+      <text class="attribute" x="30" y="1150.9">ENE_RUC</text>
+      <text class="attribute" x="30" y="1166.9">LOSS_DA_HASP</text>
+      <text class="attribute" x="30" y="1182.9">LOSS_RTM</text>
+      <text class="attribute" x="30" y="1198.9">PRC_AS</text>
+      <text class="attribute" x="30" y="1214.9">PRC_CNSTR</text>
+      <text class="attribute" x="30" y="1230.9">PRC_FUEL</text>
+      <text class="attribute" x="30" y="1246.9">PRC_HRLY_LMP</text>
+      <text class="attribute" x="30" y="1262.9">PRC_INTVL_LMP</text>
+      <text class="attribute" x="30" y="1278.9">SLD_FCST</text>
+      <text class="attribute" x="30" y="1294.9">SLD_FCST_PEAK</text>
+      <text class="attribute" x="30" y="1310.9">SLD_MKTS</text>
+      <text class="attribute" x="30" y="1326.9">TRNS_ATC</text>
+      <text class="attribute" x="30" y="1342.9">TRNS_OUTAGE</text>
+      <text class="attribute" x="30" y="1358.9">TRNS_USAGE</text>
+      <rect class="outline" x="20" y="867" width="148" height="501" rx="3"/>
+    </g>
+    <g class="class" data-name="OASISStatusType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OASISStatusType">
+      <rect class="box" x="233" y="762" width="222" height="149" rx="3"/>
+      <path class="header" d="M233,805 V765 Q233,762 236,762 H452 Q455,762 455,765 V805 Z"/>
+      <text class="stereotype" x="344" y="779" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="344" y="794.2" text-anchor="middle">OASISStatusType</text>
+      <line class="separator" x1="233" y1="805" x2="455" y2="805"/>
+      <text class="attribute" x="243" y="821.9">Data_Transfer_Procedure_Initiated</text>
+      <text class="attribute" x="243" y="837.9">Data_Transfer_Succesful</text>
+      <text class="attribute" x="243" y="853.9">Forced_Termination</text>
+      <text class="attribute" x="243" y="869.9">Obsolete</text>
+      <text class="attribute" x="243" y="885.9">Push_Failed</text>
+      <text class="attribute" x="243" y="901.9">Valid</text>
+      <rect class="outline" x="233" y="762" width="222" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="OrganisationCode" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OrganisationCode">
+      <rect class="box" x="243" y="440" width="149" height="117" rx="3"/>
+      <path class="header" d="M243,483 V443 Q243,440 246,440 H389 Q392,440 392,443 V483 Z"/>
+      <text class="stereotype" x="317.5" y="457" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="317.5" y="472.2" text-anchor="middle">OrganisationCode</text>
+      <line class="separator" x1="243" y1="483" x2="392" y2="483"/>
+      <text class="attribute" x="253" y="499.9">BILL_TO</text>
+      <text class="attribute" x="253" y="515.9">PAY_TO</text>
+      <text class="attribute" x="253" y="531.9">PROVIDED_BY</text>
+      <text class="attribute" x="253" y="547.9">SOLD_TO</text>
+      <rect class="outline" x="243" y="440" width="149" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="OrganisationType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/OrganisationType">
+      <rect class="box" x="20" y="109" width="148" height="85" rx="3"/>
+      <path class="header" d="M20,152 V112 Q20,109 23,109 H165 Q168,109 168,112 V152 Z"/>
+      <text class="stereotype" x="94" y="126" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="94" y="141.2" text-anchor="middle">OrganisationType</text>
+      <line class="separator" x1="20" y1="152" x2="168" y2="152"/>
+      <text class="attribute" x="30" y="168.9">CUSTOMER</text>
+      <text class="attribute" x="30" y="184.9">RTO</text>
+      <rect class="outline" x="20" y="109" width="148" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="PriceSetFlag" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/PriceSetFlag">
+      <rect class="box" x="733" y="20" width="111" height="101" rx="3"/>
+      <path class="header" d="M733,63 V23 Q733,20 736,20 H841 Q844,20 844,23 V63 Z"/>
+      <text class="stereotype" x="788.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="788.5" y="52.2" text-anchor="middle">PriceSetFlag</text>
+      <line class="separator" x1="733" y1="63" x2="844" y2="63"/>
+      <text class="attribute" x="743" y="79.9">N</text>
+      <text class="attribute" x="743" y="95.9">S</text>
+      <text class="attribute" x="743" y="111.9">Y</text>
+      <rect class="outline" x="733" y="20" width="111" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="RequestorRmrTest" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/RequestorRmrTest">
+      <rect class="box" x="363" y="125" width="155" height="85" rx="3"/>
+      <path class="header" d="M363,168 V128 Q363,125 366,125 H515 Q518,125 518,128 V168 Z"/>
+      <text class="stereotype" x="440.5" y="142" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="440.5" y="157.2" text-anchor="middle">RequestorRmrTest</text>
+      <line class="separator" x1="363" y1="168" x2="518" y2="168"/>
+      <text class="attribute" x="373" y="184.9">ISO</text>
+      <text class="attribute" x="373" y="200.9">MP</text>
+      <rect class="outline" x="363" y="125" width="155" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="ResourceCertificationCategory" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/ResourceCertificationCategory">
+      <rect class="box" x="1365" y="367" width="241" height="117" rx="3"/>
+      <path class="header" d="M1365,410 V370 Q1365,367 1368,367 H1603 Q1606,367 1606,370 V410 Z"/>
+      <text class="stereotype" x="1485.5" y="384" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1485.5" y="399.2" text-anchor="middle">ResourceCertificationCategory</text>
+      <line class="separator" x1="1365" y1="410" x2="1606" y2="410"/>
+      <text class="attribute" x="1375" y="426.9">DAM</text>
+      <text class="attribute" x="1375" y="442.9">GT</text>
+      <text class="attribute" x="1375" y="458.9">RC</text>
+      <text class="attribute" x="1375" y="474.9">RTM</text>
+      <rect class="outline" x="1365" y="367" width="241" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="ResourceCertificationType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/ResourceCertificationType">
+      <rect class="box" x="1135" y="383" width="210" height="133" rx="3"/>
+      <path class="header" d="M1135,426 V386 Q1135,383 1138,383 H1342 Q1345,383 1345,386 V426 Z"/>
+      <text class="stereotype" x="1240" y="400" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1240" y="415.2" text-anchor="middle">ResourceCertificationType</text>
+      <line class="separator" x1="1135" y1="426" x2="1345" y2="426"/>
+      <text class="attribute" x="1145" y="442.9">GT</text>
+      <text class="attribute" x="1145" y="458.9">IR</text>
+      <text class="attribute" x="1145" y="474.9">NR</text>
+      <text class="attribute" x="1145" y="490.9">RG</text>
+      <text class="attribute" x="1145" y="506.9">SR</text>
+      <rect class="outline" x="1135" y="383" width="210" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="SchedClassType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/SchedClassType">
+      <rect class="box" x="1054" y="141" width="136" height="101" rx="3"/>
+      <path class="header" d="M1054,184 V144 Q1054,141 1057,141 H1187 Q1190,141 1190,144 V184 Z"/>
+      <text class="stereotype" x="1122" y="158" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1122" y="173.2" text-anchor="middle">SchedClassType</text>
+      <line class="separator" x1="1054" y1="184" x2="1190" y2="184"/>
+      <text class="attribute" x="1064" y="200.9">F</text>
+      <text class="attribute" x="1064" y="216.9">P</text>
+      <text class="attribute" x="1064" y="232.9">R</text>
+      <rect class="outline" x="1054" y="141" width="136" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="SegmentCurveType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/SegmentCurveType">
+      <rect class="box" x="873" y="141" width="161" height="85" rx="3"/>
+      <path class="header" d="M873,184 V144 Q873,141 876,141 H1031 Q1034,141 1034,144 V184 Z"/>
+      <text class="stereotype" x="953.5" y="158" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="953.5" y="173.2" text-anchor="middle">SegmentCurveType</text>
+      <line class="separator" x1="873" y1="184" x2="1034" y2="184"/>
+      <text class="attribute" x="883" y="200.9">CONSULTATIVE</text>
+      <text class="attribute" x="883" y="216.9">COST</text>
+      <rect class="outline" x="873" y="141" width="161" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="SelfSchedTypeCleanBid" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/SelfSchedTypeCleanBid">
+      <rect class="box" x="1000" y="632" width="189" height="229" rx="3"/>
+      <path class="header" d="M1000,675 V635 Q1000,632 1003,632 H1186 Q1189,632 1189,635 V675 Z"/>
+      <text class="stereotype" x="1094.5" y="649" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1094.5" y="664.2" text-anchor="middle">SelfSchedTypeCleanBid</text>
+      <line class="separator" x1="1000" y1="675" x2="1189" y2="675"/>
+      <text class="attribute" x="1010" y="691.9">BAS</text>
+      <text class="attribute" x="1010" y="707.9">ETC</text>
+      <text class="attribute" x="1010" y="723.9">IFM</text>
+      <text class="attribute" x="1010" y="739.9">LOF</text>
+      <text class="attribute" x="1010" y="755.9">LPT</text>
+      <text class="attribute" x="1010" y="771.9">PT</text>
+      <text class="attribute" x="1010" y="787.9">RA</text>
+      <text class="attribute" x="1010" y="803.9">RMT</text>
+      <text class="attribute" x="1010" y="819.9">SP</text>
+      <text class="attribute" x="1010" y="835.9">TOR</text>
+      <text class="attribute" x="1010" y="851.9">WHL</text>
+      <rect class="outline" x="1000" y="632" width="189" height="229" rx="3"/>
+    </g>
+    <g class="class" data-name="SelfSchedTypeRawBid" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/SelfSchedTypeRawBid">
+      <rect class="box" x="413" y="504" width="180" height="213" rx="3"/>
+      <path class="header" d="M413,547 V507 Q413,504 416,504 H590 Q593,504 593,507 V547 Z"/>
+      <text class="stereotype" x="503" y="521" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="503" y="536.2" text-anchor="middle">SelfSchedTypeRawBid</text>
+      <line class="separator" x1="413" y1="547" x2="593" y2="547"/>
+      <text class="attribute" x="423" y="563.9">BAS</text>
+      <text class="attribute" x="423" y="579.9">ETC</text>
+      <text class="attribute" x="423" y="595.9">LOF</text>
+      <text class="attribute" x="423" y="611.9">LPT</text>
+      <text class="attribute" x="423" y="627.9">PT</text>
+      <text class="attribute" x="423" y="643.9">RA</text>
+      <text class="attribute" x="423" y="659.9">RMT</text>
+      <text class="attribute" x="423" y="675.9">SP</text>
+      <text class="attribute" x="423" y="691.9">TOR</text>
+      <text class="attribute" x="423" y="707.9">WHL</text>
+      <rect class="outline" x="413" y="504" width="180" height="213" rx="3"/>
+    </g>
+    <g class="class" data-name="SelfScheduleType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/SelfScheduleType">
+      <rect class="box" x="1209" y="536" width="148" height="309" rx="3"/>
+      <path class="header" d="M1209,579 V539 Q1209,536 1212,536 H1354 Q1357,536 1357,539 V579 Z"/>
+      <text class="stereotype" x="1283" y="553" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1283" y="568.2" text-anchor="middle">SelfScheduleType</text>
+      <line class="separator" x1="1209" y1="579" x2="1357" y2="579"/>
+      <text class="attribute" x="1219" y="595.9">BAS</text>
+      <text class="attribute" x="1219" y="611.9">ETC</text>
+      <text class="attribute" x="1219" y="627.9">IFM</text>
+      <text class="attribute" x="1219" y="643.9">LOF</text>
+      <text class="attribute" x="1219" y="659.9">ORFC</text>
+      <text class="attribute" x="1219" y="675.9">PT</text>
+      <text class="attribute" x="1219" y="691.9">PUMP_ETC</text>
+      <text class="attribute" x="1219" y="707.9">PUMP_TOR</text>
+      <text class="attribute" x="1219" y="723.9">RA</text>
+      <text class="attribute" x="1219" y="739.9">RGMR</text>
+      <text class="attribute" x="1219" y="755.9">RMR</text>
+      <text class="attribute" x="1219" y="771.9">RMT</text>
+      <text class="attribute" x="1219" y="787.9">RUC</text>
+      <text class="attribute" x="1219" y="803.9">SP</text>
+      <text class="attribute" x="1219" y="819.9">TOR</text>
+      <text class="attribute" x="1219" y="835.9">WHL</text>
+      <rect class="outline" x="1209" y="536" width="148" height="309" rx="3"/>
+    </g>
+    <g class="class" data-name="SelfScheduleTypeMB" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/SelfScheduleTypeMB">
+      <rect class="box" x="1478" y="20" width="171" height="69" rx="3"/>
+      <path class="header" d="M1478,63 V23 Q1478,20 1481,20 H1646 Q1649,20 1649,23 V63 Z"/>
+      <text class="stereotype" x="1563.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1563.5" y="52.2" text-anchor="middle">SelfScheduleTypeMB</text>
+      <line class="separator" x1="1478" y1="63" x2="1649" y2="63"/>
+      <text class="attribute" x="1488" y="79.9">RMR</text>
+      <rect class="outline" x="1478" y="20" width="171" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="SourceSinkFlag" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/SourceSinkFlag">
+      <rect class="box" x="864" y="20" width="132" height="85" rx="3"/>
+      <path class="header" d="M864,63 V23 Q864,20 867,20 H993 Q996,20 996,23 V63 Z"/>
+      <text class="stereotype" x="930" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="930" y="52.2" text-anchor="middle">SourceSinkFlag</text>
+      <line class="separator" x1="864" y1="63" x2="996" y2="63"/>
+      <text class="attribute" x="874" y="79.9">CSNK</text>
+      <text class="attribute" x="874" y="95.9">CSRC</text>
+      <rect class="outline" x="864" y="20" width="132" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="SourceSinkType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/SourceSinkType">
+      <rect class="box" x="1210" y="141" width="136" height="101" rx="3"/>
+      <path class="header" d="M1210,184 V144 Q1210,141 1213,141 H1343 Q1346,141 1346,144 V184 Z"/>
+      <text class="stereotype" x="1278" y="158" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1278" y="173.2" text-anchor="middle">SourceSinkType</text>
+      <line class="separator" x1="1210" y1="184" x2="1346" y2="184"/>
+      <text class="attribute" x="1220" y="200.9">Neither</text>
+      <text class="attribute" x="1220" y="216.9">Sink</text>
+      <text class="attribute" x="1220" y="232.9">Source</text>
+      <rect class="outline" x="1210" y="141" width="136" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="SpinningEventNameType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/SpinningEventNameType">
+      <rect class="box" x="20" y="545" width="200" height="117" rx="3"/>
+      <path class="header" d="M20,588 V548 Q20,545 23,545 H217 Q220,545 220,548 V588 Z"/>
+      <text class="stereotype" x="120" y="562" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="120" y="577.2" text-anchor="middle">SpinningEventNameType</text>
+      <line class="separator" x1="20" y1="588" x2="220" y2="588"/>
+      <text class="attribute" x="30" y="604.9">EASTERN</text>
+      <text class="attribute" x="30" y="620.9">PJM</text>
+      <text class="attribute" x="30" y="636.9">RFC-SR</text>
+      <text class="attribute" x="30" y="652.9">SOUTH-S</text>
+      <rect class="outline" x="20" y="545" width="200" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="SpinningEventType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/SpinningEventType">
+      <rect class="box" x="1859" y="20" width="159" height="101" rx="3"/>
+      <path class="header" d="M1859,63 V23 Q1859,20 1862,20 H2015 Q2018,20 2018,23 V63 Z"/>
+      <text class="stereotype" x="1938.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="1938.5" y="52.2" text-anchor="middle">SpinningEventType</text>
+      <line class="separator" x1="1859" y1="63" x2="2018" y2="63"/>
+      <text class="attribute" x="1869" y="79.9">AA</text>
+      <text class="attribute" x="1869" y="95.9">CA</text>
+      <text class="attribute" x="1869" y="111.9">RZ</text>
+      <rect class="outline" x="1859" y="20" width="159" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="SystemType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/SystemType">
+      <rect class="box" x="20" y="214" width="108" height="69" rx="3"/>
+      <path class="header" d="M20,257 V217 Q20,214 23,214 H125 Q128,214 128,217 V257 Z"/>
+      <text class="stereotype" x="74" y="231" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="74" y="246.2" text-anchor="middle">SystemType</text>
+      <line class="separator" x1="20" y1="257" x2="128" y2="257"/>
+      <text class="attribute" x="30" y="273.9">OASIS</text>
+      <rect class="outline" x="20" y="214" width="108" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="TimeZoneType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/TimeZoneType">
+      <rect class="box" x="20" y="20" width="126" height="69" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H143 Q146,20 146,23 V63 Z"/>
+      <text class="stereotype" x="83" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="83" y="52.2" text-anchor="middle">TimeZoneType</text>
+      <line class="separator" x1="20" y1="63" x2="146" y2="63"/>
+      <text class="attribute" x="30" y="79.9">PPT</text>
+      <rect class="outline" x="20" y="20" width="126" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="TradeProductType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/TradeProductType">
+      <rect class="box" x="240" y="577" width="153" height="165" rx="3"/>
+      <path class="header" d="M240,620 V580 Q240,577 243,577 H390 Q393,577 393,580 V620 Z"/>
+      <text class="stereotype" x="316.5" y="594" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="316.5" y="609.2" text-anchor="middle">TradeProductType</text>
+      <line class="separator" x1="240" y1="620" x2="393" y2="620"/>
+      <text class="attribute" x="250" y="636.9">APN</text>
+      <text class="attribute" x="250" y="652.9">CAP</text>
+      <text class="attribute" x="250" y="668.9">NRT</text>
+      <text class="attribute" x="250" y="684.9">PHY</text>
+      <text class="attribute" x="250" y="700.9">RDT</text>
+      <text class="attribute" x="250" y="716.9">RUT</text>
+      <text class="attribute" x="250" y="732.9">SRT</text>
+      <rect class="outline" x="240" y="577" width="153" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="UOMType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/UOMType">
+      <rect class="box" x="2015" y="141" width="102" height="229" rx="3"/>
+      <path class="header" d="M2015,184 V144 Q2015,141 2018,141 H2114 Q2117,141 2117,144 V184 Z"/>
+      <text class="stereotype" x="2066" y="158" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="2066" y="173.2" text-anchor="middle">UOMType</text>
+      <line class="separator" x1="2015" y1="184" x2="2117" y2="184"/>
+      <text class="attribute" x="2025" y="200.9">$/lb</text>
+      <text class="attribute" x="2025" y="216.9">$/mmBTU</text>
+      <text class="attribute" x="2025" y="232.9">%</text>
+      <text class="attribute" x="2025" y="248.9">FACTOR</text>
+      <text class="attribute" x="2025" y="264.9">FLAG</text>
+      <text class="attribute" x="2025" y="280.9">INTEGER</text>
+      <text class="attribute" x="2025" y="296.9">MW</text>
+      <text class="attribute" x="2025" y="312.9">MWh</text>
+      <text class="attribute" x="2025" y="328.9">US$</text>
+      <text class="attribute" x="2025" y="344.9">US$/MW</text>
+      <text class="attribute" x="2025" y="360.9">US$/MWh</text>
+      <rect class="outline" x="2015" y="141" width="102" height="229" rx="3"/>
+    </g>
+    <g class="class" data-name="UnitTypeEMS" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/UnitTypeEMS">
+      <rect class="box" x="325" y="20" width="116" height="85" rx="3"/>
+      <path class="header" d="M325,63 V23 Q325,20 328,20 H438 Q441,20 441,23 V63 Z"/>
+      <text class="stereotype" x="383" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="383" y="52.2" text-anchor="middle">UnitTypeEMS</text>
+      <line class="separator" x1="325" y1="63" x2="441" y2="63"/>
+      <text class="attribute" x="335" y="79.9">FLAG</text>
+      <text class="attribute" x="335" y="95.9">MW</text>
+      <rect class="outline" x="325" y="20" width="116" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="ZoneType" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/ZoneType">
+      <rect class="box" x="751" y="141" width="102" height="133" rx="3"/>
+      <path class="header" d="M751,184 V144 Q751,141 754,141 H850 Q853,141 853,144 V184 Z"/>
+      <text class="stereotype" x="802" y="158" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="802" y="173.2" text-anchor="middle">ZoneType</text>
+      <line class="separator" x1="751" y1="184" x2="853" y2="184"/>
+      <text class="attribute" x="761" y="200.9">ASREGION</text>
+      <text class="attribute" x="761" y="216.9">DCA</text>
+      <text class="attribute" x="761" y="232.9">LOADZONE</text>
+      <text class="attribute" x="761" y="248.9">RUCZONE</text>
+      <text class="attribute" x="761" y="264.9">TRADINGHUB</text>
+      <rect class="outline" x="751" y="141" width="102" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="runTypeCAISO" data-uml-href="/cim100/TC57CIM/IEC62325/InfIEC62325/InfDomain/runTypeCAISO">
+      <rect class="box" x="461" y="20" width="123" height="85" rx="3"/>
+      <path class="header" d="M461,63 V23 Q461,20 464,20 H581 Q584,20 584,23 V63 Z"/>
+      <text class="stereotype" x="522.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="522.5" y="52.2" text-anchor="middle">runTypeCAISO</text>
+      <line class="separator" x1="461" y1="63" x2="584" y2="63"/>
+      <text class="attribute" x="471" y="79.9">P</text>
+      <text class="attribute" x="471" y="95.9">S</text>
+      <rect class="outline" x="461" y="20" width="123" height="85" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+  </g>
+</svg>

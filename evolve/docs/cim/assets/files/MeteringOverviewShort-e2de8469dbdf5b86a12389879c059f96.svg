@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="3616" height="2452" viewBox="0 0 3616 2452">
+  <title>MeteringOverviewShort</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="ComFunction" data-target="EndDeviceFunction" d="M2639.6,1873 L2639.6,1830 L2843.4,1830 L2843.4,1617" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ConnectDisconnectFunction" data-target="EndDeviceFunction" d="M3103.4,1856 L3103.4,1830 L2843.4,1830"/>
+    <path class="edge generalisation" data-source="IntervalReading" data-target="BaseReading" d="M1148,1374 L1148,1275" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Meter" data-target="EndDevice" d="M1984,1370 L1984,1344 L2206.9,1344 A4.5,4.5 0 0 1 2215.9,1344 L2277.6,1344 A4.5,4.5 0 0 1 2286.6,1344 L3059.8,1344 L3059.8,1280" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="PanDemandResponse" data-target="EndDeviceAction" d="M128,220 L128,194 L402,194 L402,141" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="PanDisplay" data-target="EndDeviceAction" d="M402,220 L402,194"/>
+    <path class="edge generalisation" data-source="PanPricing" data-target="EndDeviceAction" d="M640.5,220 L640.5,194 L402,194"/>
+    <path class="edge generalisation" data-source="Reading" data-target="BaseReading" d="M1516.5,1391 L1516.5,1348 L1402,1348 A4.5,4.5 0 0 0 1393,1348 L1290.5,1348 A4.5,4.5 0 0 0 1281.5,1348 L1148,1348"/>
+    <path class="edge generalisation" data-source="SimpleEndDeviceFunction" data-target="EndDeviceFunction" d="M2843.4,1856 L2843.4,1830"/>
+    <path class="edge association" data-source="ReadingQuality" data-target="BaseReading" d="M2899.4,2313 L2899.4,2249 L922.5,2249 L922.5,1318 L993.2,1318 A4.5,4.5 0 0 1 1002.2,1318 L1079.3,1318 L1079.3,1275"/>
+    <path class="edge association" data-source="Channel" data-target="ReadingType" d="M2265.6,1964 L2265.6,1900 L2211.4,1900 L2211.4,1328 L1878.5,1328 A4.5,4.5 0 0 0 1869.5,1328 L1867.5,1328 A4.5,4.5 0 0 0 1858.5,1328 L1682,1328 A4.5,4.5 0 0 0 1673,1328 L1485.2,1328 L1485.2,1243"/>
+    <path class="edge association" data-source="Channel" data-target="Register" d="M2310.9,1964 L2310.9,1857"/>
+    <path class="edge association" data-source="ComFunction" data-target="ComModule" d="M2564.2,1873 L2564.2,1787"/>
+    <path class="edge association" data-source="DemandResponseProgram" data-target="EndDeviceGroup" d="M3413.2,1396 L3413.2,1046 L3341.1,1046 A4.5,4.5 0 0 0 3332.1,1046 L3193.6,1046 L3193.6,616"/>
+    <path class="edge association" data-source="DemandResponseProgram" data-target="UsagePointGroup" d="M3336.6,1396 L3336.6,489 L2967.2,489 A4.5,4.5 0 0 0 2958.2,489 L2713.2,489 L2713.2,89"/>
+    <path class="edge association" data-source="EndDevice" data-target="EndDeviceControl" d="M3122.8,1131 L3122.8,1026 L2915.5,1026 L2915.5,983"/>
+    <path class="edge association" data-source="EndDeviceEvent" data-target="EndDevice" d="M3246.9,2185 L3246.9,1830 L3149.8,1830 L3149.8,1280"/>
+    <path class="edge association" data-source="EndDeviceFunction" data-target="EndDevice" d="M2817.1,1548 L2817.1,1505 L3104.8,1505 L3104.8,1280"/>
+    <path class="edge association" data-source="EndDevice" data-target="EndDeviceGroup" d="M3158.8,1131 L3158.8,616"/>
+    <path class="edge association" data-source="EndDevice" data-target="EndDeviceInfo" d="M3086.8,1131 L3086.8,1036 L2635,1036 L2635,993"/>
+    <path class="edge association" data-source="EndDevice" data-target="UsagePoint" d="M3050.8,1131 L3050.8,1046 L2512.5,1046 L1941.6,1046 L1941.6,616"/>
+    <path class="edge association" data-source="EndDeviceControl" data-target="EndDeviceAction" d="M2868.3,786 L2868.3,509 L2665.7,509 L2665.7,184 L2392,184 A4.5,4.5 0 0 0 2383,184 L1810.9,184 A4.5,4.5 0 0 0 1801.9,184 L466.3,184 L466.3,141"/>
+    <path class="edge association" data-source="EndDeviceControl" data-target="EndDeviceControlType" d="M2962.7,786 L2962.7,446"/>
+    <path class="edge association" data-source="EndDeviceControl" data-target="EndDeviceGroup" d="M3009.8,786 L3009.8,701 L3124.1,701 L3124.1,616"/>
+    <path class="edge association" data-source="EndDeviceControl" data-target="UsagePointGroup" d="M2915.5,786 L2915.5,499 L2676.7,499 L2676.7,89"/>
+    <path class="edge association" data-source="EndDeviceControl" data-target="UsagePoint" d="M2774,822.6 L2009.1,488"/>
+    <path class="edge association" data-source="EndDeviceEventDetail" data-target="EndDeviceEvent" d="M3194.7,2360 L3194.7,2286"/>
+    <path class="edge association" data-source="EndDeviceEvent" data-target="EndDeviceEventType" d="M3142.5,2185 L3142.5,2079 L1566.2,2079 L1566.2,2036"/>
+    <path class="edge association" data-source="EndDeviceEvent" data-target="MeterReading" d="M3177.3,2185 L3177.3,2069 L1715.2,2069 L1715.2,1671"/>
+    <path class="edge association" data-source="EndDeviceEvent" data-target="UsagePoint" d="M3212.1,2185 L3212.1,2059 L1863,2059 L1863,701 L1840.2,701 L1840.2,616"/>
+    <path class="edge association" data-source="Register" data-target="EndDeviceFunction" d="M2339.7,1724 L2339.7,1660 L2790.7,1660 L2790.7,1617"/>
+    <path class="edge association" data-source="IntervalBlock" data-target="IntervalReading" d="M1351.5,1841 L1351.5,1726 L1148,1726 L1148,1412"/>
+    <path class="edge association" data-source="IntervalBlock" data-target="MeterReading" d="M1420.5,1841 L1420.5,1735 L1639.8,1735 L1639.8,1671"/>
+    <path class="edge association" data-source="IntervalBlock" data-target="PendingCalculation" d="M1397.5,1841 L1397.5,1673"/>
+    <path class="edge association" data-source="IntervalBlock" data-target="ReadingType" d="M1374.5,1841 L1374.5,1716 L1286,1716 L1286,1338 L1353.7,1338 L1353.7,1243"/>
+    <path class="edge association" data-source="MeterMultiplier" data-target="Meter" d="M2385.1,1549 L2385.1,1506 L2286.6,1506 A4.5,4.5 0 0 0 2277.6,1506 L2215.9,1506 A4.5,4.5 0 0 0 2206.9,1506 L2042.2,1506 L2042.2,1442"/>
+    <path class="edge association" data-source="MeterReading" data-target="Meter" d="M1734,1586 L1734,1506 L1858.5,1506 A4.5,4.5 0 0 1 1867.5,1506 L1869.5,1506 A4.5,4.5 0 0 1 1878.5,1506 L1925.8,1506 L1925.8,1442"/>
+    <path class="edge association" data-source="MeterWorkTask" data-target="Meter" d="M2003.4,1601 L2003.4,1442"/>
+    <path class="edge association" data-source="MeterWorkTask" data-target="Meter" d="M1969.9,1601 L1969.9,1516 L1964.6,1516 L1964.6,1442"/>
+    <path class="edge association" data-source="MeterReading" data-target="Reading" d="M1649.4,1586 L1578.6,1479"/>
+    <path class="edge association" data-source="MeterReading" data-target="UsagePoint" d="M1677.5,1586 L1677.5,1318 L1806.4,1318 L1806.4,616"/>
+    <path class="edge association" data-source="MeterWorkTask" data-target="UsagePoint" d="M1936.4,1601 L1936.4,1516 L1874,1516 L1874,616"/>
+    <path class="edge association" data-source="MetrologyRequirement" data-target="ReadingType" d="M1067.5,1790 L1067.5,1328 L1143.5,1328 A4.5,4.5 0 0 1 1152.5,1328 L1309.8,1328 L1309.8,1243"/>
+    <path class="edge association" data-source="MetrologyRequirement" data-target="UsagePoint" d="M1001.5,1790 L1001.5,1726 L997.7,1726 L997.7,908 L1772.7,908 L1772.7,616"/>
+    <path class="edge association" data-source="PanPricingDetail" data-target="PanPricing" d="M640.5,381 L640.5,276"/>
+    <path class="edge association" data-source="PendingCalculation" data-target="ReadingType" d="M1397.5,1553 L1397.5,1243"/>
+    <path class="edge association" data-source="Reading" data-target="ReadingType" d="M1582.5,1391 L1582.5,1338 L1441.3,1338 L1441.3,1243"/>
+    <path class="edge association" data-source="ReadingQuality" data-target="ReadingQualityType" d="M2953.7,2313 L2953.7,2206"/>
+    <path class="edge association" data-source="Register" data-target="UsagePoint" d="M2282.1,1724 L2282.1,1056 L1907.8,1056 L1907.8,616"/>
+    <path class="edge association" data-source="ServiceMultiplier" data-target="UsagePoint" d="M876.5,754.3 L1705.1,473.1"/>
+    <path class="edge association" data-source="UsagePoint" data-target="UsagePointGroup" d="M2009.1,353.4 L2603.7,87.2"/>
+    <path class="edge association" data-source="UsagePoint" data-target="UsagePointLocation" d="M1806.4,227 L1806.4,131"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="BaseReading" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/BaseReading">
+      <rect class="box" x="1010.7" y="1158" width="206" height="117" rx="3"/>
+      <path class="header" d="M1010.7,1201 V1161 Q1010.7,1158 1013.7,1158 H1213.7 Q1216.7,1158 1216.7,1161 V1201 Z"/>
+      <text class="parent" x="1210.7" y="1175" text-anchor="end">MeasurementValue</text>
+      <text class="name" x="1113.7" y="1190.2" text-anchor="middle">BaseReading</text>
+      <line class="separator" x1="1010.7" y1="1201" x2="1216.7" y2="1201"/>
+      <text class="attribute" x="1020.7" y="1217.9">+ reportedDateTime: DateTime</text>
+      <text class="attribute" x="1020.7" y="1233.9">+ source: String</text>
+      <text class="attribute" x="1020.7" y="1249.9">+ timePeriod: DateTimeInterval</text>
+      <text class="attribute" x="1020.7" y="1265.9">+ value: String</text>
+      <rect class="outline" x="1010.7" y="1158" width="206" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="Channel" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/Channel">
+      <rect class="box" x="2220.2" y="1964" width="136" height="69" rx="3"/>
+      <path class="header" d="M2220.2,2007 V1967 Q2220.2,1964 2223.2,1964 H2353.2 Q2356.2,1964 2356.2,1967 V2007 Z"/>
+      <text class="parent" x="2350.2" y="1981" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="2288.2" y="1996.2" text-anchor="middle">Channel</text>
+      <line class="separator" x1="2220.2" y1="2007" x2="2356.2" y2="2007"/>
+      <text class="attribute" x="2230.2" y="2023.9">+ isVirtual: Boolean</text>
+      <rect class="outline" x="2220.2" y="1964" width="136" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ComFunction" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/ComFunction">
+      <rect class="box" x="2488.9" y="1873" width="226" height="104" rx="3"/>
+      <path class="header" d="M2488.9,1903 V1876 Q2488.9,1873 2491.9,1873 H2711.9 Q2714.9,1873 2714.9,1876 V1903 Z"/>
+      <text class="name" x="2601.9" y="1892.2" text-anchor="middle">ComFunction</text>
+      <line class="separator" x1="2488.9" y1="1903" x2="2714.9" y2="1903"/>
+      <text class="attribute" x="2498.9" y="1919.9">+ amrAddress: String</text>
+      <text class="attribute" x="2498.9" y="1935.9">+ amrRouter: String</text>
+      <text class="attribute" x="2498.9" y="1951.9">+ direction: ComDirectionKind</text>
+      <text class="attribute" x="2498.9" y="1967.9">+ technology: ComTechnologyKind</text>
+      <rect class="outline" x="2488.9" y="1873" width="226" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="ComModule" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/ComModule">
+      <rect class="box" x="2447.7" y="1686" width="233" height="101" rx="3"/>
+      <path class="header" d="M2447.7,1729 V1689 Q2447.7,1686 2450.7,1686 H2677.7 Q2680.7,1686 2680.7,1689 V1729 Z"/>
+      <text class="parent" x="2674.7" y="1703" text-anchor="end">Asset</text>
+      <text class="name" x="2564.2" y="1718.2" text-anchor="middle">ComModule</text>
+      <line class="separator" x1="2447.7" y1="1729" x2="2680.7" y2="1729"/>
+      <text class="attribute" x="2457.7" y="1745.9">+ amrSystem: String</text>
+      <text class="attribute" x="2457.7" y="1761.9">+ supportsAutonomousDst: Boolean</text>
+      <text class="attribute" x="2457.7" y="1777.9">+ timeZoneOffset: Minutes</text>
+      <rect class="outline" x="2447.7" y="1686" width="233" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="ConnectDisconnectFunction" data-uml-href="/cim100/TC57CIM/IEC61968/LoadControl/ConnectDisconnectFunction">
+      <rect class="box" x="2971.9" y="1856" width="263" height="168" rx="3"/>
+      <path class="header" d="M2971.9,1886 V1859 Q2971.9,1856 2974.9,1856 H3231.9 Q3234.9,1856 3234.9,1859 V1886 Z"/>
+      <text class="name" x="3103.4" y="1875.2" text-anchor="middle">ConnectDisconnectFunction</text>
+      <line class="separator" x1="2971.9" y1="1886" x2="3234.9" y2="1886"/>
+      <text class="attribute" x="2981.9" y="1902.9">+ eventCount: Integer</text>
+      <text class="attribute" x="2981.9" y="1918.9">+ isConnected: Boolean</text>
+      <text class="attribute" x="2981.9" y="1934.9">+ isDelayedDiscon: Boolean</text>
+      <text class="attribute" x="2981.9" y="1950.9">+ isLocalAutoDisconOp: Boolean</text>
+      <text class="attribute" x="2981.9" y="1966.9">+ isLocalAutoReconOp: Boolean</text>
+      <text class="attribute" x="2981.9" y="1982.9">+ isRemoteAutoDisconOp: Boolean</text>
+      <text class="attribute" x="2981.9" y="1998.9">+ isRemoteAutoReconOp: Boolean</text>
+      <text class="attribute" x="2981.9" y="2014.9">+ rcdInfo: RemoteConnectDisconnectInfo</text>
+      <rect class="outline" x="2971.9" y="1856" width="263" height="168" rx="3"/>
+    </g>
+    <g class="class" data-name="DemandResponseProgram" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/DemandResponseProgram">
+      <rect class="box" x="3259.9" y="1396" width="230" height="85" rx="3"/>
+      <path class="header" d="M3259.9,1439 V1399 Q3259.9,1396 3262.9,1396 H3486.9 Q3489.9,1396 3489.9,1399 V1439 Z"/>
+      <text class="parent" x="3483.9" y="1413" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="3374.9" y="1428.2" text-anchor="middle">DemandResponseProgram</text>
+      <line class="separator" x1="3259.9" y1="1439" x2="3489.9" y2="1439"/>
+      <text class="attribute" x="3269.9" y="1455.9">+ type: String</text>
+      <text class="attribute" x="3269.9" y="1471.9">+ validityInterval: DateTimeInterval</text>
+      <rect class="outline" x="3259.9" y="1396" width="230" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="EndDevice" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/EndDevice">
+      <rect class="box" x="3014.8" y="1131" width="180" height="149" rx="3"/>
+      <path class="header" d="M3014.8,1174 V1134 Q3014.8,1131 3017.8,1131 H3191.8 Q3194.8,1131 3194.8,1134 V1174 Z"/>
+      <text class="parent" x="3188.8" y="1148" text-anchor="end">AssetContainer</text>
+      <text class="name" x="3104.8" y="1163.2" text-anchor="middle">EndDevice</text>
+      <line class="separator" x1="3014.8" y1="1174" x2="3194.8" y2="1174"/>
+      <text class="attribute" x="3024.8" y="1190.9">+ amrSystem: String</text>
+      <text class="attribute" x="3024.8" y="1206.9">+ installCode: String</text>
+      <text class="attribute" x="3024.8" y="1222.9">+ isPan: Boolean</text>
+      <text class="attribute" x="3024.8" y="1238.9">+ isSmartInverter: Boolean</text>
+      <text class="attribute" x="3024.8" y="1254.9">+ isVirtual: Boolean</text>
+      <text class="attribute" x="3024.8" y="1270.9">+ timeZoneOffset: Minutes</text>
+      <rect class="outline" x="3014.8" y="1131" width="180" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="EndDeviceAction" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/EndDeviceAction">
+      <rect class="box" x="337.7" y="37" width="193" height="104" rx="3"/>
+      <path class="header" d="M337.7,67 V40 Q337.7,37 340.7,37 H527.7 Q530.7,37 530.7,40 V67 Z"/>
+      <text class="name" x="434.2" y="56.2" text-anchor="middle">EndDeviceAction</text>
+      <line class="separator" x1="337.7" y1="67" x2="530.7" y2="67"/>
+      <text class="attribute" x="347.7" y="83.9">+ command: String</text>
+      <text class="attribute" x="347.7" y="99.9">+ duration: Minutes</text>
+      <text class="attribute" x="347.7" y="115.9">+ durationIndefinite: Boolean</text>
+      <text class="attribute" x="347.7" y="131.9">+ startDateTime: DateTime</text>
+      <rect class="outline" x="337.7" y="37" width="193" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="EndDeviceControl" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/EndDeviceControl">
+      <rect class="box" x="2774" y="786" width="283" height="197" rx="3"/>
+      <path class="header" d="M2774,829 V789 Q2774,786 2777,786 H3054 Q3057,786 3057,789 V829 Z"/>
+      <text class="parent" x="3051" y="803" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="2915.5" y="818.2" text-anchor="middle">EndDeviceControl</text>
+      <line class="separator" x1="2774" y1="829" x2="3057" y2="829"/>
+      <text class="attribute" x="2784" y="845.9">+ drProgramLevel: Integer</text>
+      <text class="attribute" x="2784" y="861.9">+ drProgramMandatory: Boolean</text>
+      <text class="attribute" x="2784" y="877.9">+ issuerID: String</text>
+      <text class="attribute" x="2784" y="893.9">+ issuerTrackingID: String</text>
+      <text class="attribute" x="2784" y="909.9">+ priceSignal: Float</text>
+      <text class="attribute" x="2784" y="925.9">+ primaryDeviceTiming: EndDeviceTiming</text>
+      <text class="attribute" x="2784" y="941.9">+ reason: String</text>
+      <text class="attribute" x="2784" y="957.9">+ scheduledInterval: DateTimeInterval</text>
+      <text class="attribute" x="2784" y="973.9">+ secondaryDeviceTiming: EndDeviceTiming</text>
+      <rect class="outline" x="2774" y="786" width="283" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="EndDeviceControlType" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/EndDeviceControlType">
+      <rect class="box" x="2871.2" y="329" width="183" height="117" rx="3"/>
+      <path class="header" d="M2871.2,372 V332 Q2871.2,329 2874.2,329 H3051.2 Q3054.2,329 3054.2,332 V372 Z"/>
+      <text class="parent" x="3048.2" y="346" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="2962.7" y="361.2" text-anchor="middle">EndDeviceControlType</text>
+      <line class="separator" x1="2871.2" y1="372" x2="3054.2" y2="372"/>
+      <text class="attribute" x="2881.2" y="388.9">+ domain: String</text>
+      <text class="attribute" x="2881.2" y="404.9">+ eventOrAction: String</text>
+      <text class="attribute" x="2881.2" y="420.9">+ subDomain: String</text>
+      <text class="attribute" x="2881.2" y="436.9">+ type: String</text>
+      <rect class="outline" x="2871.2" y="329" width="183" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="EndDeviceEvent" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/EndDeviceEvent">
+      <rect class="box" x="3107.7" y="2185" width="174" height="101" rx="3"/>
+      <path class="header" d="M3107.7,2228 V2188 Q3107.7,2185 3110.7,2185 H3278.7 Q3281.7,2185 3281.7,2188 V2228 Z"/>
+      <text class="parent" x="3275.7" y="2202" text-anchor="end">ActivityRecord</text>
+      <text class="name" x="3194.7" y="2217.2" text-anchor="middle">EndDeviceEvent</text>
+      <line class="separator" x1="3107.7" y1="2228" x2="3281.7" y2="2228"/>
+      <text class="attribute" x="3117.7" y="2244.9">+ issuerID: String</text>
+      <text class="attribute" x="3117.7" y="2260.9">+ issuerTrackingID: String</text>
+      <text class="attribute" x="3117.7" y="2276.9">+ userID: String</text>
+      <rect class="outline" x="3107.7" y="2185" width="174" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="EndDeviceEventDetail" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/EndDeviceEventDetail">
+      <rect class="box" x="3105.2" y="2360" width="179" height="72" rx="3"/>
+      <path class="header" d="M3105.2,2390 V2363 Q3105.2,2360 3108.2,2360 H3281.2 Q3284.2,2360 3284.2,2363 V2390 Z"/>
+      <text class="name" x="3194.7" y="2379.2" text-anchor="middle">EndDeviceEventDetail</text>
+      <line class="separator" x1="3105.2" y1="2390" x2="3284.2" y2="2390"/>
+      <text class="attribute" x="3115.2" y="2406.9">+ name: String</text>
+      <text class="attribute" x="3115.2" y="2422.9">+ value: StringQuantity</text>
+      <rect class="outline" x="3105.2" y="2360" width="179" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="EndDeviceEventType" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/EndDeviceEventType">
+      <rect class="box" x="1480.7" y="1919" width="171" height="117" rx="3"/>
+      <path class="header" d="M1480.7,1962 V1922 Q1480.7,1919 1483.7,1919 H1648.7 Q1651.7,1919 1651.7,1922 V1962 Z"/>
+      <text class="parent" x="1645.7" y="1936" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1566.2" y="1951.2" text-anchor="middle">EndDeviceEventType</text>
+      <line class="separator" x1="1480.7" y1="1962" x2="1651.7" y2="1962"/>
+      <text class="attribute" x="1490.7" y="1978.9">+ domain: String</text>
+      <text class="attribute" x="1490.7" y="1994.9">+ eventOrAction: String</text>
+      <text class="attribute" x="1490.7" y="2010.9">+ subDomain: String</text>
+      <text class="attribute" x="1490.7" y="2026.9">+ type: String</text>
+      <rect class="outline" x="1480.7" y="1919" width="171" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="EndDeviceFunction" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/EndDeviceFunction">
+      <rect class="box" x="2738.1" y="1548" width="158" height="69" rx="3"/>
+      <path class="header" d="M2738.1,1591 V1551 Q2738.1,1548 2741.1,1548 H2893.1 Q2896.1,1548 2896.1,1551 V1591 Z"/>
+      <text class="parent" x="2890.1" y="1565" text-anchor="end">AssetFunction</text>
+      <text class="name" x="2817.1" y="1580.2" text-anchor="middle">EndDeviceFunction</text>
+      <line class="separator" x1="2738.1" y1="1591" x2="2896.1" y2="1591"/>
+      <text class="attribute" x="2748.1" y="1607.9">+ enabled: Boolean</text>
+      <rect class="outline" x="2738.1" y="1548" width="158" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="EndDeviceGroup" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/EndDeviceGroup">
+      <rect class="box" x="3089.3" y="515" width="139" height="101" rx="3"/>
+      <path class="header" d="M3089.3,558 V518 Q3089.3,515 3092.3,515 H3225.3 Q3228.3,515 3228.3,518 V558 Z"/>
+      <text class="parent" x="3222.3" y="532" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="3158.8" y="547.2" text-anchor="middle">EndDeviceGroup</text>
+      <line class="separator" x1="3089.3" y1="558" x2="3228.3" y2="558"/>
+      <text class="attribute" x="3099.3" y="574.9">+ status: Status</text>
+      <text class="attribute" x="3099.3" y="590.9">+ type: String</text>
+      <text class="attribute" x="3099.3" y="606.9">+ version: Version</text>
+      <rect class="outline" x="3089.3" y="515" width="139" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="EndDeviceInfo" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/EndDeviceInfo">
+      <rect class="box" x="2525.5" y="860" width="219" height="133" rx="3"/>
+      <path class="header" d="M2525.5,903 V863 Q2525.5,860 2528.5,860 H2741.5 Q2744.5,860 2744.5,863 V903 Z"/>
+      <text class="parent" x="2738.5" y="877" text-anchor="end">AssetInfo</text>
+      <text class="name" x="2635" y="892.2" text-anchor="middle">EndDeviceInfo</text>
+      <line class="separator" x1="2525.5" y1="903" x2="2744.5" y2="903"/>
+      <text class="attribute" x="2535.5" y="919.9">+ capability: EndDeviceCapability</text>
+      <text class="attribute" x="2535.5" y="935.9">+ isSolidState: Boolean</text>
+      <text class="attribute" x="2535.5" y="951.9">+ phaseCount: Integer</text>
+      <text class="attribute" x="2535.5" y="967.9">+ ratedCurrent: CurrentFlow</text>
+      <text class="attribute" x="2535.5" y="983.9">+ ratedVoltage: Voltage</text>
+      <rect class="outline" x="2525.5" y="860" width="219" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="IntervalBlock" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/IntervalBlock">
+      <rect class="box" x="1328.5" y="1841" width="115" height="38" rx="3"/>
+      <rect class="header" x="1328.5" y="1841" width="115" height="38" rx="3"/>
+      <text class="name" x="1386" y="1864.2" text-anchor="middle">IntervalBlock</text>
+      <rect class="outline" x="1328.5" y="1841" width="115" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="IntervalReading" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/IntervalReading">
+      <rect class="box" x="1080.5" y="1374" width="135" height="38" rx="3"/>
+      <rect class="header" x="1080.5" y="1374" width="135" height="38" rx="3"/>
+      <text class="name" x="1148" y="1397.2" text-anchor="middle">IntervalReading</text>
+      <rect class="outline" x="1080.5" y="1374" width="135" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Meter" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/Meter">
+      <rect class="box" x="1887" y="1370" width="194" height="72" rx="3"/>
+      <path class="header" d="M1887,1400 V1373 Q1887,1370 1890,1370 H2078 Q2081,1370 2081,1373 V1400 Z"/>
+      <text class="name" x="1984" y="1389.2" text-anchor="middle">Meter</text>
+      <line class="separator" x1="1887" y1="1400" x2="2081" y2="1400"/>
+      <text class="attribute" x="1897" y="1416.9">+ connectionCategory: String</text>
+      <text class="attribute" x="1897" y="1432.9">+ formNumber: String</text>
+      <rect class="outline" x="1887" y="1370" width="194" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="MeterMultiplier" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/MeterMultiplier">
+      <rect class="box" x="2295.1" y="1549" width="180" height="85" rx="3"/>
+      <path class="header" d="M2295.1,1592 V1552 Q2295.1,1549 2298.1,1549 H2472.1 Q2475.1,1549 2475.1,1552 V1592 Z"/>
+      <text class="parent" x="2469.1" y="1566" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="2385.1" y="1581.2" text-anchor="middle">MeterMultiplier</text>
+      <line class="separator" x1="2295.1" y1="1592" x2="2475.1" y2="1592"/>
+      <text class="attribute" x="2305.1" y="1608.9">+ kind: MeterMultiplierKind</text>
+      <text class="attribute" x="2305.1" y="1624.9">+ value: Float</text>
+      <rect class="outline" x="2295.1" y="1549" width="180" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="MeterReading" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/MeterReading">
+      <rect class="box" x="1564.5" y="1586" width="226" height="85" rx="3"/>
+      <path class="header" d="M1564.5,1629 V1589 Q1564.5,1586 1567.5,1586 H1787.5 Q1790.5,1586 1790.5,1589 V1629 Z"/>
+      <text class="parent" x="1784.5" y="1603" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1677.5" y="1618.2" text-anchor="middle">MeterReading</text>
+      <line class="separator" x1="1564.5" y1="1629" x2="1790.5" y2="1629"/>
+      <text class="attribute" x="1574.5" y="1645.9">+ isCoincidentTrigger: Boolean</text>
+      <text class="attribute" x="1574.5" y="1661.9">+ valuesInterval: DateTimeInterval</text>
+      <rect class="outline" x="1564.5" y="1586" width="226" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="MeterWorkTask" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/MeterWorkTask">
+      <rect class="box" x="1902.9" y="1601" width="134" height="51" rx="3"/>
+      <rect class="header" x="1902.9" y="1601" width="134" height="51" rx="3"/>
+      <text class="parent" x="2030.9" y="1622" text-anchor="end">WorkTask</text>
+      <text class="name" x="1969.9" y="1637.2" text-anchor="middle">MeterWorkTask</text>
+      <rect class="outline" x="1902.9" y="1601" width="134" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="MetrologyRequirement" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/MetrologyRequirement">
+      <rect class="box" x="935.5" y="1790" width="198" height="69" rx="3"/>
+      <path class="header" d="M935.5,1833 V1793 Q935.5,1790 938.5,1790 H1130.5 Q1133.5,1790 1133.5,1793 V1833 Z"/>
+      <text class="parent" x="1127.5" y="1807" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1034.5" y="1822.2" text-anchor="middle">MetrologyRequirement</text>
+      <line class="separator" x1="935.5" y1="1833" x2="1133.5" y2="1833"/>
+      <text class="attribute" x="945.5" y="1849.9">+ reason: ReadingReasonKind</text>
+      <rect class="outline" x="935.5" y="1790" width="198" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="PanDemandResponse" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/PanDemandResponse">
+      <rect class="box" x="20" y="220" width="216" height="232" rx="3"/>
+      <path class="header" d="M20,250 V223 Q20,220 23,220 H233 Q236,220 236,223 V250 Z"/>
+      <text class="name" x="128" y="239.2" text-anchor="middle">PanDemandResponse</text>
+      <line class="separator" x1="20" y1="250" x2="236" y2="250"/>
+      <text class="attribute" x="30" y="266.9">+ appliance: ControlledAppliance</text>
+      <text class="attribute" x="30" y="282.9">+ avgLoadAdjustment: PerCent</text>
+      <text class="attribute" x="30" y="298.9">+ cancelControlMode: String</text>
+      <text class="attribute" x="30" y="314.9">+ cancelDateTime: DateTime</text>
+      <text class="attribute" x="30" y="330.9">+ cancelNow: Boolean</text>
+      <text class="attribute" x="30" y="346.9">+ coolingOffset: Temperature</text>
+      <text class="attribute" x="30" y="362.9">+ coolingSetpoint: Temperature</text>
+      <text class="attribute" x="30" y="378.9">+ criticalityLevel: String</text>
+      <text class="attribute" x="30" y="394.9">+ dutyCycle: PerCent</text>
+      <text class="attribute" x="30" y="410.9">+ enrollmentGroup: String</text>
+      <text class="attribute" x="30" y="426.9">+ heatingOffset: Temperature</text>
+      <text class="attribute" x="30" y="442.9">+ heatingSetpoint: Temperature</text>
+      <rect class="outline" x="20" y="220" width="216" height="232" rx="3"/>
+    </g>
+    <g class="class" data-name="PanDisplay" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/PanDisplay">
+      <rect class="box" x="261" y="220" width="282" height="104" rx="3"/>
+      <path class="header" d="M261,250 V223 Q261,220 264,220 H540 Q543,220 543,223 V250 Z"/>
+      <text class="name" x="402" y="239.2" text-anchor="middle">PanDisplay</text>
+      <line class="separator" x1="261" y1="250" x2="543" y2="250"/>
+      <text class="attribute" x="271" y="266.9">+ confirmationRequired: Boolean</text>
+      <text class="attribute" x="271" y="282.9">+ priority: String</text>
+      <text class="attribute" x="271" y="298.9">+ textMessage: String</text>
+      <text class="attribute" x="271" y="314.9">+ transmissionMode: TransmissionModeKind</text>
+      <rect class="outline" x="261" y="220" width="282" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="PanPricing" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/PanPricing">
+      <rect class="box" x="568" y="220" width="145" height="56" rx="3"/>
+      <path class="header" d="M568,250 V223 Q568,220 571,220 H710 Q713,220 713,223 V250 Z"/>
+      <text class="name" x="640.5" y="239.2" text-anchor="middle">PanPricing</text>
+      <line class="separator" x1="568" y1="250" x2="713" y2="250"/>
+      <text class="attribute" x="578" y="266.9">+ providerID: Integer</text>
+      <rect class="outline" x="568" y="220" width="145" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="PanPricingDetail" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/PanPricingDetail">
+      <rect class="box" x="537.5" y="381" width="206" height="248" rx="3"/>
+      <path class="header" d="M537.5,411 V384 Q537.5,381 540.5,381 H740.5 Q743.5,381 743.5,384 V411 Z"/>
+      <text class="name" x="640.5" y="400.2" text-anchor="middle">PanPricingDetail</text>
+      <line class="separator" x1="537.5" y1="411" x2="743.5" y2="411"/>
+      <text class="attribute" x="547.5" y="427.9">+ alternateCostDelivered: Float</text>
+      <text class="attribute" x="547.5" y="443.9">+ alternateCostUnit: String</text>
+      <text class="attribute" x="547.5" y="459.9">+ currentTimeDate: DateTime</text>
+      <text class="attribute" x="547.5" y="475.9">+ generationPrice: Money</text>
+      <text class="attribute" x="547.5" y="491.9">+ generationPriceRatio: Float</text>
+      <text class="attribute" x="547.5" y="507.9">+ price: Money</text>
+      <text class="attribute" x="547.5" y="523.9">+ priceRatio: Float</text>
+      <text class="attribute" x="547.5" y="539.9">+ priceTier: Integer</text>
+      <text class="attribute" x="547.5" y="555.9">+ priceTierCount: Integer</text>
+      <text class="attribute" x="547.5" y="571.9">+ priceTierLabel: String</text>
+      <text class="attribute" x="547.5" y="587.9">+ rateLabel: String</text>
+      <text class="attribute" x="547.5" y="603.9">+ registerTier: String</text>
+      <text class="attribute" x="547.5" y="619.9">+ unitOfMeasure: String</text>
+      <rect class="outline" x="537.5" y="381" width="206" height="248" rx="3"/>
+    </g>
+    <g class="class" data-name="PendingCalculation" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/PendingCalculation">
+      <rect class="box" x="1299" y="1553" width="197" height="120" rx="3"/>
+      <path class="header" d="M1299,1583 V1556 Q1299,1553 1302,1553 H1493 Q1496,1553 1496,1556 V1583 Z"/>
+      <text class="name" x="1397.5" y="1572.2" text-anchor="middle">PendingCalculation</text>
+      <line class="separator" x1="1299" y1="1583" x2="1496" y2="1583"/>
+      <text class="attribute" x="1309" y="1599.9">+ multiplyBeforeAdd: Boolean</text>
+      <text class="attribute" x="1309" y="1615.9">+ offset: Integer</text>
+      <text class="attribute" x="1309" y="1631.9">+ scalarDenominator: Integer</text>
+      <text class="attribute" x="1309" y="1647.9">+ scalarFloat: Float</text>
+      <text class="attribute" x="1309" y="1663.9">+ scalarNumerator: Integer</text>
+      <rect class="outline" x="1299" y="1553" width="197" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="Reading" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/Reading">
+      <rect class="box" x="1450.5" y="1391" width="198" height="88" rx="3"/>
+      <path class="header" d="M1450.5,1421 V1394 Q1450.5,1391 1453.5,1391 H1645.5 Q1648.5,1391 1648.5,1394 V1421 Z"/>
+      <text class="name" x="1549.5" y="1410.2" text-anchor="middle">Reading</text>
+      <line class="separator" x1="1450.5" y1="1421" x2="1648.5" y2="1421"/>
+      <text class="attribute" x="1460.5" y="1437.9">+ position: Integer</text>
+      <text class="attribute" x="1460.5" y="1453.9">+ reason: ReadingReasonKind</text>
+      <text class="attribute" x="1460.5" y="1469.9">+ valueMissing: Boolean</text>
+      <rect class="outline" x="1450.5" y="1391" width="198" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="ReadingQuality" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/ReadingQuality">
+      <rect class="box" x="2845" y="2313" width="163" height="88" rx="3"/>
+      <path class="header" d="M2845,2343 V2316 Q2845,2313 2848,2313 H3005 Q3008,2313 3008,2316 V2343 Z"/>
+      <text class="name" x="2926.5" y="2332.2" text-anchor="middle">ReadingQuality</text>
+      <line class="separator" x1="2845" y1="2343" x2="3008" y2="2343"/>
+      <text class="attribute" x="2855" y="2359.9">+ comment: String</text>
+      <text class="attribute" x="2855" y="2375.9">+ source: String</text>
+      <text class="attribute" x="2855" y="2391.9">+ timeStamp: DateTime</text>
+      <rect class="outline" x="2845" y="2313" width="163" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="ReadingQualityType" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/ReadingQualityType">
+      <rect class="box" x="2871.2" y="2105" width="165" height="101" rx="3"/>
+      <path class="header" d="M2871.2,2148 V2108 Q2871.2,2105 2874.2,2105 H3033.2 Q3036.2,2105 3036.2,2108 V2148 Z"/>
+      <text class="parent" x="3030.2" y="2122" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="2953.7" y="2137.2" text-anchor="middle">ReadingQualityType</text>
+      <line class="separator" x1="2871.2" y1="2148" x2="3036.2" y2="2148"/>
+      <text class="attribute" x="2881.2" y="2164.9">+ category: String</text>
+      <text class="attribute" x="2881.2" y="2180.9">+ subCategory: String</text>
+      <text class="attribute" x="2881.2" y="2196.9">+ systemId: String</text>
+      <rect class="outline" x="2871.2" y="2105" width="165" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="ReadingType" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/ReadingType">
+      <rect class="box" x="1266" y="934" width="263" height="309" rx="3"/>
+      <path class="header" d="M1266,977 V937 Q1266,934 1269,934 H1526 Q1529,934 1529,937 V977 Z"/>
+      <text class="parent" x="1523" y="951" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1397.5" y="966.2" text-anchor="middle">ReadingType</text>
+      <line class="separator" x1="1266" y1="977" x2="1529" y2="977"/>
+      <text class="attribute" x="1276" y="993.9">+ accumulation: AccumulationKind</text>
+      <text class="attribute" x="1276" y="1009.9">+ aggregate: AggregateKind</text>
+      <text class="attribute" x="1276" y="1025.9">+ argument: RationalNumber</text>
+      <text class="attribute" x="1276" y="1041.9">+ commodity: CommodityKind</text>
+      <text class="attribute" x="1276" y="1057.9">+ consumptionTier: Integer</text>
+      <text class="attribute" x="1276" y="1073.9">+ cpp: Integer</text>
+      <text class="attribute" x="1276" y="1089.9">+ currency: Currency</text>
+      <text class="attribute" x="1276" y="1105.9">+ flowDirection: FlowDirectionKind</text>
+      <text class="attribute" x="1276" y="1121.9">+ interharmonic: ReadingInterharmonic</text>
+      <text class="attribute" x="1276" y="1137.9">+ macroPeriod: MacroPeriodKind</text>
+      <text class="attribute" x="1276" y="1153.9">+ measurementKind: MeasurementKind</text>
+      <text class="attribute" x="1276" y="1169.9">+ measuringPeriod: MeasuringPeriodKind</text>
+      <text class="attribute" x="1276" y="1185.9">+ multiplier: UnitMultiplier</text>
+      <text class="attribute" x="1276" y="1201.9">+ phases: PhaseCode</text>
+      <text class="attribute" x="1276" y="1217.9">+ tou: Integer</text>
+      <text class="attribute" x="1276" y="1233.9">+ unit: UnitSymbol</text>
+      <rect class="outline" x="1266" y="934" width="263" height="309" rx="3"/>
+    </g>
+    <g class="class" data-name="Register" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/Register">
+      <rect class="box" x="2224.4" y="1724" width="173" height="133" rx="3"/>
+      <path class="header" d="M2224.4,1767 V1727 Q2224.4,1724 2227.4,1724 H2394.4 Q2397.4,1724 2397.4,1727 V1767 Z"/>
+      <text class="parent" x="2391.4" y="1741" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="2310.9" y="1756.2" text-anchor="middle">Register</text>
+      <line class="separator" x1="2224.4" y1="1767" x2="2397.4" y2="1767"/>
+      <text class="attribute" x="2234.4" y="1783.9">+ isVirtual: Boolean</text>
+      <text class="attribute" x="2234.4" y="1799.9">+ leftDigitCount: Integer</text>
+      <text class="attribute" x="2234.4" y="1815.9">+ rightDigitCount: Integer</text>
+      <text class="attribute" x="2234.4" y="1831.9">+ touTier: TimeInterval</text>
+      <text class="attribute" x="2234.4" y="1847.9">+ touTierName: String</text>
+      <rect class="outline" x="2224.4" y="1724" width="173" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="ServiceMultiplier" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/ServiceMultiplier">
+      <rect class="box" x="686.5" y="744" width="190" height="85" rx="3"/>
+      <path class="header" d="M686.5,787 V747 Q686.5,744 689.5,744 H873.5 Q876.5,744 876.5,747 V787 Z"/>
+      <text class="parent" x="870.5" y="761" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="781.5" y="776.2" text-anchor="middle">ServiceMultiplier</text>
+      <line class="separator" x1="686.5" y1="787" x2="876.5" y2="787"/>
+      <text class="attribute" x="696.5" y="803.9">+ kind: ServiceMultiplierKind</text>
+      <text class="attribute" x="696.5" y="819.9">+ value: Float</text>
+      <rect class="outline" x="686.5" y="744" width="190" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="SimpleEndDeviceFunction" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/SimpleEndDeviceFunction">
+      <rect class="box" x="2739.9" y="1856" width="207" height="56" rx="3"/>
+      <path class="header" d="M2739.9,1886 V1859 Q2739.9,1856 2742.9,1856 H2943.9 Q2946.9,1856 2946.9,1859 V1886 Z"/>
+      <text class="name" x="2843.4" y="1875.2" text-anchor="middle">SimpleEndDeviceFunction</text>
+      <line class="separator" x1="2739.9" y1="1886" x2="2946.9" y2="1886"/>
+      <text class="attribute" x="2749.9" y="1902.9">+ kind: EndDeviceFunctionKind</text>
+      <rect class="outline" x="2739.9" y="1856" width="207" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="UsagePoint" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/UsagePoint">
+      <rect class="box" x="1705.1" y="227" width="304" height="389" rx="3"/>
+      <path class="header" d="M1705.1,270 V230 Q1705.1,227 1708.1,227 H2006.1 Q2009.1,227 2009.1,230 V270 Z"/>
+      <text class="parent" x="2003.1" y="244" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1857.1" y="259.2" text-anchor="middle">UsagePoint</text>
+      <line class="separator" x1="1705.1" y1="270" x2="2009.1" y2="270"/>
+      <text class="attribute" x="1715.1" y="286.9">+ amiBillingReady: AmiBillingReadyKind</text>
+      <text class="attribute" x="1715.1" y="302.9">+ checkBilling: Boolean</text>
+      <text class="attribute" x="1715.1" y="318.9">+ connectionCategory: String</text>
+      <text class="attribute" x="1715.1" y="334.9">+ connectionState: UsagePointConnectedKind</text>
+      <text class="attribute" x="1715.1" y="350.9">+ disconnectionMethod: String</text>
+      <text class="attribute" x="1715.1" y="366.9">+ estimatedLoad: CurrentFlow</text>
+      <text class="attribute" x="1715.1" y="382.9">+ grounded: Boolean</text>
+      <text class="attribute" x="1715.1" y="398.9">+ isSdp: Boolean</text>
+      <text class="attribute" x="1715.1" y="414.9">+ isVirtual: Boolean</text>
+      <text class="attribute" x="1715.1" y="430.9">+ minimalUsageExpected: Boolean</text>
+      <text class="attribute" x="1715.1" y="446.9">+ nominalServiceVoltage: Voltage</text>
+      <text class="attribute" x="1715.1" y="462.9">+ outageRegion: String</text>
+      <text class="attribute" x="1715.1" y="478.9">+ phaseCode: PhaseCode</text>
+      <text class="attribute" x="1715.1" y="494.9">+ phaseCount: Integer</text>
+      <text class="attribute" x="1715.1" y="510.9">+ physicalConnectionCapacity: DecimalQuantity</text>
+      <text class="attribute" x="1715.1" y="526.9">+ ratedCurrent: CurrentFlow</text>
+      <text class="attribute" x="1715.1" y="542.9">+ ratedPower: ActivePower</text>
+      <text class="attribute" x="1715.1" y="558.9">+ readCycle: String</text>
+      <text class="attribute" x="1715.1" y="574.9">+ readRoute: String</text>
+      <text class="attribute" x="1715.1" y="590.9">+ serviceDeliveryRemark: String</text>
+      <text class="attribute" x="1715.1" y="606.9">+ servicePriority: String</text>
+      <rect class="outline" x="1705.1" y="227" width="304" height="389" rx="3"/>
+    </g>
+    <g class="class" data-name="UsagePointGroup" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/UsagePointGroup">
+      <rect class="box" x="2603.7" y="20" width="146" height="69" rx="3"/>
+      <path class="header" d="M2603.7,63 V23 Q2603.7,20 2606.7,20 H2746.7 Q2749.7,20 2749.7,23 V63 Z"/>
+      <text class="parent" x="2743.7" y="37" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="2676.7" y="52.2" text-anchor="middle">UsagePointGroup</text>
+      <line class="separator" x1="2603.7" y1="63" x2="2749.7" y2="63"/>
+      <text class="attribute" x="2613.7" y="79.9">+ type: String</text>
+      <rect class="outline" x="2603.7" y="20" width="146" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="UsagePointLocation" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/UsagePointLocation">
+      <rect class="box" x="1713.4" y="30" width="186" height="101" rx="3"/>
+      <path class="header" d="M1713.4,73 V33 Q1713.4,30 1716.4,30 H1896.4 Q1899.4,30 1899.4,33 V73 Z"/>
+      <text class="parent" x="1893.4" y="47" text-anchor="end">Location</text>
+      <text class="name" x="1806.4" y="62.2" text-anchor="middle">UsagePointLocation</text>
+      <line class="separator" x1="1713.4" y1="73" x2="1899.4" y2="73"/>
+      <text class="attribute" x="1723.4" y="89.9">+ accessMethod: String</text>
+      <text class="attribute" x="1723.4" y="105.9">+ remark: String</text>
+      <text class="attribute" x="1723.4" y="121.9">+ siteAccessProblem: String</text>
+      <rect class="outline" x="1713.4" y="30" width="186" height="101" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="2894.4" y="2307" text-anchor="end">+readingQualities 0..*</text>
+    <text class="label" x="1074.3" y="1288" text-anchor="end">+reading 0..1</text>
+    <text class="label" x="2260.6" y="1958" text-anchor="end">+channel 0..1</text>
+    <text class="label" x="1490.2" y="1278">+readingType 0..1</text>
+    <text class="label" x="2315.9" y="1936">+channels 0..*</text>
+    <text class="label" x="2315.9" y="1871">+register 0..1</text>
+    <text class="label" x="2559.2" y="1867" text-anchor="end">+comFunctions 0..*</text>
+    <text class="label" x="2569.2" y="1801">+comModule 0..1</text>
+    <text class="label" x="3418.2" y="1368">+demandResponsePrograms 0..*</text>
+    <text class="label" x="3198.6" y="672">+endDeviceGroups 0..*</text>
+    <text class="label" x="3331.6" y="1390" text-anchor="end">+demandResponsePrograms 0..*</text>
+    <text class="label" x="2718.2" y="145">+usagePointGroups 0..*</text>
+    <text class="label" x="3127.8" y="1082">+endDevices 0..*</text>
+    <text class="label" x="2920.5" y="997">+endDeviceControls 0..*</text>
+    <text class="label" x="3251.9" y="2115">+endDeviceEvents 0..*</text>
+    <text class="label" x="3154.8" y="1315">+endDevice 0..1</text>
+    <text class="label" x="2822.1" y="1541">+endDeviceFunctions 0..*</text>
+    <text class="label" x="3109.8" y="1294">+endDevice 0..1</text>
+    <text class="label" x="3163.8" y="1124">+endDevices 0..*</text>
+    <text class="label" x="3163.8" y="651">+endDeviceGroups 0..*</text>
+    <text class="label" x="3081.8" y="1110" text-anchor="end">+endDevices 0..*</text>
+    <text class="label" x="2640" y="1007">+endDeviceInfo 0..1</text>
+    <text class="label" x="3045.8" y="1125" text-anchor="end">+endDevices 0..*</text>
+    <text class="label" x="1946.6" y="630">+usagePoint 0..1</text>
+    <text class="label" x="2863.3" y="780" text-anchor="end">+endDeviceControl 0..1</text>
+    <text class="label" x="471.3" y="155">+endDeviceAction 0..1</text>
+    <text class="label" x="2967.7" y="779">+endDeviceControls 0..*</text>
+    <text class="label" x="2967.7" y="460">+endDeviceControlType 1</text>
+    <text class="label" x="3014.8" y="758">+endDeviceControls 0..*</text>
+    <text class="label" x="3119.1" y="629" text-anchor="end">+endDeviceGroups 0..*</text>
+    <text class="label" x="2910.5" y="765" text-anchor="end">+endDeviceControls 0..*</text>
+    <text class="label" x="2671.7" y="127" text-anchor="end">+usagePointGroups 0..*</text>
+    <text class="label" x="2770" y="834.1" text-anchor="end">+endDeviceControls 0..*</text>
+    <text class="label" x="2013.1" y="483.4">+usagePoints 0..*</text>
+    <text class="label" x="3199.7" y="2353">+endDeviceEventDetails 0..*</text>
+    <text class="label" x="3199.7" y="2300">+endDeviceEvent 0..1</text>
+    <text class="label" x="3137.5" y="2179" text-anchor="end">+endDeviceEvents 0..*</text>
+    <text class="label" x="1571.2" y="2050">+endDeviceEventType 1</text>
+    <text class="label" x="3172.3" y="2164" text-anchor="end">+endDeviceEvents 0..*</text>
+    <text class="label" x="1720.2" y="1706">+meterReading 0..1</text>
+    <text class="label" x="3217.1" y="2136">+endDeviceEvents 0..*</text>
+    <text class="label" x="1845.2" y="630">+usagePoint 0..1</text>
+    <text class="label" x="2344.7" y="1696">+registers 0..*</text>
+    <text class="label" x="2785.7" y="1630" text-anchor="end">+endDeviceFunction 0..1</text>
+    <text class="label" x="1346.5" y="1835" text-anchor="end">+intervalBlocks 0..*</text>
+    <text class="label" x="1153" y="1426">+intervalReadings 0..*</text>
+    <text class="label" x="1425.5" y="1771">+intervalBlocks 0..*</text>
+    <text class="label" x="1634.8" y="1709" text-anchor="end">+meterReading 0..1</text>
+    <text class="label" x="1402.5" y="1792">+intervalBlocks 0..*</text>
+    <text class="label" x="1402.5" y="1687">+pendingCalculation 0..1</text>
+    <text class="label" x="1369.5" y="1820" text-anchor="end">+intervalBlocks 0..*</text>
+    <text class="label" x="1348.7" y="1271" text-anchor="end">+readingType 0..1</text>
+    <text class="label" x="2390.1" y="1542">+meterMultipliers 0..*</text>
+    <text class="label" x="2047.2" y="1477">+meter 0..1</text>
+    <text class="label" x="1739" y="1579">+meterReadings 0..*</text>
+    <text class="label" x="1930.8" y="1456">+meter 0..1</text>
+    <text class="label" x="2008.4" y="1552">+meterReplacementWorkTasks 0..*</text>
+    <text class="label" x="2008.4" y="1456">+oldMeter 0..1</text>
+    <text class="label" x="1974.9" y="1573">+meterServiceWorkTask 0..*</text>
+    <text class="label" x="1969.6" y="1477">+meter 0..1</text>
+    <text class="label" x="1637" y="1582.6" text-anchor="end">+meterReadings 0..*</text>
+    <text class="label" x="1577.8" y="1493.2" text-anchor="end">+readings 0..*</text>
+    <text class="label" x="1682.5" y="1558">+meterReadings 0..*</text>
+    <text class="label" x="1801.4" y="629" text-anchor="end">+usagePoint 0..1</text>
+    <text class="label" x="1941.4" y="1594">+meterServiceWorkTasks 0..*</text>
+    <text class="label" x="1879" y="651">+usagePoint 0..1</text>
+    <text class="label" x="1072.5" y="1762">+metrologyRequirements 0..*</text>
+    <text class="label" x="1304.8" y="1293" text-anchor="end">+readingTypes 1..*</text>
+    <text class="label" x="1006.5" y="1783">+metrologyRequirements 0..*</text>
+    <text class="label" x="1767.7" y="644" text-anchor="end">+usagePoints 0..*</text>
+    <text class="label" x="645.5" y="374">+panPricingDetails 0..*</text>
+    <text class="label" x="645.5" y="290">+panPricing 0..1</text>
+    <text class="label" x="1402.5" y="1546">+pendingCalculation 0..1</text>
+    <text class="label" x="1402.5" y="1299">+readingType 1</text>
+    <text class="label" x="1587.5" y="1384">+readings 0..*</text>
+    <text class="label" x="1446.3" y="1257">+readingType 1</text>
+    <text class="label" x="2958.7" y="2285">+readingQualities 0..*</text>
+    <text class="label" x="2958.7" y="2220">+readingQualityType 1</text>
+    <text class="label" x="2287.1" y="1717">+register 0..*</text>
+    <text class="label" x="1912.8" y="672">+usagePoint 0..1</text>
+    <text class="label" x="880.3" y="766.1">+serviceMultipliers 0..*</text>
+    <text class="label" x="1701.3" y="468.2" text-anchor="end">+usagePoint 0..1</text>
+    <text class="label" x="2013.1" y="364.9">+usagePoints 0..*</text>
+    <text class="label" x="2599.7" y="82.7" text-anchor="end">+usagePointGroups 0..*</text>
+    <text class="label" x="1811.4" y="220">+usagePoints 0..*</text>
+    <text class="label" x="1811.4" y="145">+usagePointLocation 0..1</text>
+  </g>
+</svg>

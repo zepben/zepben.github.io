@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1043" height="1479" viewBox="0 0 1043 1479">
+  <title>AssetWork</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="AssetContainer" data-target="Asset" d="M442.3,1011 L442.3,968 L433.7,968 L433.7,894" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="BaseWork" data-target="Document" d="M896.7,693 L896.7,653" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="MaintenanceWorkTask" data-target="WorkTask" d="M554.4,1354 L554.4,1328 L778.6,1328 L778.6,1285" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="RepairWorkTask" data-target="WorkTask" d="M257.2,1371 L257.2,1328 L554.4,1328"/>
+    <path class="edge generalisation" data-source="Work" data-target="BaseWork" d="M784.7,833 L784.7,807 L896.7,807 L896.7,781" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="WorkTask" data-target="BaseWork" d="M896.7,1053 L896.7,807"/>
+    <path class="edge association" data-source="Asset" data-target="AssetContainer" d="M485.7,894 L485.7,1011"/>
+    <path class="edge association" data-source="WorkTask" data-target="Asset" d="M730.5,1053 L620.2,894"/>
+    <path class="edge association" data-source="WorkTask" data-target="Asset" d="M750,1053 L639.7,894"/>
+    <path class="edge association" data-source="MaterialItem" data-target="WorkTask" d="M862.9,1371 L862.9,1285"/>
+    <path class="edge association" data-source="RepairWorkTask" data-target="RepairItem" d="M205.5,1371 L205.5,1285"/>
+    <path class="edge association" data-source="WorkTask" data-target="Work" d="M846.1,1053 L846.1,948 L784.7,948 L784.7,905"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Asset" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Asset">
+      <rect class="box" x="381.7" y="553" width="260" height="341" rx="3"/>
+      <path class="header" d="M381.7,596 V556 Q381.7,553 384.7,553 H638.7 Q641.7,553 641.7,556 V596 Z"/>
+      <text class="parent" x="635.7" y="570" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="511.7" y="585.2" text-anchor="middle">Asset</text>
+      <line class="separator" x1="381.7" y1="596" x2="641.7" y2="596"/>
+      <text class="attribute" x="391.7" y="612.9">+ acceptanceTest: AcceptanceTest</text>
+      <text class="attribute" x="391.7" y="628.9">+ critical: Boolean</text>
+      <text class="attribute" x="391.7" y="644.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="391.7" y="660.9">+ inUseDate: InUseDate</text>
+      <text class="attribute" x="391.7" y="676.9">+ inUseState: InUseStateKind</text>
+      <text class="attribute" x="391.7" y="692.9">+ initialCondition: String</text>
+      <text class="attribute" x="391.7" y="708.9">+ initialLossOfLife: PerCent</text>
+      <text class="attribute" x="391.7" y="724.9">+ kind: AssetKind</text>
+      <text class="attribute" x="391.7" y="740.9">+ lifecycleDate: LifecycleDate</text>
+      <text class="attribute" x="391.7" y="756.9">+ lifecycleState: AssetLifecycleStateKind</text>
+      <text class="attribute" x="391.7" y="772.9">+ lotNumber: String</text>
+      <text class="attribute" x="391.7" y="788.9">+ position: String</text>
+      <text class="attribute" x="391.7" y="804.9">+ purchasePrice: Money</text>
+      <text class="attribute" x="391.7" y="820.9">+ retiredReason: RetiredReasonKind</text>
+      <text class="attribute" x="391.7" y="836.9">+ serialNumber: String</text>
+      <text class="attribute" x="391.7" y="852.9">+ status: Status</text>
+      <text class="attribute" x="391.7" y="868.9">+ type: String</text>
+      <text class="attribute" x="391.7" y="884.9">+ utcNumber: String</text>
+      <rect class="outline" x="381.7" y="553" width="260" height="341" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetContainer" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetContainer">
+      <rect class="box" x="399" y="1011" width="130" height="38" rx="3"/>
+      <rect class="header" x="399" y="1011" width="130" height="38" rx="3"/>
+      <text class="name" x="464" y="1034.2" text-anchor="middle">AssetContainer</text>
+      <rect class="outline" x="399" y="1011" width="130" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="BaseWork" data-uml-href="/cim100/TC57CIM/IEC61968/Work/BaseWork">
+      <rect class="box" x="798.7" y="693" width="196" height="88" rx="3"/>
+      <path class="header" d="M798.7,723 V696 Q798.7,693 801.7,693 H991.7 Q994.7,693 994.7,696 V723 Z"/>
+      <text class="name" x="896.7" y="712.2" text-anchor="middle">BaseWork</text>
+      <line class="separator" x1="798.7" y1="723" x2="994.7" y2="723"/>
+      <text class="attribute" x="808.7" y="739.9">+ kind: ServiceRequestKind</text>
+      <text class="attribute" x="808.7" y="755.9">+ priority: Priority</text>
+      <text class="attribute" x="808.7" y="771.9">+ statusKind: WorkStatusKind</text>
+      <rect class="outline" x="798.7" y="693" width="196" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="BreakerMaintenanceKind" data-uml-href="/cim100/TC57CIM/IEC61968/Work/BreakerMaintenanceKind">
+      <rect class="box" x="164" y="285" width="202" height="101" rx="3"/>
+      <path class="header" d="M164,328 V288 Q164,285 167,285 H363 Q366,285 366,288 V328 Z"/>
+      <text class="stereotype" x="265" y="302" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="265" y="317.2" text-anchor="middle">BreakerMaintenanceKind</text>
+      <line class="separator" x1="164" y1="328" x2="366" y2="328"/>
+      <text class="attribute" x="174" y="344.9">externalOutOfService</text>
+      <text class="attribute" x="174" y="360.9">internalOutOfService</text>
+      <text class="attribute" x="174" y="376.9">interrupterOverhaul</text>
+      <rect class="outline" x="164" y="285" width="202" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="BreakerRepairItemKind" data-uml-href="/cim100/TC57CIM/IEC61968/Work/BreakerRepairItemKind">
+      <rect class="box" x="386" y="20" width="189" height="405" rx="3"/>
+      <path class="header" d="M386,63 V23 Q386,20 389,20 H572 Q575,20 575,23 V63 Z"/>
+      <text class="stereotype" x="480.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="480.5" y="52.2" text-anchor="middle">BreakerRepairItemKind</text>
+      <line class="separator" x1="386" y1="63" x2="575" y2="63"/>
+      <text class="attribute" x="396" y="79.9">SF6GasLeak</text>
+      <text class="attribute" x="396" y="95.9">airCompressor</text>
+      <text class="attribute" x="396" y="111.9">auxiliarySwitchAndLinkage</text>
+      <text class="attribute" x="396" y="127.9">busConnection</text>
+      <text class="attribute" x="396" y="143.9">checkValve</text>
+      <text class="attribute" x="396" y="159.9">closeCoil</text>
+      <text class="attribute" x="396" y="175.9">contactor</text>
+      <text class="attribute" x="396" y="191.9">controlCircuit</text>
+      <text class="attribute" x="396" y="207.9">corrosion</text>
+      <text class="attribute" x="396" y="223.9">gasDensitySupervision</text>
+      <text class="attribute" x="396" y="239.9">heaterOrThermostat</text>
+      <text class="attribute" x="396" y="255.9">hydraulicFluidLeak</text>
+      <text class="attribute" x="396" y="271.9">interrupterAssembly</text>
+      <text class="attribute" x="396" y="287.9">other</text>
+      <text class="attribute" x="396" y="303.9">positionIndicator</text>
+      <text class="attribute" x="396" y="319.9">pressureSwitch</text>
+      <text class="attribute" x="396" y="335.9">pumpOrMotor</text>
+      <text class="attribute" x="396" y="351.9">relay</text>
+      <text class="attribute" x="396" y="367.9">storedEnergySystem</text>
+      <text class="attribute" x="396" y="383.9">tripCoil</text>
+      <text class="attribute" x="396" y="399.9">tripControlValve</text>
+      <text class="attribute" x="396" y="415.9">wiring</text>
+      <rect class="outline" x="386" y="20" width="189" height="405" rx="3"/>
+    </g>
+    <g class="class" data-name="Document" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Document">
+      <rect class="box" x="771.2" y="424" width="251" height="229" rx="3"/>
+      <path class="header" d="M771.2,467 V427 Q771.2,424 774.2,424 H1019.2 Q1022.2,424 1022.2,427 V467 Z"/>
+      <text class="parent" x="1016.2" y="441" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="896.7" y="456.2" text-anchor="middle">Document</text>
+      <line class="separator" x1="771.2" y1="467" x2="1022.2" y2="467"/>
+      <text class="attribute" x="781.2" y="483.9">+ authorName: String</text>
+      <text class="attribute" x="781.2" y="499.9">+ comment: String</text>
+      <text class="attribute" x="781.2" y="515.9">+ createdDateTime: DateTime</text>
+      <text class="attribute" x="781.2" y="531.9">+ docStatus: Status</text>
+      <text class="attribute" x="781.2" y="547.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="781.2" y="563.9">+ lastModifiedDateTime: DateTime</text>
+      <text class="attribute" x="781.2" y="579.9">+ revisionNumber: String</text>
+      <text class="attribute" x="781.2" y="595.9">+ status: Status</text>
+      <text class="attribute" x="781.2" y="611.9">+ subject: String</text>
+      <text class="attribute" x="781.2" y="627.9">+ title: String</text>
+      <text class="attribute" x="781.2" y="643.9">+ type: String</text>
+      <rect class="outline" x="771.2" y="424" width="251" height="229" rx="3"/>
+    </g>
+    <g class="class" data-name="MaintenanceWorkTask" data-uml-href="/cim100/TC57CIM/IEC61968/Work/MaintenanceWorkTask">
+      <rect class="box" x="362.4" y="1354" width="384" height="72" rx="3"/>
+      <path class="header" d="M362.4,1384 V1357 Q362.4,1354 365.4,1354 H743.4 Q746.4,1354 746.4,1357 V1384 Z"/>
+      <text class="name" x="554.4" y="1373.2" text-anchor="middle">MaintenanceWorkTask</text>
+      <line class="separator" x1="362.4" y1="1384" x2="746.4" y2="1384"/>
+      <text class="attribute" x="372.4" y="1400.9">+ breakerMaintenanceKind: BreakerMaintenanceKind</text>
+      <text class="attribute" x="372.4" y="1416.9">+ transformerMaintenanceKind: TransformerMaintenanceKind</text>
+      <rect class="outline" x="362.4" y="1354" width="384" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="MaterialItem" data-uml-href="/cim100/TC57CIM/IEC61968/Work/MaterialItem">
+      <rect class="box" x="771.4" y="1371" width="183" height="69" rx="3"/>
+      <path class="header" d="M771.4,1414 V1374 Q771.4,1371 774.4,1371 H951.4 Q954.4,1371 954.4,1374 V1414 Z"/>
+      <text class="parent" x="948.4" y="1388" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="862.9" y="1403.2" text-anchor="middle">MaterialItem</text>
+      <line class="separator" x1="771.4" y1="1414" x2="954.4" y2="1414"/>
+      <text class="attribute" x="781.4" y="1430.9">+ quantity: IntegerQuantity</text>
+      <rect class="outline" x="771.4" y="1371" width="183" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="Priority" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Priority">
+      <rect class="box" x="274" y="445" width="144" height="88" rx="3"/>
+      <path class="header" d="M274,475 V448 Q274,445 277,445 H415 Q418,445 418,448 V475 Z"/>
+      <text class="name" x="346" y="464.2" text-anchor="middle">Priority</text>
+      <line class="separator" x1="274" y1="475" x2="418" y2="475"/>
+      <text class="attribute" x="284" y="491.9">+ justification: String</text>
+      <text class="attribute" x="284" y="507.9">+ rank: Integer</text>
+      <text class="attribute" x="284" y="523.9">+ type: String</text>
+      <rect class="outline" x="274" y="445" width="144" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="RepairItem" data-uml-href="/cim100/TC57CIM/IEC61968/Work/RepairItem">
+      <rect class="box" x="37" y="1213" width="337" height="72" rx="3"/>
+      <path class="header" d="M37,1243 V1216 Q37,1213 40,1213 H371 Q374,1213 374,1216 V1243 Z"/>
+      <text class="name" x="205.5" y="1232.2" text-anchor="middle">RepairItem</text>
+      <line class="separator" x1="37" y1="1243" x2="374" y2="1243"/>
+      <text class="attribute" x="47" y="1259.9">+ breakerRepairItem: BreakerRepairItemKind</text>
+      <text class="attribute" x="47" y="1275.9">+ transformerRepairItem: TransformerRepairItemKind</text>
+      <rect class="outline" x="37" y="1213" width="337" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="RepairWorkTask" data-uml-href="/cim100/TC57CIM/IEC61968/Work/RepairWorkTask">
+      <rect class="box" x="153.8" y="1371" width="155" height="56" rx="3"/>
+      <path class="header" d="M153.8,1401 V1374 Q153.8,1371 156.8,1371 H305.8 Q308.8,1371 308.8,1374 V1401 Z"/>
+      <text class="name" x="231.3" y="1390.2" text-anchor="middle">RepairWorkTask</text>
+      <line class="separator" x1="153.8" y1="1401" x2="308.8" y2="1401"/>
+      <text class="attribute" x="163.8" y="1417.9">+ emergency: Boolean</text>
+      <rect class="outline" x="153.8" y="1371" width="155" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="ServiceRequestKind" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/ServiceRequestKind">
+      <rect class="box" x="193" y="20" width="165" height="245" rx="3"/>
+      <path class="header" d="M193,63 V23 Q193,20 196,20 H355 Q358,20 358,23 V63 Z"/>
+      <text class="stereotype" x="275.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="275.5" y="52.2" text-anchor="middle">ServiceRequestKind</text>
+      <line class="separator" x1="193" y1="63" x2="358" y2="63"/>
+      <text class="attribute" x="203" y="79.9">connect</text>
+      <text class="attribute" x="203" y="95.9">construction</text>
+      <text class="attribute" x="203" y="111.9">disconnect</text>
+      <text class="attribute" x="203" y="127.9">inspection</text>
+      <text class="attribute" x="203" y="143.9">newservice</text>
+      <text class="attribute" x="203" y="159.9">other</text>
+      <text class="attribute" x="203" y="175.9">reconnect</text>
+      <text class="attribute" x="203" y="191.9">repair</text>
+      <text class="attribute" x="203" y="207.9">replace</text>
+      <text class="attribute" x="203" y="223.9">test</text>
+      <text class="attribute" x="203" y="239.9">turn-off</text>
+      <text class="attribute" x="203" y="255.9">turn-on</text>
+      <rect class="outline" x="193" y="20" width="165" height="245" rx="3"/>
+    </g>
+    <g class="class" data-name="TransformerMaintenanceKind" data-uml-href="/cim100/TC57CIM/IEC61968/Work/TransformerMaintenanceKind">
+      <rect class="box" x="20" y="422" width="234" height="38" rx="3"/>
+      <rect class="header" x="20" y="422" width="234" height="38" rx="3"/>
+      <text class="name" x="137" y="445.2" text-anchor="middle">TransformerMaintenanceKind</text>
+      <rect class="outline" x="20" y="422" width="234" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="TransformerRepairItemKind" data-uml-href="/cim100/TC57CIM/IEC61968/Work/TransformerRepairItemKind">
+      <rect class="box" x="20" y="480" width="221" height="38" rx="3"/>
+      <rect class="header" x="20" y="480" width="221" height="38" rx="3"/>
+      <text class="name" x="130.5" y="503.2" text-anchor="middle">TransformerRepairItemKind</text>
+      <rect class="outline" x="20" y="480" width="221" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Work" data-uml-href="/cim100/TC57CIM/IEC61968/Work/Work">
+      <rect class="box" x="684.7" y="833" width="200" height="72" rx="3"/>
+      <path class="header" d="M684.7,863 V836 Q684.7,833 687.7,833 H881.7 Q884.7,833 884.7,836 V863 Z"/>
+      <text class="name" x="784.7" y="852.2" text-anchor="middle">Work</text>
+      <line class="separator" x1="684.7" y1="863" x2="884.7" y2="863"/>
+      <text class="attribute" x="694.7" y="879.9">+ requestDateTime: DateTime</text>
+      <text class="attribute" x="694.7" y="895.9">+ workOrderNumber: String</text>
+      <rect class="outline" x="684.7" y="833" width="200" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="WorkStatusKind" data-uml-href="/cim100/TC57CIM/IEC61968/Work/WorkStatusKind">
+      <rect class="box" x="20" y="20" width="153" height="245" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H170 Q173,20 173,23 V63 Z"/>
+      <text class="stereotype" x="96.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="96.5" y="52.2" text-anchor="middle">WorkStatusKind</text>
+      <line class="separator" x1="20" y1="63" x2="173" y2="63"/>
+      <text class="attribute" x="30" y="79.9">approved</text>
+      <text class="attribute" x="30" y="95.9">cancelled</text>
+      <text class="attribute" x="30" y="111.9">closed</text>
+      <text class="attribute" x="30" y="127.9">completed</text>
+      <text class="attribute" x="30" y="143.9">dispatched</text>
+      <text class="attribute" x="30" y="159.9">enroute</text>
+      <text class="attribute" x="30" y="175.9">inProgress</text>
+      <text class="attribute" x="30" y="191.9">onSite</text>
+      <text class="attribute" x="30" y="207.9">scheduled</text>
+      <text class="attribute" x="30" y="223.9">waitingOnApproval</text>
+      <text class="attribute" x="30" y="239.9">waitingOnMaterial</text>
+      <text class="attribute" x="30" y="255.9">waitingToBeScheduled</text>
+      <rect class="outline" x="20" y="20" width="153" height="245" rx="3"/>
+    </g>
+    <g class="class" data-name="WorkTask" data-uml-href="/cim100/TC57CIM/IEC61968/Work/WorkTask">
+      <rect class="box" x="694.3" y="1053" width="253" height="232" rx="3"/>
+      <path class="header" d="M694.3,1083 V1056 Q694.3,1053 697.3,1053 H944.3 Q947.3,1053 947.3,1056 V1083 Z"/>
+      <text class="name" x="820.8" y="1072.2" text-anchor="middle">WorkTask</text>
+      <line class="separator" x1="694.3" y1="1083" x2="947.3" y2="1083"/>
+      <text class="attribute" x="704.3" y="1099.9">+ completedDateTime: DateTime</text>
+      <text class="attribute" x="704.3" y="1115.9">+ contractorCost: Money</text>
+      <text class="attribute" x="704.3" y="1131.9">+ crewETA: DateTime</text>
+      <text class="attribute" x="704.3" y="1147.9">+ estimatedCompletionTime: DateTime</text>
+      <text class="attribute" x="704.3" y="1163.9">+ instruction: String</text>
+      <text class="attribute" x="704.3" y="1179.9">+ laborCost: Money</text>
+      <text class="attribute" x="704.3" y="1195.9">+ laborHours: Hours</text>
+      <text class="attribute" x="704.3" y="1211.9">+ materiallCost: Money</text>
+      <text class="attribute" x="704.3" y="1227.9">+ schedOverride: String</text>
+      <text class="attribute" x="704.3" y="1243.9">+ startedDateTime: DateTime</text>
+      <text class="attribute" x="704.3" y="1259.9">+ taskKind: WorkTaskKind</text>
+      <text class="attribute" x="704.3" y="1275.9">+ toolCost: Money</text>
+      <rect class="outline" x="694.3" y="1053" width="253" height="232" rx="3"/>
+    </g>
+    <g class="class" data-name="WorkTaskKind" data-uml-href="/cim100/TC57CIM/IEC61968/Work/WorkTaskKind">
+      <rect class="box" x="20" y="285" width="124" height="117" rx="3"/>
+      <path class="header" d="M20,328 V288 Q20,285 23,285 H141 Q144,285 144,288 V328 Z"/>
+      <text class="stereotype" x="82" y="302" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="82" y="317.2" text-anchor="middle">WorkTaskKind</text>
+      <line class="separator" x1="20" y1="328" x2="144" y2="328"/>
+      <text class="attribute" x="30" y="344.9">exchange</text>
+      <text class="attribute" x="30" y="360.9">install</text>
+      <text class="attribute" x="30" y="376.9">investigate</text>
+      <text class="attribute" x="30" y="392.9">remove</text>
+      <rect class="outline" x="20" y="285" width="124" height="117" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="490.7" y="908">+assets 0..*</text>
+    <text class="label" x="490.7" y="1004">+assetContainer 0..1</text>
+    <text class="label" x="717.8" y="1049.9" text-anchor="end">+replacementWorkTasks 0..*</text>
+    <text class="label" x="556.7" y="928.7">+oldAsset 0..*</text>
+    <text class="label" x="750.8" y="1045.8">+workTasks 0..*</text>
+    <text class="label" x="665" y="922.2">+assets 0..*</text>
+    <text class="label" x="867.9" y="1364">+materialItems 0..*</text>
+    <text class="label" x="867.9" y="1299">+workTask 0..1</text>
+    <text class="label" x="200.5" y="1365" text-anchor="end">+repairWorkTask 0..*</text>
+    <text class="label" x="210.5" y="1299">+breakerRepairItem 0..*</text>
+    <text class="label" x="841.1" y="1032" text-anchor="end">+workTasks 0..*</text>
+    <text class="label" x="789.7" y="919">+work 1</text>
+  </g>
+</svg>

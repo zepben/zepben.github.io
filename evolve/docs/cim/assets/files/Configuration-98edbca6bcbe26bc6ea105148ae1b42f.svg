@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1271" height="1109" viewBox="0 0 1271 1109">
+  <title>Configuration</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="ChargeComponent" data-target="IdentifiedObject" d="M581.5,473 L581.5,379 L520,379 L520,353" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ChargeGroup" data-target="IdentifiedObject" d="M782,789 L782,667 L520,667 L520,379"/>
+    <path class="edge generalisation" data-source="MajorChargeGroup" data-target="IdentifiedObject" d="M253.6,747 L253.6,662 L20,662 L20,379 L520,379"/>
+    <path class="edge generalisation" data-source="MarketScheduledEvent" data-target="IdentifiedObject" d="M249.5,1001 L249.5,958 L20,958 L20,662"/>
+    <path class="edge generalisation" data-source="MktUserAttribute" data-target="UserAttribute" d="M1086.2,623 L1086.2,549 L1017.2,549 L1017.2,523" marker-end="url(#uml-generalisation)"/>
+    <path class="edge association" data-source="AttributeProperty" data-target="MktUserAttribute" d="M1110.5,768 L1110.5,661"/>
+    <path class="edge association" data-source="ChargeComponent" data-target="BillDeterminant" d="M678.5,473 L678.5,409 L826,409 A4.5,4.5 0 0 1 835,409 L906.2,409 A4.5,4.5 0 0 1 915.2,409 L1058,409 L1058,345"/>
+    <path class="edge association" data-source="MktUserAttribute" data-target="BillDeterminant" d="M1122.7,623 L1122.7,345"/>
+    <path class="edge association" data-source="ChargeComponent" data-target="ChargeType" d="M630,473 L630,399 L791.7,399 L791.7,304"/>
+    <path class="edge association" data-source="ChargeGroup" data-target="ChargeGroup" d="M733.5,847.7 L723.5,847.7 L723.5,818.3 L733.5,818.3"/>
+    <path class="edge association" data-source="ChargeGroup" data-target="ChargeType" d="M830.5,789 L830.5,304"/>
+    <path class="edge association" data-source="ChargeGroup" data-target="MktUserAttribute" d="M879,789 L879,725 L1061.8,725 L1061.8,661"/>
+    <path class="edge association" data-source="MajorChargeGroup" data-target="ChargeType" d="M292.4,747 L292.4,652 L31,652 L31,389 L515.5,389 A4.5,4.5 0 0 1 524.5,389 L577,389 A4.5,4.5 0 0 1 586,389 L752.9,389 L752.9,304"/>
+    <path class="edge association" data-source="MktUserAttribute" data-target="ChargeType" d="M1049.7,623 L1049.7,559 L910.7,559 L910.7,399 L869.3,399 L869.3,304"/>
+    <path class="edge association" data-source="MajorChargeGroup" data-target="MarketInvoice" d="M331.2,747 L331.2,642 L154.5,642 L154.5,599"/>
+    <path class="edge association" data-source="MarketScheduledEvent" data-target="MajorChargeGroup" d="M311.8,1001 L311.8,915"/>
+    <path class="edge association" data-source="MajorChargeGroup" data-target="Settlement" d="M370,747 L370,599"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="AttributeProperty" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/AttributeProperty">
+      <rect class="box" x="1030" y="768" width="161" height="88" rx="3"/>
+      <path class="header" d="M1030,798 V771 Q1030,768 1033,768 H1188 Q1191,768 1191,771 V798 Z"/>
+      <text class="name" x="1110.5" y="787.2" text-anchor="middle">AttributeProperty</text>
+      <line class="separator" x1="1030" y1="798" x2="1191" y2="798"/>
+      <text class="attribute" x="1040" y="814.9">+ propertyName: String</text>
+      <text class="attribute" x="1040" y="830.9">+ propertyValue: String</text>
+      <text class="attribute" x="1040" y="846.9">+ sequence: String</text>
+      <rect class="outline" x="1030" y="768" width="161" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="BillDeterminant" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/BillDeterminant">
+      <rect class="box" x="993.3" y="20" width="194" height="325" rx="3"/>
+      <path class="header" d="M993.3,63 V23 Q993.3,20 996.3,20 H1184.3 Q1187.3,20 1187.3,23 V63 Z"/>
+      <text class="parent" x="1181.3" y="37" text-anchor="end">Document</text>
+      <text class="name" x="1090.3" y="52.2" text-anchor="middle">BillDeterminant</text>
+      <line class="separator" x1="993.3" y1="63" x2="1187.3" y2="63"/>
+      <text class="attribute" x="1003.3" y="79.9">+ calculationLevel: String</text>
+      <text class="attribute" x="1003.3" y="95.9">+ configVersion: String</text>
+      <text class="attribute" x="1003.3" y="111.9">+ deleteStatus: String</text>
+      <text class="attribute" x="1003.3" y="127.9">+ effectiveDate: DateTime</text>
+      <text class="attribute" x="1003.3" y="143.9">+ exception: String</text>
+      <text class="attribute" x="1003.3" y="159.9">+ factor: String</text>
+      <text class="attribute" x="1003.3" y="175.9">+ frequency: String</text>
+      <text class="attribute" x="1003.3" y="191.9">+ numberInterval: Integer</text>
+      <text class="attribute" x="1003.3" y="207.9">+ offset: String</text>
+      <text class="attribute" x="1003.3" y="223.9">+ precisionLevel: String</text>
+      <text class="attribute" x="1003.3" y="239.9">+ primaryYN: String</text>
+      <text class="attribute" x="1003.3" y="255.9">+ referenceFlag: String</text>
+      <text class="attribute" x="1003.3" y="271.9">+ reportable: String</text>
+      <text class="attribute" x="1003.3" y="287.9">+ roundOff: String</text>
+      <text class="attribute" x="1003.3" y="303.9">+ source: String</text>
+      <text class="attribute" x="1003.3" y="319.9">+ terminationDate: DateTime</text>
+      <text class="attribute" x="1003.3" y="335.9">+ unitOfMeasure: String</text>
+      <rect class="outline" x="993.3" y="20" width="194" height="325" rx="3"/>
+    </g>
+    <g class="class" data-name="ChargeComponent" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/ChargeComponent">
+      <rect class="box" x="533" y="473" width="194" height="168" rx="3"/>
+      <path class="header" d="M533,503 V476 Q533,473 536,473 H724 Q727,473 727,476 V503 Z"/>
+      <text class="name" x="630" y="492.2" text-anchor="middle">ChargeComponent</text>
+      <line class="separator" x1="533" y1="503" x2="727" y2="503"/>
+      <text class="attribute" x="543" y="519.9">+ deleteStatus: String</text>
+      <text class="attribute" x="543" y="535.9">+ effectiveDate: DateTime</text>
+      <text class="attribute" x="543" y="551.9">+ equation: String</text>
+      <text class="attribute" x="543" y="567.9">+ message: String</text>
+      <text class="attribute" x="543" y="583.9">+ roundOff: String</text>
+      <text class="attribute" x="543" y="599.9">+ sum: String</text>
+      <text class="attribute" x="543" y="615.9">+ terminationDate: DateTime</text>
+      <text class="attribute" x="543" y="631.9">+ type: String</text>
+      <rect class="outline" x="533" y="473" width="194" height="168" rx="3"/>
+    </g>
+    <g class="class" data-name="ChargeGroup" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/ChargeGroup">
+      <rect class="box" x="733.5" y="789" width="194" height="88" rx="3"/>
+      <path class="header" d="M733.5,819 V792 Q733.5,789 736.5,789 H924.5 Q927.5,789 927.5,792 V819 Z"/>
+      <text class="name" x="830.5" y="808.2" text-anchor="middle">ChargeGroup</text>
+      <line class="separator" x1="733.5" y1="819" x2="927.5" y2="819"/>
+      <text class="attribute" x="743.5" y="835.9">+ effectiveDate: DateTime</text>
+      <text class="attribute" x="743.5" y="851.9">+ marketCode: String</text>
+      <text class="attribute" x="743.5" y="867.9">+ terminationDate: DateTime</text>
+      <rect class="outline" x="733.5" y="789" width="194" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="ChargeType" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/ChargeType">
+      <rect class="box" x="714.1" y="139" width="194" height="165" rx="3"/>
+      <path class="header" d="M714.1,182 V142 Q714.1,139 717.1,139 H905.1 Q908.1,139 908.1,142 V182 Z"/>
+      <text class="parent" x="902.1" y="156" text-anchor="end">Document</text>
+      <text class="name" x="811.1" y="171.2" text-anchor="middle">ChargeType</text>
+      <line class="separator" x1="714.1" y1="182" x2="908.1" y2="182"/>
+      <text class="attribute" x="724.1" y="198.9">+ chargeOrder: String</text>
+      <text class="attribute" x="724.1" y="214.9">+ chargeVersion: String</text>
+      <text class="attribute" x="724.1" y="230.9">+ effectiveDate: DateTime</text>
+      <text class="attribute" x="724.1" y="246.9">+ factor: String</text>
+      <text class="attribute" x="724.1" y="262.9">+ frequencyType: String</text>
+      <text class="attribute" x="724.1" y="278.9">+ terminationDate: DateTime</text>
+      <text class="attribute" x="724.1" y="294.9">+ totalInterval: String</text>
+      <rect class="outline" x="714.1" y="139" width="194" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="IdentifiedObject" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/IdentifiedObject">
+      <rect class="box" x="449.5" y="249" width="141" height="104" rx="3"/>
+      <path class="header" d="M449.5,279 V252 Q449.5,249 452.5,249 H587.5 Q590.5,249 590.5,252 V279 Z"/>
+      <text class="name" x="520" y="268.2" text-anchor="middle">IdentifiedObject</text>
+      <line class="separator" x1="449.5" y1="279" x2="590.5" y2="279"/>
+      <text class="attribute" x="459.5" y="295.9">+ aliasName: String</text>
+      <text class="attribute" x="459.5" y="311.9">+ description: String</text>
+      <text class="attribute" x="459.5" y="327.9">+ mRID: String</text>
+      <text class="attribute" x="459.5" y="343.9">+ name: String</text>
+      <rect class="outline" x="449.5" y="249" width="141" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="MajorChargeGroup" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/MajorChargeGroup">
+      <rect class="box" x="214.8" y="747" width="194" height="168" rx="3"/>
+      <path class="header" d="M214.8,777 V750 Q214.8,747 217.8,747 H405.8 Q408.8,747 408.8,750 V777 Z"/>
+      <text class="name" x="311.8" y="766.2" text-anchor="middle">MajorChargeGroup</text>
+      <line class="separator" x1="214.8" y1="777" x2="408.8" y2="777"/>
+      <text class="attribute" x="224.8" y="793.9">+ effectiveDate: DateTime</text>
+      <text class="attribute" x="224.8" y="809.9">+ frequencyType: String</text>
+      <text class="attribute" x="224.8" y="825.9">+ invoiceType: String</text>
+      <text class="attribute" x="224.8" y="841.9">+ requireAutorun: String</text>
+      <text class="attribute" x="224.8" y="857.9">+ revisionNumber: String</text>
+      <text class="attribute" x="224.8" y="873.9">+ runType: String</text>
+      <text class="attribute" x="224.8" y="889.9">+ runVersion: String</text>
+      <text class="attribute" x="224.8" y="905.9">+ terminationDate: DateTime</text>
+      <rect class="outline" x="214.8" y="747" width="194" height="168" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketInvoice" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketOpCommon/MarketInvoice">
+      <rect class="box" x="44" y="415" width="221" height="184" rx="3"/>
+      <path class="header" d="M44,445 V418 Q44,415 47,415 H262 Q265,415 265,418 V445 Z"/>
+      <text class="name" x="154.5" y="434.2" text-anchor="middle">MarketInvoice</text>
+      <line class="separator" x1="44" y1="445" x2="265" y2="445"/>
+      <text class="attribute" x="54" y="461.9">+ amount: Money</text>
+      <text class="attribute" x="54" y="477.9">+ billMediaKind: MktBillMediaKind</text>
+      <text class="attribute" x="54" y="493.9">+ dueDate: Date</text>
+      <text class="attribute" x="54" y="509.9">+ kind: MktAccountKind</text>
+      <text class="attribute" x="54" y="525.9">+ mailedDate: Date</text>
+      <text class="attribute" x="54" y="541.9">+ proForma: Boolean</text>
+      <text class="attribute" x="54" y="557.9">+ referenceNumber: String</text>
+      <text class="attribute" x="54" y="573.9">+ transactionDateTime: DateTime</text>
+      <text class="attribute" x="54" y="589.9">+ transferType: String</text>
+      <rect class="outline" x="44" y="415" width="221" height="184" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketScheduledEvent" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/MarketScheduledEvent">
+      <rect class="box" x="187.2" y="1001" width="187" height="88" rx="3"/>
+      <path class="header" d="M187.2,1031 V1004 Q187.2,1001 190.2,1001 H371.2 Q374.2,1001 374.2,1004 V1031 Z"/>
+      <text class="name" x="280.7" y="1020.2" text-anchor="middle">MarketScheduledEvent</text>
+      <line class="separator" x1="187.2" y1="1031" x2="374.2" y2="1031"/>
+      <text class="attribute" x="197.2" y="1047.9">+ category: String</text>
+      <text class="attribute" x="197.2" y="1063.9">+ duration: Seconds</text>
+      <text class="attribute" x="197.2" y="1079.9">+ status: Status</text>
+      <rect class="outline" x="187.2" y="1001" width="187" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="MktUserAttribute" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketOpCommon/MktUserAttribute">
+      <rect class="box" x="1013.2" y="623" width="146" height="38" rx="3"/>
+      <rect class="header" x="1013.2" y="623" width="146" height="38" rx="3"/>
+      <text class="name" x="1086.2" y="646.2" text-anchor="middle">MktUserAttribute</text>
+      <rect class="outline" x="1013.2" y="623" width="146" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Settlement" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/Settlement">
+      <rect class="box" x="291.5" y="530" width="157" height="69" rx="3"/>
+      <path class="header" d="M291.5,573 V533 Q291.5,530 294.5,530 H445.5 Q448.5,530 448.5,533 V573 Z"/>
+      <text class="parent" x="442.5" y="547" text-anchor="end">Document</text>
+      <text class="name" x="370" y="562.2" text-anchor="middle">Settlement</text>
+      <line class="separator" x1="291.5" y1="573" x2="448.5" y2="573"/>
+      <text class="attribute" x="301.5" y="589.9">+ tradeDate: DateTime</text>
+      <rect class="outline" x="291.5" y="530" width="157" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="UserAttribute" data-uml-href="/cim100/TC57CIM/IEC61968/Common/UserAttribute">
+      <rect class="box" x="923.7" y="435" width="187" height="88" rx="3"/>
+      <path class="header" d="M923.7,465 V438 Q923.7,435 926.7,435 H1107.7 Q1110.7,435 1110.7,438 V465 Z"/>
+      <text class="name" x="1017.2" y="454.2" text-anchor="middle">UserAttribute</text>
+      <line class="separator" x1="923.7" y1="465" x2="1110.7" y2="465"/>
+      <text class="attribute" x="933.7" y="481.9">+ name: String</text>
+      <text class="attribute" x="933.7" y="497.9">+ sequenceNumber: Integer</text>
+      <text class="attribute" x="933.7" y="513.9">+ value: StringQuantity</text>
+      <rect class="outline" x="923.7" y="435" width="187" height="88" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="1115.5" y="761">+attributeProperty 0..*</text>
+    <text class="label" x="1115.5" y="696">+mktUserAttribute 1</text>
+    <text class="label" x="683.5" y="445">+chargeComponents 0..*</text>
+    <text class="label" x="1053" y="358" text-anchor="end">+billDeterminants 0..*</text>
+    <text class="label" x="1127.7" y="595">+mktUserAttribute 0..*</text>
+    <text class="label" x="1127.7" y="380">+billDeterminant 0..*</text>
+    <text class="label" x="635" y="466">+chargeComponents 0..*</text>
+    <text class="label" x="786.7" y="332" text-anchor="end">+chargeTypes 0..*</text>
+    <text class="label" x="719.5" y="1058" text-anchor="end">+chargeGroupChild 0..*</text>
+    <text class="label" x="719.5" y="1041" text-anchor="end">+chargeGroupParent 0..1</text>
+    <text class="label" x="835.5" y="782">+chargeGroup 0..*</text>
+    <text class="label" x="835.5" y="360">+chargeType 0..*</text>
+    <text class="label" x="884" y="761">+chargeGroup 0..*</text>
+    <text class="label" x="1056.8" y="674" text-anchor="end">+mktUserAttribute 0..*</text>
+    <text class="label" x="287.4" y="741" text-anchor="end">+majorChargeGroup 0..*</text>
+    <text class="label" x="747.9" y="317" text-anchor="end">+chargeType 0..*</text>
+    <text class="label" x="1044.7" y="617" text-anchor="end">+mktUserAttribute 0..*</text>
+    <text class="label" x="874.3" y="318">+chargeType 0..*</text>
+    <text class="label" x="336.2" y="719">+majorChargeGroup 1..*</text>
+    <text class="label" x="159.5" y="613">+marketInvoice 0..*</text>
+    <text class="label" x="316.8" y="994">+mktScheduledEvent 0..*</text>
+    <text class="label" x="316.8" y="929">+majorChargeGroup 0..1</text>
+    <text class="label" x="375" y="698">+majorChargeGroup 1..*</text>
+    <text class="label" x="375" y="613">+settlement 0..*</text>
+  </g>
+</svg>

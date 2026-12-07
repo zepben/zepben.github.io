@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1898" height="1414" viewBox="0 0 1898 1414">
+  <title>StateEstimatorSolution</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="MktControlArea" data-target="ControlArea" d="M707,161 L707,121" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="MktGeneratingUnit" data-target="GeneratingUnit" d="M1696,705 L1696,665" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="MktPowerTransformer" data-target="PowerTransformer" d="M216,1194 L216,1052" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="MktSeriesCompensator" data-target="SeriesCompensator" d="M1004.8,1194 L1004.8,1052" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="MktShuntCompensator" data-target="ShuntCompensator" d="M1240,369 L1240,329" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="MktSwitch" data-target="Switch" d="M1245.8,1181.5 L1245.8,1052" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="MktTapChanger" data-target="TapChanger" d="M960,273 L960,233" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="PowerTransformer" data-target="ConductingEquipment" d="M216,900 L216,842 L1004.8,842 L1004.8,789" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="SeriesCompensator" data-target="ConductingEquipment" d="M1004.8,900 L1004.8,842"/>
+    <path class="edge generalisation" data-source="ShuntCompensator" data-target="RegulatingCondEq" d="M1240,129 L1240,89" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Switch" data-target="ConductingEquipment" d="M1245.8,900 L1245.8,842 L1004.8,842"/>
+    <path class="edge association" data-source="MktACLineSegment" data-target="BranchEndFlow" d="M592.2,1194 L592.2,1004"/>
+    <path class="edge association" data-source="MktACLineSegment" data-target="BranchEndFlow" d="M645.8,1194 L645.8,1130 L616.3,1130 L616.3,1004"/>
+    <path class="edge association" data-source="MktPowerTransformer" data-target="BranchEndFlow" d="M261.3,1194 L261.3,1120 L543.9,1120 L543.9,1004"/>
+    <path class="edge association" data-source="MktPowerTransformer" data-target="BranchEndFlow" d="M306.5,1194 L306.5,1130 L568,1130 L568,1004"/>
+    <path class="edge association" data-source="MktSeriesCompensator" data-target="BranchEndFlow" d="M957.8,1194 L957.8,1110 L664.6,1110 L664.6,1004"/>
+    <path class="edge association" data-source="MktSeriesCompensator" data-target="BranchEndFlow" d="M910.8,1194 L910.8,1120 L640.5,1120 L640.5,1004"/>
+    <path class="edge association" data-source="Terminal" data-target="ConductingEquipment" d="M1414.2,906 L1414.2,832 L1064.5,832 L1064.5,789"/>
+    <path class="edge association" data-source="ControlAreaSolutionData" data-target="MktControlArea" d="M707,273 L707,199"/>
+    <path class="edge association" data-source="GeneratingUnitDynamicValues" data-target="MktGeneratingUnit" d="M1696,817 L1696,743"/>
+    <path class="edge association" data-source="ShuntCompensatorDynamicData" data-target="MktShuntCompensator" d="M1240,481 L1240,407"/>
+    <path class="edge association" data-source="SwitchStatus" data-target="MktSwitch" d="M1245.8,1302 L1245.8,1219.5"/>
+    <path class="edge association" data-source="TapChangerDynamicData" data-target="MktTapChanger" d="M960,385 L960,311"/>
+    <path class="edge association" data-source="Terminal" data-target="TopologicalNode" d="M1463.5,906 L1463.5,789"/>
+    <path class="edge association" data-source="TransferInterface" data-target="TransferInterfaceSolution" d="M161,182 L161,108"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="BranchEndFlow" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/BranchEndFlow">
+      <rect class="box" x="519.7" y="868" width="169" height="136" rx="3"/>
+      <path class="header" d="M519.7,898 V871 Q519.7,868 522.7,868 H685.7 Q688.7,868 688.7,871 V898 Z"/>
+      <text class="name" x="604.2" y="887.2" text-anchor="middle">BranchEndFlow</text>
+      <line class="separator" x1="519.7" y1="898" x2="688.7" y2="898"/>
+      <text class="attribute" x="529.7" y="914.9">+ loadDumpRating: Float</text>
+      <text class="attribute" x="529.7" y="930.9">+ longTermRating: Float</text>
+      <text class="attribute" x="529.7" y="946.9">+ mVARFlow: Float</text>
+      <text class="attribute" x="529.7" y="962.9">+ mwFlow: Float</text>
+      <text class="attribute" x="529.7" y="978.9">+ normalRating: Float</text>
+      <text class="attribute" x="529.7" y="994.9">+ shortTermRating: Float</text>
+      <rect class="outline" x="519.7" y="868" width="169" height="136" rx="3"/>
+    </g>
+    <g class="class" data-name="ConductingEquipment" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/ConductingEquipment">
+      <rect class="box" x="945.2" y="738" width="179" height="51" rx="3"/>
+      <rect class="header" x="945.2" y="738" width="179" height="51" rx="3"/>
+      <text class="parent" x="1118.2" y="759" text-anchor="end">Equipment</text>
+      <text class="name" x="1034.7" y="774.2" text-anchor="middle">ConductingEquipment</text>
+      <rect class="outline" x="945.2" y="738" width="179" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ControlArea" data-uml-href="/cim100/TC57CIM/IEC61970/Base/ControlArea/ControlArea">
+      <rect class="box" x="605.5" y="20" width="203" height="101" rx="3"/>
+      <path class="header" d="M605.5,63 V23 Q605.5,20 608.5,20 H805.5 Q808.5,20 808.5,23 V63 Z"/>
+      <text class="parent" x="802.5" y="37" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="707" y="52.2" text-anchor="middle">ControlArea</text>
+      <line class="separator" x1="605.5" y1="63" x2="808.5" y2="63"/>
+      <text class="attribute" x="615.5" y="79.9">+ netInterchange: ActivePower</text>
+      <text class="attribute" x="615.5" y="95.9">+ pTolerance: ActivePower</text>
+      <text class="attribute" x="615.5" y="111.9">+ type: ControlAreaTypeKind</text>
+      <rect class="outline" x="605.5" y="20" width="203" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="ControlAreaSolutionData" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/ControlAreaSolutionData">
+      <rect class="box" x="607" y="273" width="200" height="72" rx="3"/>
+      <path class="header" d="M607,303 V276 Q607,273 610,273 H804 Q807,273 807,276 V303 Z"/>
+      <text class="name" x="707" y="292.2" text-anchor="middle">ControlAreaSolutionData</text>
+      <line class="separator" x1="607" y1="303" x2="807" y2="303"/>
+      <text class="attribute" x="617" y="319.9">+ solvedInterchange: Float</text>
+      <text class="attribute" x="617" y="335.9">+ solvedLosses: Float</text>
+      <rect class="outline" x="607" y="273" width="200" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyConsumer" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/EnergyConsumer">
+      <rect class="box" x="284" y="20" width="303" height="197" rx="3"/>
+      <path class="header" d="M284,63 V23 Q284,20 287,20 H584 Q587,20 587,23 V63 Z"/>
+      <text class="parent" x="581" y="37" text-anchor="end">EnergyConnection</text>
+      <text class="name" x="435.5" y="52.2" text-anchor="middle">EnergyConsumer</text>
+      <line class="separator" x1="284" y1="63" x2="587" y2="63"/>
+      <text class="attribute" x="294" y="79.9">+ customerCount: Integer</text>
+      <text class="attribute" x="294" y="95.9">+ grounded: Boolean</text>
+      <text class="attribute" x="294" y="111.9">+ p: ActivePower</text>
+      <text class="attribute" x="294" y="127.9">+ pfixed: ActivePower</text>
+      <text class="attribute" x="294" y="143.9">+ pfixedPct: PerCent</text>
+      <text class="attribute" x="294" y="159.9">+ phaseConnection: PhaseShuntConnectionKind</text>
+      <text class="attribute" x="294" y="175.9">+ q: ReactivePower</text>
+      <text class="attribute" x="294" y="191.9">+ qfixed: ReactivePower</text>
+      <text class="attribute" x="294" y="207.9">+ qfixedPct: PerCent</text>
+      <rect class="outline" x="284" y="20" width="303" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="GeneratingUnit" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Generation/Production/GeneratingUnit">
+      <rect class="box" x="1532.5" y="20" width="327" height="645" rx="3"/>
+      <path class="header" d="M1532.5,63 V23 Q1532.5,20 1535.5,20 H1856.5 Q1859.5,20 1859.5,23 V63 Z"/>
+      <text class="parent" x="1853.5" y="37" text-anchor="end">Equipment</text>
+      <text class="name" x="1696" y="52.2" text-anchor="middle">GeneratingUnit</text>
+      <line class="separator" x1="1532.5" y1="63" x2="1859.5" y2="63"/>
+      <text class="attribute" x="1542.5" y="79.9">+ allocSpinResP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="95.9">+ autoCntrlMarginP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="111.9">+ baseP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="127.9">+ controlDeadband: ActivePower</text>
+      <text class="attribute" x="1542.5" y="143.9">+ controlPulseHigh: Seconds</text>
+      <text class="attribute" x="1542.5" y="159.9">+ controlPulseLow: Seconds</text>
+      <text class="attribute" x="1542.5" y="175.9">+ controlResponseRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="1542.5" y="191.9">+ efficiency: PerCent</text>
+      <text class="attribute" x="1542.5" y="207.9">+ genControlMode: GeneratorControlMode</text>
+      <text class="attribute" x="1542.5" y="223.9">+ genControlSource: GeneratorControlSource</text>
+      <text class="attribute" x="1542.5" y="239.9">+ governorMPL: PU</text>
+      <text class="attribute" x="1542.5" y="255.9">+ governorSCD: PerCent</text>
+      <text class="attribute" x="1542.5" y="271.9">+ highControlLimit: ActivePower</text>
+      <text class="attribute" x="1542.5" y="287.9">+ initialP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="303.9">+ longPF: Float</text>
+      <text class="attribute" x="1542.5" y="319.9">+ lowControlLimit: ActivePower</text>
+      <text class="attribute" x="1542.5" y="335.9">+ lowerRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="1542.5" y="351.9">+ maxEconomicP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="367.9">+ maxOperatingP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="383.9">+ maximumAllowableSpinningReserve: ActivePower</text>
+      <text class="attribute" x="1542.5" y="399.9">+ minEconomicP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="415.9">+ minOperatingP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="431.9">+ minimumOffTime: Seconds</text>
+      <text class="attribute" x="1542.5" y="447.9">+ modelDetail: Classification</text>
+      <text class="attribute" x="1542.5" y="463.9">+ nominalP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="479.9">+ normalPF: Float</text>
+      <text class="attribute" x="1542.5" y="495.9">+ penaltyFactor: Float</text>
+      <text class="attribute" x="1542.5" y="511.9">+ raiseRampRate: ActivePowerChangeRate</text>
+      <text class="attribute" x="1542.5" y="527.9">+ ratedGrossMaxP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="543.9">+ ratedGrossMinP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="559.9">+ ratedNetMaxP: ActivePower</text>
+      <text class="attribute" x="1542.5" y="575.9">+ shortPF: Float</text>
+      <text class="attribute" x="1542.5" y="591.9">+ startupCost: Money</text>
+      <text class="attribute" x="1542.5" y="607.9">+ startupTime: Seconds</text>
+      <text class="attribute" x="1542.5" y="623.9">+ tieLinePF: Float</text>
+      <text class="attribute" x="1542.5" y="639.9">+ totalEfficiency: PerCent</text>
+      <text class="attribute" x="1542.5" y="655.9">+ variableCost: Money</text>
+      <rect class="outline" x="1532.5" y="20" width="327" height="645" rx="3"/>
+    </g>
+    <g class="class" data-name="GeneratingUnitDynamicValues" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/GeneratingUnitDynamicValues">
+      <rect class="box" x="1576" y="817" width="240" height="136" rx="3"/>
+      <path class="header" d="M1576,847 V820 Q1576,817 1579,817 H1813 Q1816,817 1816,820 V847 Z"/>
+      <text class="name" x="1696" y="836.2" text-anchor="middle">GeneratingUnitDynamicValues</text>
+      <line class="separator" x1="1576" y1="847" x2="1816" y2="847"/>
+      <text class="attribute" x="1586" y="863.9">+ lossFactor: Float</text>
+      <text class="attribute" x="1586" y="879.9">+ mVAR: Float</text>
+      <text class="attribute" x="1586" y="895.9">+ maximumMW: Float</text>
+      <text class="attribute" x="1586" y="911.9">+ minimumMW: Float</text>
+      <text class="attribute" x="1586" y="927.9">+ mw: Float</text>
+      <text class="attribute" x="1586" y="943.9">+ sensitivity: Float</text>
+      <rect class="outline" x="1576" y="817" width="240" height="136" rx="3"/>
+    </g>
+    <g class="class" data-name="MktACLineSegment" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/MktACLineSegment">
+      <rect class="box" x="538.5" y="1194" width="161" height="51" rx="3"/>
+      <rect class="header" x="538.5" y="1194" width="161" height="51" rx="3"/>
+      <text class="parent" x="693.5" y="1215" text-anchor="end">ACLineSegment</text>
+      <text class="name" x="619" y="1230.2" text-anchor="middle">MktACLineSegment</text>
+      <rect class="outline" x="538.5" y="1194" width="161" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="MktControlArea" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/MktControlArea">
+      <rect class="box" x="640" y="161" width="134" height="38" rx="3"/>
+      <rect class="header" x="640" y="161" width="134" height="38" rx="3"/>
+      <text class="name" x="707" y="184.2" text-anchor="middle">MktControlArea</text>
+      <rect class="outline" x="640" y="161" width="134" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="MktGeneratingUnit" data-uml-href="/cim100/TC57CIM/IEC62325/MarketCommon/MktGeneratingUnit">
+      <rect class="box" x="1617" y="705" width="158" height="38" rx="3"/>
+      <rect class="header" x="1617" y="705" width="158" height="38" rx="3"/>
+      <text class="name" x="1696" y="728.2" text-anchor="middle">MktGeneratingUnit</text>
+      <rect class="outline" x="1617" y="705" width="158" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="MktPowerTransformer" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketOpCommon/MktPowerTransformer">
+      <rect class="box" x="170.8" y="1194" width="181" height="38" rx="3"/>
+      <rect class="header" x="170.8" y="1194" width="181" height="38" rx="3"/>
+      <text class="name" x="261.3" y="1217.2" text-anchor="middle">MktPowerTransformer</text>
+      <rect class="outline" x="170.8" y="1194" width="181" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="MktSeriesCompensator" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/MktSeriesCompensator">
+      <rect class="box" x="863.8" y="1194" width="188" height="38" rx="3"/>
+      <rect class="header" x="863.8" y="1194" width="188" height="38" rx="3"/>
+      <text class="name" x="957.8" y="1217.2" text-anchor="middle">MktSeriesCompensator</text>
+      <rect class="outline" x="863.8" y="1194" width="188" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="MktShuntCompensator" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/MktShuntCompensator">
+      <rect class="box" x="1147.5" y="369" width="185" height="38" rx="3"/>
+      <rect class="header" x="1147.5" y="369" width="185" height="38" rx="3"/>
+      <text class="name" x="1240" y="392.2" text-anchor="middle">MktShuntCompensator</text>
+      <rect class="outline" x="1147.5" y="369" width="185" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="MktSwitch" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/MktSwitch">
+      <rect class="box" x="1195.8" y="1181.5" width="100" height="38" rx="3"/>
+      <rect class="header" x="1195.8" y="1181.5" width="100" height="38" rx="3"/>
+      <text class="name" x="1245.8" y="1204.7" text-anchor="middle">MktSwitch</text>
+      <rect class="outline" x="1195.8" y="1181.5" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="MktTapChanger" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/MktTapChanger">
+      <rect class="box" x="893" y="273" width="134" height="38" rx="3"/>
+      <rect class="header" x="893" y="273" width="134" height="38" rx="3"/>
+      <text class="name" x="960" y="296.2" text-anchor="middle">MktTapChanger</text>
+      <rect class="outline" x="893" y="273" width="134" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="PowerTransformer" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/PowerTransformer">
+      <rect class="box" x="41" y="900" width="350" height="152" rx="3"/>
+      <path class="header" d="M41,930 V903 Q41,900 44,900 H388 Q391,900 391,903 V930 Z"/>
+      <text class="name" x="216" y="919.2" text-anchor="middle">PowerTransformer</text>
+      <line class="separator" x1="41" y1="930" x2="391" y2="930"/>
+      <text class="attribute" x="51" y="946.9">+ beforeShCircuitHighestOperatingCurrent: CurrentFlow</text>
+      <text class="attribute" x="51" y="962.9">+ beforeShCircuitHighestOperatingVoltage: Voltage</text>
+      <text class="attribute" x="51" y="978.9">+ beforeShortCircuitAnglePf: AngleDegrees</text>
+      <text class="attribute" x="51" y="994.9">+ highSideMinOperatingU: Voltage</text>
+      <text class="attribute" x="51" y="1010.9">+ isPartOfGeneratorUnit: Boolean</text>
+      <text class="attribute" x="51" y="1026.9">+ operationalValuesConsidered: Boolean</text>
+      <text class="attribute" x="51" y="1042.9">+ vectorGroup: String</text>
+      <rect class="outline" x="41" y="900" width="350" height="152" rx="3"/>
+    </g>
+    <g class="class" data-name="RegulatingCondEq" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/RegulatingCondEq">
+      <rect class="box" x="1151.5" y="20" width="177" height="69" rx="3"/>
+      <path class="header" d="M1151.5,63 V23 Q1151.5,20 1154.5,20 H1325.5 Q1328.5,20 1328.5,23 V63 Z"/>
+      <text class="parent" x="1322.5" y="37" text-anchor="end">EnergyConnection</text>
+      <text class="name" x="1240" y="52.2" text-anchor="middle">RegulatingCondEq</text>
+      <line class="separator" x1="1151.5" y1="63" x2="1328.5" y2="63"/>
+      <text class="attribute" x="1161.5" y="79.9">+ controlEnabled: Boolean</text>
+      <rect class="outline" x="1151.5" y="20" width="177" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="SeriesCompensator" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/SeriesCompensator">
+      <rect class="box" x="886.8" y="900" width="236" height="152" rx="3"/>
+      <path class="header" d="M886.8,930 V903 Q886.8,900 889.8,900 H1119.8 Q1122.8,900 1122.8,903 V930 Z"/>
+      <text class="name" x="1004.8" y="919.2" text-anchor="middle">SeriesCompensator</text>
+      <line class="separator" x1="886.8" y1="930" x2="1122.8" y2="930"/>
+      <text class="attribute" x="896.8" y="946.9">+ r: Resistance</text>
+      <text class="attribute" x="896.8" y="962.9">+ r0: Resistance</text>
+      <text class="attribute" x="896.8" y="978.9">+ varistorPresent: Boolean</text>
+      <text class="attribute" x="896.8" y="994.9">+ varistorRatedCurrent: CurrentFlow</text>
+      <text class="attribute" x="896.8" y="1010.9">+ varistorVoltageThreshold: Voltage</text>
+      <text class="attribute" x="896.8" y="1026.9">+ x: Reactance</text>
+      <text class="attribute" x="896.8" y="1042.9">+ x0: Reactance</text>
+      <rect class="outline" x="886.8" y="900" width="236" height="152" rx="3"/>
+    </g>
+    <g class="class" data-name="ShuntCompensator" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/ShuntCompensator">
+      <rect class="box" x="1088.5" y="129" width="303" height="200" rx="3"/>
+      <path class="header" d="M1088.5,159 V132 Q1088.5,129 1091.5,129 H1388.5 Q1391.5,129 1391.5,132 V159 Z"/>
+      <text class="name" x="1240" y="148.2" text-anchor="middle">ShuntCompensator</text>
+      <line class="separator" x1="1088.5" y1="159" x2="1391.5" y2="159"/>
+      <text class="attribute" x="1098.5" y="175.9">+ aVRDelay: Seconds</text>
+      <text class="attribute" x="1098.5" y="191.9">+ grounded: Boolean</text>
+      <text class="attribute" x="1098.5" y="207.9">+ maximumSections: Integer</text>
+      <text class="attribute" x="1098.5" y="223.9">+ nomU: Voltage</text>
+      <text class="attribute" x="1098.5" y="239.9">+ normalSections: Integer</text>
+      <text class="attribute" x="1098.5" y="255.9">+ phaseConnection: PhaseShuntConnectionKind</text>
+      <text class="attribute" x="1098.5" y="271.9">+ sections: Float</text>
+      <text class="attribute" x="1098.5" y="287.9">+ switchOnCount: Integer</text>
+      <text class="attribute" x="1098.5" y="303.9">+ switchOnDate: DateTime</text>
+      <text class="attribute" x="1098.5" y="319.9">+ voltageSensitivity: VoltagePerReactivePower</text>
+      <rect class="outline" x="1088.5" y="129" width="303" height="200" rx="3"/>
+    </g>
+    <g class="class" data-name="ShuntCompensatorDynamicData" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/ShuntCompensatorDynamicData">
+      <rect class="box" x="1113" y="481" width="254" height="120" rx="3"/>
+      <path class="header" d="M1113,511 V484 Q1113,481 1116,481 H1364 Q1367,481 1367,484 V511 Z"/>
+      <text class="name" x="1240" y="500.2" text-anchor="middle">ShuntCompensatorDynamicData</text>
+      <line class="separator" x1="1113" y1="511" x2="1367" y2="511"/>
+      <text class="attribute" x="1123" y="527.9">+ connectionStatus: Integer</text>
+      <text class="attribute" x="1123" y="543.9">+ desiredVoltage: Float</text>
+      <text class="attribute" x="1123" y="559.9">+ mVARInjection: Float</text>
+      <text class="attribute" x="1123" y="575.9">+ stepPosition: Integer</text>
+      <text class="attribute" x="1123" y="591.9">+ voltageRegulationStatus: Boolean</text>
+      <rect class="outline" x="1113" y="481" width="254" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="Switch" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Switch">
+      <rect class="box" x="1151.8" y="900" width="188" height="152" rx="3"/>
+      <path class="header" d="M1151.8,930 V903 Q1151.8,900 1154.8,900 H1336.8 Q1339.8,900 1339.8,903 V930 Z"/>
+      <text class="name" x="1245.8" y="919.2" text-anchor="middle">Switch</text>
+      <line class="separator" x1="1151.8" y1="930" x2="1339.8" y2="930"/>
+      <text class="attribute" x="1161.8" y="946.9">+ locked: Boolean</text>
+      <text class="attribute" x="1161.8" y="962.9">+ normalOpen: Boolean</text>
+      <text class="attribute" x="1161.8" y="978.9">+ open: Boolean</text>
+      <text class="attribute" x="1161.8" y="994.9">+ ratedCurrent: CurrentFlow</text>
+      <text class="attribute" x="1161.8" y="1010.9">+ retained: Boolean</text>
+      <text class="attribute" x="1161.8" y="1026.9">+ switchOnCount: Integer</text>
+      <text class="attribute" x="1161.8" y="1042.9">+ switchOnDate: DateTime</text>
+      <rect class="outline" x="1151.8" y="900" width="188" height="152" rx="3"/>
+    </g>
+    <g class="class" data-name="SwitchStatus" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/SwitchStatus">
+      <rect class="box" x="1135.8" y="1302" width="220" height="56" rx="3"/>
+      <path class="header" d="M1135.8,1332 V1305 Q1135.8,1302 1138.8,1302 H1352.8 Q1355.8,1302 1355.8,1305 V1332 Z"/>
+      <text class="name" x="1245.8" y="1321.2" text-anchor="middle">SwitchStatus</text>
+      <line class="separator" x1="1135.8" y1="1332" x2="1355.8" y2="1332"/>
+      <text class="attribute" x="1145.8" y="1348.9">+ switchStatus: SwitchStatusType</text>
+      <rect class="outline" x="1135.8" y="1302" width="220" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="TapChanger" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/TapChanger">
+      <rect class="box" x="864" y="20" width="192" height="213" rx="3"/>
+      <path class="header" d="M864,63 V23 Q864,20 867,20 H1053 Q1056,20 1056,23 V63 Z"/>
+      <text class="parent" x="1050" y="37" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="960" y="52.2" text-anchor="middle">TapChanger</text>
+      <line class="separator" x1="864" y1="63" x2="1056" y2="63"/>
+      <text class="attribute" x="874" y="79.9">+ controlEnabled: Boolean</text>
+      <text class="attribute" x="874" y="95.9">+ highStep: Integer</text>
+      <text class="attribute" x="874" y="111.9">+ initialDelay: Seconds</text>
+      <text class="attribute" x="874" y="127.9">+ lowStep: Integer</text>
+      <text class="attribute" x="874" y="143.9">+ ltcFlag: Boolean</text>
+      <text class="attribute" x="874" y="159.9">+ neutralStep: Integer</text>
+      <text class="attribute" x="874" y="175.9">+ neutralU: Voltage</text>
+      <text class="attribute" x="874" y="191.9">+ normalStep: Integer</text>
+      <text class="attribute" x="874" y="207.9">+ step: Float</text>
+      <text class="attribute" x="874" y="223.9">+ subsequentDelay: Seconds</text>
+      <rect class="outline" x="864" y="20" width="192" height="213" rx="3"/>
+    </g>
+    <g class="class" data-name="TapChangerDynamicData" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/TapChangerDynamicData">
+      <rect class="box" x="844" y="385" width="232" height="168" rx="3"/>
+      <path class="header" d="M844,415 V388 Q844,385 847,385 H1073 Q1076,385 1076,388 V415 Z"/>
+      <text class="name" x="960" y="404.2" text-anchor="middle">TapChangerDynamicData</text>
+      <line class="separator" x1="844" y1="415" x2="1076" y2="415"/>
+      <text class="attribute" x="854" y="431.9">+ angleRegulationStatus: Boolean</text>
+      <text class="attribute" x="854" y="447.9">+ desiredMW: Float</text>
+      <text class="attribute" x="854" y="463.9">+ desiredVoltage: Float</text>
+      <text class="attribute" x="854" y="479.9">+ maximumAngle: Float</text>
+      <text class="attribute" x="854" y="495.9">+ minimumAngle: Float</text>
+      <text class="attribute" x="854" y="511.9">+ solvedAngle: Float</text>
+      <text class="attribute" x="854" y="527.9">+ tapPosition: Float</text>
+      <text class="attribute" x="854" y="543.9">+ voltageRegulationStatus: Boolean</text>
+      <rect class="outline" x="844" y="385" width="232" height="168" rx="3"/>
+    </g>
+    <g class="class" data-name="Terminal" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Terminal">
+      <rect class="box" x="1364.8" y="906" width="148" height="69" rx="3"/>
+      <path class="header" d="M1364.8,949 V909 Q1364.8,906 1367.8,906 H1509.8 Q1512.8,906 1512.8,909 V949 Z"/>
+      <text class="parent" x="1506.8" y="923" text-anchor="end">ACDCTerminal</text>
+      <text class="name" x="1438.8" y="938.2" text-anchor="middle">Terminal</text>
+      <line class="separator" x1="1364.8" y1="949" x2="1512.8" y2="949"/>
+      <text class="attribute" x="1374.8" y="965.9">+ phases: PhaseCode</text>
+      <rect class="outline" x="1364.8" y="906" width="148" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="TopologicalNode" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Topology/TopologicalNode">
+      <rect class="box" x="1371" y="704" width="185" height="85" rx="3"/>
+      <path class="header" d="M1371,747 V707 Q1371,704 1374,704 H1553 Q1556,704 1556,707 V747 Z"/>
+      <text class="parent" x="1550" y="721" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1463.5" y="736.2" text-anchor="middle">TopologicalNode</text>
+      <line class="separator" x1="1371" y1="747" x2="1556" y2="747"/>
+      <text class="attribute" x="1381" y="763.9">+ pInjection: ActivePower</text>
+      <text class="attribute" x="1381" y="779.9">+ qInjection: ReactivePower</text>
+      <rect class="outline" x="1371" y="704" width="185" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="TransferInterface" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/TransferInterface">
+      <rect class="box" x="88" y="182" width="146" height="51" rx="3"/>
+      <rect class="header" x="88" y="182" width="146" height="51" rx="3"/>
+      <text class="parent" x="228" y="203" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="161" y="218.2" text-anchor="middle">TransferInterface</text>
+      <rect class="outline" x="88" y="182" width="146" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="TransferInterfaceSolution" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/TransferInterfaceSolution">
+      <rect class="box" x="58" y="20" width="206" height="88" rx="3"/>
+      <path class="header" d="M58,50 V23 Q58,20 61,20 H261 Q264,20 264,23 V50 Z"/>
+      <text class="name" x="161" y="39.2" text-anchor="middle">TransferInterfaceSolution</text>
+      <line class="separator" x1="58" y1="50" x2="264" y2="50"/>
+      <text class="attribute" x="68" y="66.9">+ interfaceMargin: Float</text>
+      <text class="attribute" x="68" y="82.9">+ postTransferMW: Float</text>
+      <text class="attribute" x="68" y="98.9">+ transferLimit: Float</text>
+      <rect class="outline" x="58" y="20" width="206" height="88" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="587.2" y="1151" text-anchor="end">+mktACLineSegmentEndAFlow 0..*</text>
+    <text class="label" x="587.2" y="1054" text-anchor="end">+endAFlow 0..1</text>
+    <text class="label" x="650.8" y="1166">+mktACLineSegmentEndBFlow 0..*</text>
+    <text class="label" x="621.3" y="1081">+endBFlow 0..1</text>
+    <text class="label" x="266.3" y="1187">+mktPowerTransformerEndAFlow 0..*</text>
+    <text class="label" x="538.9" y="1017" text-anchor="end">+endAFlow 0..1</text>
+    <text class="label" x="311.5" y="1166">+mktPowerTransformerEndBFlow 0..*</text>
+    <text class="label" x="563" y="1032" text-anchor="end">+endBFlow 0..1</text>
+    <text class="label" x="962.8" y="1166">+mktSeriesCompensatorEndBFlow 0..*</text>
+    <text class="label" x="669.6" y="1039">+endBFlow 0..1</text>
+    <text class="label" x="905.8" y="1188" text-anchor="end">+mktSeriresCompensatorEndAFlow 0..*</text>
+    <text class="label" x="645.5" y="1018">+endAFlow 0..1</text>
+    <text class="label" x="1409.2" y="893" text-anchor="end">+terminals 0..*</text>
+    <text class="label" x="1069.5" y="803">+conductingEquipment 1</text>
+    <text class="label" x="712" y="266">+controlAreaSolutionData 0..*</text>
+    <text class="label" x="712" y="213">+mktControlArea 0..1</text>
+    <text class="label" x="1701" y="810">+generatingUnitDynamicValues 0..*</text>
+    <text class="label" x="1701" y="757">+mktGeneratingUnit 1</text>
+    <text class="label" x="1245" y="474">+shuntCompensatorDynamicData 0..*</text>
+    <text class="label" x="1245" y="421">+mktShuntCompensator 1</text>
+    <text class="label" x="1250.8" y="1295">+switchStatus 0..*</text>
+    <text class="label" x="1250.8" y="1233.5">+mktSwitch 1</text>
+    <text class="label" x="965" y="378">+tapChangerDynamicData 0..*</text>
+    <text class="label" x="965" y="325">+mktTapChanger 1</text>
+    <text class="label" x="1468.5" y="878">+terminal 0..*</text>
+    <text class="label" x="1468.5" y="803">+topologicalNode 0..1</text>
+    <text class="label" x="166" y="175">+transferInterface 1</text>
+    <text class="label" x="156" y="121" text-anchor="end">+transferInterfaceSolution 1</text>
+  </g>
+</svg>

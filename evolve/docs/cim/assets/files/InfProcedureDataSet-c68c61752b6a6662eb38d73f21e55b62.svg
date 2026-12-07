@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1024" height="1101" viewBox="0 0 1024 1101">
+  <title>InfProcedureDataSet</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge association" data-source="ProcedureDataSet" data-target="MeasurementValue" d="M186.4,456 L186.4,330 L351.5,330 L351.5,287"/>
+    <path class="edge association" data-source="ProcedureDataSet" data-target="Procedure" d="M273.2,456 L273.2,350 L911.5,350 L911.5,307"/>
+    <path class="edge association" data-source="ProcedureDataSet" data-target="UserAttribute" d="M143,456 L143,287"/>
+    <path class="edge association" data-source="ProcedureDataSet" data-target="TransformerObservation" d="M229.8,456 L229.8,340 L627,340 L627,297"/>
+    <path class="edge generalisation" data-source="DiagnosisDataSet" data-target="ProcedureDataSet" d="M220.1,689 L208.1,689 L208.1,565 L208.1,525" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="InspectionDataSet" data-target="ProcedureDataSet" d="M220.1,853 L208.1,853 L208.1,689"/>
+    <path class="edge generalisation" data-source="MaintenanceDataSet" data-target="ProcedureDataSet" d="M220.1,937 L208.1,937 L208.1,853"/>
+    <path class="edge generalisation" data-source="TestDataSet" data-target="ProcedureDataSet" d="M220.1,1037 L208.1,1037 L208.1,937"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="DiagnosisDataSet" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/DiagnosisDataSet">
+      <rect class="box" x="220.1" y="565" width="222" height="248" rx="3"/>
+      <path class="header" d="M220.1,595 V568 Q220.1,565 223.1,565 H439.1 Q442.1,565 442.1,568 V595 Z"/>
+      <text class="name" x="331.1" y="584.2" text-anchor="middle">DiagnosisDataSet</text>
+      <line class="separator" x1="220.1" y1="595" x2="442.1" y2="595"/>
+      <text class="attribute" x="230.1" y="611.9">+ effect: String</text>
+      <text class="attribute" x="230.1" y="627.9">+ failureMode: String</text>
+      <text class="attribute" x="230.1" y="643.9">+ finalCause: String</text>
+      <text class="attribute" x="230.1" y="659.9">+ finalCode: String</text>
+      <text class="attribute" x="230.1" y="675.9">+ finalOrigin: String</text>
+      <text class="attribute" x="230.1" y="691.9">+ finalRemark: String</text>
+      <text class="attribute" x="230.1" y="707.9">+ phaseCode: PhaseCode</text>
+      <text class="attribute" x="230.1" y="723.9">+ preliminaryCode: String</text>
+      <text class="attribute" x="230.1" y="739.9">+ preliminaryDateTime: DateTime</text>
+      <text class="attribute" x="230.1" y="755.9">+ preliminaryRemark: String</text>
+      <text class="attribute" x="230.1" y="771.9">+ rootCause: String</text>
+      <text class="attribute" x="230.1" y="787.9">+ rootOrigin: String</text>
+      <text class="attribute" x="230.1" y="803.9">+ rootRemark: String</text>
+      <rect class="outline" x="220.1" y="565" width="222" height="248" rx="3"/>
+    </g>
+    <g class="class" data-name="InspectionDataSet" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/InspectionDataSet">
+      <rect class="box" x="220.1" y="825" width="178" height="56" rx="3"/>
+      <path class="header" d="M220.1,855 V828 Q220.1,825 223.1,825 H395.1 Q398.1,825 398.1,828 V855 Z"/>
+      <text class="name" x="309.1" y="844.2" text-anchor="middle">InspectionDataSet</text>
+      <line class="separator" x1="220.1" y1="855" x2="398.1" y2="855"/>
+      <text class="attribute" x="230.1" y="871.9">+ locationCondition: String</text>
+      <rect class="outline" x="220.1" y="825" width="178" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="MaintenanceDataSet" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/MaintenanceDataSet">
+      <rect class="box" x="220.1" y="893" width="170" height="88" rx="3"/>
+      <path class="header" d="M220.1,923 V896 Q220.1,893 223.1,893 H387.1 Q390.1,893 390.1,896 V923 Z"/>
+      <text class="name" x="305.1" y="912.2" text-anchor="middle">MaintenanceDataSet</text>
+      <line class="separator" x1="220.1" y1="923" x2="390.1" y2="923"/>
+      <text class="attribute" x="230.1" y="939.9">+ conditionAfter: String</text>
+      <text class="attribute" x="230.1" y="955.9">+ conditionBefore: String</text>
+      <text class="attribute" x="230.1" y="971.9">+ maintCode: String</text>
+      <rect class="outline" x="220.1" y="893" width="170" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="MeasurementValue" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Meas/MeasurementValue">
+      <rect class="box" x="261.5" y="202" width="180" height="85" rx="3"/>
+      <path class="header" d="M261.5,245 V205 Q261.5,202 264.5,202 H438.5 Q441.5,202 441.5,205 V245 Z"/>
+      <text class="parent" x="435.5" y="219" text-anchor="end">IOPoint</text>
+      <text class="name" x="351.5" y="234.2" text-anchor="middle">MeasurementValue</text>
+      <line class="separator" x1="261.5" y1="245" x2="441.5" y2="245"/>
+      <text class="attribute" x="271.5" y="261.9">+ sensorAccuracy: PerCent</text>
+      <text class="attribute" x="271.5" y="277.9">+ timeStamp: DateTime</text>
+      <rect class="outline" x="261.5" y="202" width="180" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="Procedure" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Procedure">
+      <rect class="box" x="822" y="206" width="179" height="101" rx="3"/>
+      <path class="header" d="M822,249 V209 Q822,206 825,206 H998 Q1001,206 1001,209 V249 Z"/>
+      <text class="parent" x="995" y="223" text-anchor="end">Document</text>
+      <text class="name" x="911.5" y="238.2" text-anchor="middle">Procedure</text>
+      <line class="separator" x1="822" y1="249" x2="1001" y2="249"/>
+      <text class="attribute" x="832" y="265.9">+ instruction: String</text>
+      <text class="attribute" x="832" y="281.9">+ kind: ProcedureKind</text>
+      <text class="attribute" x="832" y="297.9">+ sequenceNumber: String</text>
+      <rect class="outline" x="822" y="206" width="179" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="ProcedureDataSet" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/ProcedureDataSet">
+      <rect class="box" x="99.6" y="456" width="217" height="69" rx="3"/>
+      <path class="header" d="M99.6,499 V459 Q99.6,456 102.6,456 H313.6 Q316.6,456 316.6,459 V499 Z"/>
+      <text class="parent" x="310.6" y="473" text-anchor="end">Document</text>
+      <text class="name" x="208.1" y="488.2" text-anchor="middle">ProcedureDataSet</text>
+      <line class="separator" x1="99.6" y1="499" x2="316.6" y2="499"/>
+      <text class="attribute" x="109.6" y="515.9">+ completedDateTime: DateTime</text>
+      <rect class="outline" x="99.6" y="456" width="217" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="TestDataSet" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/TestDataSet">
+      <rect class="box" x="220.1" y="993" width="247" height="88" rx="3"/>
+      <path class="header" d="M220.1,1023 V996 Q220.1,993 223.1,993 H464.1 Q467.1,993 467.1,996 V1023 Z"/>
+      <text class="name" x="343.6" y="1012.2" text-anchor="middle">TestDataSet</text>
+      <line class="separator" x1="220.1" y1="1023" x2="467.1" y2="1023"/>
+      <text class="attribute" x="230.1" y="1039.9">+ conclusion: String</text>
+      <text class="attribute" x="230.1" y="1055.9">+ specimenID: String</text>
+      <text class="attribute" x="230.1" y="1071.9">+ specimenToLabDateTime: DateTime</text>
+      <rect class="outline" x="220.1" y="993" width="247" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="TransformerObservation" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfAssets/TransformerObservation">
+      <rect class="box" x="517.5" y="20" width="219" height="277" rx="3"/>
+      <path class="header" d="M517.5,63 V23 Q517.5,20 520.5,20 H733.5 Q736.5,20 736.5,23 V63 Z"/>
+      <text class="parent" x="730.5" y="37" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="627" y="52.2" text-anchor="middle">TransformerObservation</text>
+      <line class="separator" x1="517.5" y1="63" x2="736.5" y2="63"/>
+      <text class="attribute" x="527.5" y="79.9">+ bushingTemp: Temperature</text>
+      <text class="attribute" x="527.5" y="95.9">+ dga: String</text>
+      <text class="attribute" x="527.5" y="111.9">+ freqResp: String</text>
+      <text class="attribute" x="527.5" y="127.9">+ furfuralDP: String</text>
+      <text class="attribute" x="527.5" y="143.9">+ hotSpotTemp: Temperature</text>
+      <text class="attribute" x="527.5" y="159.9">+ oilColor: String</text>
+      <text class="attribute" x="527.5" y="175.9">+ oilDielectricStrength: Voltage</text>
+      <text class="attribute" x="527.5" y="191.9">+ oilIFT: String</text>
+      <text class="attribute" x="527.5" y="207.9">+ oilLevel: String</text>
+      <text class="attribute" x="527.5" y="223.9">+ oilNeutralizationNumber: String</text>
+      <text class="attribute" x="527.5" y="239.9">+ pumpVibration: String</text>
+      <text class="attribute" x="527.5" y="255.9">+ status: Status</text>
+      <text class="attribute" x="527.5" y="271.9">+ topOilTemp: Temperature</text>
+      <text class="attribute" x="527.5" y="287.9">+ waterContent: String</text>
+      <rect class="outline" x="517.5" y="20" width="219" height="277" rx="3"/>
+    </g>
+    <g class="class" data-name="UserAttribute" data-uml-href="/cim100/TC57CIM/IEC61968/Common/UserAttribute">
+      <rect class="box" x="49.5" y="199" width="187" height="88" rx="3"/>
+      <path class="header" d="M49.5,229 V202 Q49.5,199 52.5,199 H233.5 Q236.5,199 236.5,202 V229 Z"/>
+      <text class="name" x="143" y="218.2" text-anchor="middle">UserAttribute</text>
+      <line class="separator" x1="49.5" y1="229" x2="236.5" y2="229"/>
+      <text class="attribute" x="59.5" y="245.9">+ name: String</text>
+      <text class="attribute" x="59.5" y="261.9">+ sequenceNumber: Integer</text>
+      <text class="attribute" x="59.5" y="277.9">+ value: StringQuantity</text>
+      <rect class="outline" x="49.5" y="199" width="187" height="88" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="181.4" y="435" text-anchor="end">+procedureDataSet 0..*</text>
+    <text class="label" x="356.5" y="301">+measurementValue 0..*</text>
+    <text class="label" x="278.2" y="386">+procedureDataSets 0..*</text>
+    <text class="label" x="916.5" y="321">+procedure 0..1</text>
+    <text class="label" x="138" y="450" text-anchor="end">+procedureDataSets 0..*</text>
+    <text class="label" x="148" y="301">+properties 0..*</text>
+    <text class="label" x="234.8" y="407">+procedureDataSets 0..*</text>
+    <text class="label" x="632" y="311">+transformerObservations 0..*</text>
+  </g>
+</svg>

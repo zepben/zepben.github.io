@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1904" height="2034" viewBox="0 0 1904 2034">
+  <title>UnplannedOutageModel</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="EquipmentFault" data-target="Fault" d="M1535.9,1895 L1535.9,1852 L1396.6,1852 L1396.6,1826" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Incident" data-target="Document" d="M1758.5,980 L1758.5,249" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="LineFault" data-target="Fault" d="M1396.6,1954 L1396.6,1852"/>
+    <path class="edge generalisation" data-source="Outage" data-target="Document" d="M1591.3,318 L1591.3,275 L1758.5,275"/>
+    <path class="edge generalisation" data-source="UnplannedOutage" data-target="Outage" d="M1591.3,644 L1591.3,534" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="UsagePointLocation" data-target="Location" d="M1264.5,931 L1264.5,831" marker-end="url(#uml-generalisation)"/>
+    <path class="edge association" data-source="LineFault" data-target="ACLineSegment" d="M1330.1,1954 L1232.2,1868"/>
+    <path class="edge association" data-source="Customer" data-target="Customer" d="M691.5,811 L681.5,811 L681.5,756 L691.5,756"/>
+    <path class="edge association" data-source="CustomerAgreement" data-target="Customer" d="M766,940 L766,866"/>
+    <path class="edge association" data-source="UsagePoint" data-target="CustomerAgreement" d="M1213.8,1220 L1213.8,1084 L766,1084 L766,1041"/>
+    <path class="edge association" data-source="Fault" data-target="Equipment" d="M1374.7,1709 L1374.7,1635 L548.5,1635 L548.5,1525 L501.8,1525 L501.8,190"/>
+    <path class="edge association" data-source="Outage" data-target="Equipment" d="M1412.6,386 L675,166"/>
+    <path class="edge association" data-source="UsagePoint" data-target="Equipment" d="M1061.8,1220 L1061.8,1114 L559.5,1114 L559.5,190"/>
+    <path class="edge association" data-source="EquipmentFault" data-target="Terminal" d="M1580.9,1895 L1580.9,1614"/>
+    <path class="edge association" data-source="Fault" data-target="FaultCauseType" d="M1330.9,1709 L1330.9,1645 L411.5,1645 L411.5,1602"/>
+    <path class="edge association" data-source="Fault" data-target="Location" d="M1418.5,1709 L1418.5,905 L1314.7,905 L1314.7,831"/>
+    <path class="edge association" data-source="Fault" data-target="Outage" d="M1462.3,1709 L1462.3,618 L1546.6,618 L1546.6,534"/>
+    <path class="edge association" data-source="Incident" data-target="Location" d="M1680.9,980 L1466.1,844.1 A4.5,4.5 0 0 0 1458.5,839.3 L1415.1,811.9"/>
+    <path class="edge association" data-source="Incident" data-target="Outage" d="M1736.3,980 L1736.3,618 L1636,618 L1636,534"/>
+    <path class="edge association" data-source="Incident" data-target="UnplannedOutage" d="M1714.1,980 L1714.1,775 L1591.3,775 L1591.3,732"/>
+    <path class="edge association" data-source="PositionPoint" data-target="Location" d="M1092.9,938 L1195.3,831"/>
+    <path class="edge association" data-source="UsagePoint" data-target="Outage" d="M1112.5,1220 L1112.5,1104 L570.5,1104 L570.5,598 L1457.3,598 L1457.3,534"/>
+    <path class="edge association" data-source="UsagePoint" data-target="Outage" d="M1163.2,1220 L1163.2,1094 L581.5,1094 L581.5,608 L1502,608 L1502,534"/>
+    <path class="edge association" data-source="SwitchPhase" data-target="Switch" d="M131,412 L131,338"/>
+    <path class="edge association" data-source="UsagePoint" data-target="UsagePointLocation" d="M1264.5,1220 L1264.5,1019"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="ACLineSegment" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/ACLineSegment">
+      <rect class="box" x="978.1" y="1671" width="284" height="197" rx="3"/>
+      <path class="header" d="M978.1,1714 V1674 Q978.1,1671 981.1,1671 H1259.1 Q1262.1,1671 1262.1,1674 V1714 Z"/>
+      <text class="parent" x="1256.1" y="1688" text-anchor="end">Conductor</text>
+      <text class="name" x="1120.1" y="1703.2" text-anchor="middle">ACLineSegment</text>
+      <line class="separator" x1="978.1" y1="1714" x2="1262.1" y2="1714"/>
+      <text class="attribute" x="988.1" y="1730.9">+ b0ch: Susceptance</text>
+      <text class="attribute" x="988.1" y="1746.9">+ bch: Susceptance</text>
+      <text class="attribute" x="988.1" y="1762.9">+ g0ch: Conductance</text>
+      <text class="attribute" x="988.1" y="1778.9">+ gch: Conductance</text>
+      <text class="attribute" x="988.1" y="1794.9">+ r: Resistance</text>
+      <text class="attribute" x="988.1" y="1810.9">+ r0: Resistance</text>
+      <text class="attribute" x="988.1" y="1826.9">+ shortCircuitEndTemperature: Temperature</text>
+      <text class="attribute" x="988.1" y="1842.9">+ x: Reactance</text>
+      <text class="attribute" x="988.1" y="1858.9">+ x0: Reactance</text>
+      <rect class="outline" x="978.1" y="1671" width="284" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="Customer" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/Customer">
+      <rect class="box" x="691.5" y="701" width="149" height="165" rx="3"/>
+      <path class="header" d="M691.5,744 V704 Q691.5,701 694.5,701 H837.5 Q840.5,701 840.5,704 V744 Z"/>
+      <text class="parent" x="834.5" y="718" text-anchor="end">OrganisationRole</text>
+      <text class="name" x="766" y="733.2" text-anchor="middle">Customer</text>
+      <line class="separator" x1="691.5" y1="744" x2="840.5" y2="744"/>
+      <text class="attribute" x="701.5" y="760.9">+ kind: CustomerKind</text>
+      <text class="attribute" x="701.5" y="776.9">+ locale: String</text>
+      <text class="attribute" x="701.5" y="792.9">+ priority: Priority</text>
+      <text class="attribute" x="701.5" y="808.9">+ pucNumber: String</text>
+      <text class="attribute" x="701.5" y="824.9">+ specialNeed: String</text>
+      <text class="attribute" x="701.5" y="840.9">+ status: Status</text>
+      <text class="attribute" x="701.5" y="856.9">+ vip: Boolean</text>
+      <rect class="outline" x="691.5" y="701" width="149" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="CustomerAgreement" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/CustomerAgreement">
+      <rect class="box" x="667" y="940" width="198" height="101" rx="3"/>
+      <path class="header" d="M667,983 V943 Q667,940 670,940 H862 Q865,940 865,943 V983 Z"/>
+      <text class="parent" x="859" y="957" text-anchor="end">Agreement</text>
+      <text class="name" x="766" y="972.2" text-anchor="middle">CustomerAgreement</text>
+      <line class="separator" x1="667" y1="983" x2="865" y2="983"/>
+      <text class="attribute" x="677" y="999.9">+ isPrePay: Boolean</text>
+      <text class="attribute" x="677" y="1015.9">+ loadMgmt: String</text>
+      <text class="attribute" x="677" y="1031.9">+ shutOffDateTime: DateTime</text>
+      <rect class="outline" x="667" y="940" width="198" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="Document" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Document">
+      <rect class="box" x="1633" y="20" width="251" height="229" rx="3"/>
+      <path class="header" d="M1633,63 V23 Q1633,20 1636,20 H1881 Q1884,20 1884,23 V63 Z"/>
+      <text class="parent" x="1878" y="37" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1758.5" y="52.2" text-anchor="middle">Document</text>
+      <line class="separator" x1="1633" y1="63" x2="1884" y2="63"/>
+      <text class="attribute" x="1643" y="79.9">+ authorName: String</text>
+      <text class="attribute" x="1643" y="95.9">+ comment: String</text>
+      <text class="attribute" x="1643" y="111.9">+ createdDateTime: DateTime</text>
+      <text class="attribute" x="1643" y="127.9">+ docStatus: Status</text>
+      <text class="attribute" x="1643" y="143.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="1643" y="159.9">+ lastModifiedDateTime: DateTime</text>
+      <text class="attribute" x="1643" y="175.9">+ revisionNumber: String</text>
+      <text class="attribute" x="1643" y="191.9">+ status: Status</text>
+      <text class="attribute" x="1643" y="207.9">+ subject: String</text>
+      <text class="attribute" x="1643" y="223.9">+ title: String</text>
+      <text class="attribute" x="1643" y="239.9">+ type: String</text>
+      <rect class="outline" x="1633" y="20" width="251" height="229" rx="3"/>
+    </g>
+    <g class="class" data-name="Equipment" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Equipment">
+      <rect class="box" x="444" y="73" width="231" height="117" rx="3"/>
+      <path class="header" d="M444,116 V76 Q444,73 447,73 H672 Q675,73 675,76 V116 Z"/>
+      <text class="parent" x="669" y="90" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="559.5" y="105.2" text-anchor="middle">Equipment</text>
+      <line class="separator" x1="444" y1="116" x2="675" y2="116"/>
+      <text class="attribute" x="454" y="132.9">+ aggregate: Boolean</text>
+      <text class="attribute" x="454" y="148.9">+ inService: Boolean</text>
+      <text class="attribute" x="454" y="164.9">+ networkAnalysisEnabled: Boolean</text>
+      <text class="attribute" x="454" y="180.9">+ normallyInService: Boolean</text>
+      <rect class="outline" x="444" y="73" width="231" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="EquipmentFault" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Faults/EquipmentFault">
+      <rect class="box" x="1490.9" y="1895" width="135" height="38" rx="3"/>
+      <rect class="header" x="1490.9" y="1895" width="135" height="38" rx="3"/>
+      <text class="name" x="1558.4" y="1918.2" text-anchor="middle">EquipmentFault</text>
+      <rect class="outline" x="1490.9" y="1895" width="135" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Fault" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Faults/Fault">
+      <rect class="box" x="1287.1" y="1709" width="219" height="117" rx="3"/>
+      <path class="header" d="M1287.1,1752 V1712 Q1287.1,1709 1290.1,1709 H1503.1 Q1506.1,1709 1506.1,1712 V1752 Z"/>
+      <text class="parent" x="1500.1" y="1726" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1396.6" y="1741.2" text-anchor="middle">Fault</text>
+      <line class="separator" x1="1287.1" y1="1752" x2="1506.1" y2="1752"/>
+      <text class="attribute" x="1297.1" y="1768.9">+ impedance: FaultImpedance</text>
+      <text class="attribute" x="1297.1" y="1784.9">+ kind: PhaseConnectedFaultKind</text>
+      <text class="attribute" x="1297.1" y="1800.9">+ occurredDateTime: DateTime</text>
+      <text class="attribute" x="1297.1" y="1816.9">+ phases: PhaseCode</text>
+      <rect class="outline" x="1287.1" y="1709" width="219" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="FaultCauseType" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Faults/FaultCauseType">
+      <rect class="box" x="344" y="1551" width="135" height="51" rx="3"/>
+      <rect class="header" x="344" y="1551" width="135" height="51" rx="3"/>
+      <text class="parent" x="473" y="1572" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="411.5" y="1587.2" text-anchor="middle">FaultCauseType</text>
+      <rect class="outline" x="344" y="1551" width="135" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="FaultImpedance" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Faults/FaultImpedance">
+      <rect class="box" x="20" y="20" width="173" height="104" rx="3"/>
+      <path class="header" d="M20,50 V23 Q20,20 23,20 H190 Q193,20 193,23 V50 Z"/>
+      <text class="name" x="106.5" y="39.2" text-anchor="middle">FaultImpedance</text>
+      <line class="separator" x1="20" y1="50" x2="193" y2="50"/>
+      <text class="attribute" x="30" y="66.9">+ rGround: Resistance</text>
+      <text class="attribute" x="30" y="82.9">+ rLineToLine: Resistance</text>
+      <text class="attribute" x="30" y="98.9">+ xGround: Reactance</text>
+      <text class="attribute" x="30" y="114.9">+ xLineToLine: Reactance</text>
+      <rect class="outline" x="20" y="20" width="173" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="Incident" data-uml-href="/cim100/TC57CIM/IEC61968/Operations/Incident">
+      <rect class="box" x="1669.7" y="980" width="111" height="56" rx="3"/>
+      <path class="header" d="M1669.7,1010 V983 Q1669.7,980 1672.7,980 H1777.7 Q1780.7,980 1780.7,983 V1010 Z"/>
+      <text class="name" x="1725.2" y="999.2" text-anchor="middle">Incident</text>
+      <line class="separator" x1="1669.7" y1="1010" x2="1780.7" y2="1010"/>
+      <text class="attribute" x="1679.7" y="1026.9">+ cause: String</text>
+      <rect class="outline" x="1669.7" y="980" width="111" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="LineFault" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Faults/LineFault">
+      <rect class="box" x="1257.9" y="1954" width="208" height="56" rx="3"/>
+      <path class="header" d="M1257.9,1984 V1957 Q1257.9,1954 1260.9,1954 H1462.9 Q1465.9,1954 1465.9,1957 V1984 Z"/>
+      <text class="name" x="1361.9" y="1973.2" text-anchor="middle">LineFault</text>
+      <line class="separator" x1="1257.9" y1="1984" x2="1465.9" y2="1984"/>
+      <text class="attribute" x="1267.9" y="2000.9">+ lengthFromTerminal1: Length</text>
+      <rect class="outline" x="1257.9" y="1954" width="208" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="Location" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Location">
+      <rect class="box" x="1164.1" y="634" width="251" height="197" rx="3"/>
+      <path class="header" d="M1164.1,677 V637 Q1164.1,634 1167.1,634 H1412.1 Q1415.1,634 1415.1,637 V677 Z"/>
+      <text class="parent" x="1409.1" y="651" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1289.6" y="666.2" text-anchor="middle">Location</text>
+      <line class="separator" x1="1164.1" y1="677" x2="1415.1" y2="677"/>
+      <text class="attribute" x="1174.1" y="693.9">+ direction: String</text>
+      <text class="attribute" x="1174.1" y="709.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="1174.1" y="725.9">+ geoInfoReference: String</text>
+      <text class="attribute" x="1174.1" y="741.9">+ mainAddress: StreetAddress</text>
+      <text class="attribute" x="1174.1" y="757.9">+ phone1: TelephoneNumber</text>
+      <text class="attribute" x="1174.1" y="773.9">+ phone2: TelephoneNumber</text>
+      <text class="attribute" x="1174.1" y="789.9">+ secondaryAddress: StreetAddress</text>
+      <text class="attribute" x="1174.1" y="805.9">+ status: Status</text>
+      <text class="attribute" x="1174.1" y="821.9">+ type: String</text>
+      <rect class="outline" x="1164.1" y="634" width="251" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="Outage" data-uml-href="/cim100/TC57CIM/IEC61968/Operations/Outage">
+      <rect class="box" x="1412.6" y="318" width="268" height="216" rx="3"/>
+      <path class="header" d="M1412.6,348 V321 Q1412.6,318 1415.6,318 H1677.6 Q1680.6,318 1680.6,321 V348 Z"/>
+      <text class="name" x="1546.6" y="337.2" text-anchor="middle">Outage</text>
+      <line class="separator" x1="1412.6" y1="348" x2="1680.6" y2="348"/>
+      <text class="attribute" x="1422.6" y="364.9">+ actualPeriod: DateTimeInterval</text>
+      <text class="attribute" x="1422.6" y="380.9">+ communityDescriptor: String</text>
+      <text class="attribute" x="1422.6" y="396.9">+ customersRestored: Integer</text>
+      <text class="attribute" x="1422.6" y="412.9">+ estimatedPeriod: DateTimeInterval</text>
+      <text class="attribute" x="1422.6" y="428.9">+ metersAffected: Integer</text>
+      <text class="attribute" x="1422.6" y="444.9">+ originalCustomersServed: Integer</text>
+      <text class="attribute" x="1422.6" y="460.9">+ originalMetersAffected: Integer</text>
+      <text class="attribute" x="1422.6" y="476.9">+ outageKind: OutageStatusKind</text>
+      <text class="attribute" x="1422.6" y="492.9">+ statusKind: CrewStatusKind</text>
+      <text class="attribute" x="1422.6" y="508.9">+ summary: ServicePointOutageSummary</text>
+      <text class="attribute" x="1422.6" y="524.9">+ utilityDisclaimer: String</text>
+      <rect class="outline" x="1412.6" y="318" width="268" height="216" rx="3"/>
+    </g>
+    <g class="class" data-name="OutageStatusKind" data-uml-href="/cim100/TC57CIM/IEC61968/Operations/OutageStatusKind">
+      <rect class="box" x="213" y="20" width="152" height="133" rx="3"/>
+      <path class="header" d="M213,63 V23 Q213,20 216,20 H362 Q365,20 365,23 V63 Z"/>
+      <text class="stereotype" x="289" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="289" y="52.2" text-anchor="middle">OutageStatusKind</text>
+      <line class="separator" x1="213" y1="63" x2="365" y2="63"/>
+      <text class="attribute" x="223" y="79.9">closed</text>
+      <text class="attribute" x="223" y="95.9">confirmed</text>
+      <text class="attribute" x="223" y="111.9">partiallyRestored</text>
+      <text class="attribute" x="223" y="127.9">predicted</text>
+      <text class="attribute" x="223" y="143.9">restored</text>
+      <rect class="outline" x="213" y="20" width="152" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="PositionPoint" data-uml-href="/cim100/TC57CIM/IEC61968/Common/PositionPoint">
+      <rect class="box" x="942" y="938" width="187" height="120" rx="3"/>
+      <path class="header" d="M942,968 V941 Q942,938 945,938 H1126 Q1129,938 1129,941 V968 Z"/>
+      <text class="name" x="1035.5" y="957.2" text-anchor="middle">PositionPoint</text>
+      <line class="separator" x1="942" y1="968" x2="1129" y2="968"/>
+      <text class="attribute" x="952" y="984.9">+ groupNumber: Integer</text>
+      <text class="attribute" x="952" y="1000.9">+ sequenceNumber: Integer</text>
+      <text class="attribute" x="952" y="1016.9">+ xPosition: String</text>
+      <text class="attribute" x="952" y="1032.9">+ yPosition: String</text>
+      <text class="attribute" x="952" y="1048.9">+ zPosition: String</text>
+      <rect class="outline" x="942" y="938" width="187" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="Switch" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Switch">
+      <rect class="box" x="37" y="173" width="188" height="165" rx="3"/>
+      <path class="header" d="M37,216 V176 Q37,173 40,173 H222 Q225,173 225,176 V216 Z"/>
+      <text class="parent" x="219" y="190" text-anchor="end">ConductingEquipment</text>
+      <text class="name" x="131" y="205.2" text-anchor="middle">Switch</text>
+      <line class="separator" x1="37" y1="216" x2="225" y2="216"/>
+      <text class="attribute" x="47" y="232.9">+ locked: Boolean</text>
+      <text class="attribute" x="47" y="248.9">+ normalOpen: Boolean</text>
+      <text class="attribute" x="47" y="264.9">+ open: Boolean</text>
+      <text class="attribute" x="47" y="280.9">+ ratedCurrent: CurrentFlow</text>
+      <text class="attribute" x="47" y="296.9">+ retained: Boolean</text>
+      <text class="attribute" x="47" y="312.9">+ switchOnCount: Integer</text>
+      <text class="attribute" x="47" y="328.9">+ switchOnDate: DateTime</text>
+      <rect class="outline" x="37" y="173" width="188" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="SwitchPhase" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/SwitchPhase">
+      <rect class="box" x="28" y="412" width="206" height="133" rx="3"/>
+      <path class="header" d="M28,455 V415 Q28,412 31,412 H231 Q234,412 234,415 V455 Z"/>
+      <text class="parent" x="228" y="429" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="131" y="444.2" text-anchor="middle">SwitchPhase</text>
+      <line class="separator" x1="28" y1="455" x2="234" y2="455"/>
+      <text class="attribute" x="38" y="471.9">+ closed: Boolean</text>
+      <text class="attribute" x="38" y="487.9">+ normalOpen: Boolean</text>
+      <text class="attribute" x="38" y="503.9">+ phaseSide1: SinglePhaseKind</text>
+      <text class="attribute" x="38" y="519.9">+ phaseSide2: SinglePhaseKind</text>
+      <text class="attribute" x="38" y="535.9">+ ratedCurrent: CurrentFlow</text>
+      <rect class="outline" x="28" y="412" width="206" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="Terminal" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Terminal">
+      <rect class="box" x="1506.9" y="1545" width="148" height="69" rx="3"/>
+      <path class="header" d="M1506.9,1588 V1548 Q1506.9,1545 1509.9,1545 H1651.9 Q1654.9,1545 1654.9,1548 V1588 Z"/>
+      <text class="parent" x="1648.9" y="1562" text-anchor="end">ACDCTerminal</text>
+      <text class="name" x="1580.9" y="1577.2" text-anchor="middle">Terminal</text>
+      <line class="separator" x1="1506.9" y1="1588" x2="1654.9" y2="1588"/>
+      <text class="attribute" x="1516.9" y="1604.9">+ phases: PhaseCode</text>
+      <rect class="outline" x="1506.9" y="1545" width="148" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="UnplannedOutage" data-uml-href="/cim100/TC57CIM/IEC61968/Operations/UnplannedOutage">
+      <rect class="box" x="1488.3" y="644" width="206" height="88" rx="3"/>
+      <path class="header" d="M1488.3,674 V647 Q1488.3,644 1491.3,644 H1691.3 Q1694.3,644 1694.3,647 V674 Z"/>
+      <text class="name" x="1591.3" y="663.2" text-anchor="middle">UnplannedOutage</text>
+      <line class="separator" x1="1488.3" y1="674" x2="1694.3" y2="674"/>
+      <text class="attribute" x="1498.3" y="690.9">+ cause: String</text>
+      <text class="attribute" x="1498.3" y="706.9">+ causeKind: OutageCauseKind</text>
+      <text class="attribute" x="1498.3" y="722.9">+ reportedStartTime: DateTime</text>
+      <rect class="outline" x="1488.3" y="644" width="206" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="UsagePoint" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/UsagePoint">
+      <rect class="box" x="1011.2" y="1220" width="304" height="389" rx="3"/>
+      <path class="header" d="M1011.2,1263 V1223 Q1011.2,1220 1014.2,1220 H1312.2 Q1315.2,1220 1315.2,1223 V1263 Z"/>
+      <text class="parent" x="1309.2" y="1237" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1163.2" y="1252.2" text-anchor="middle">UsagePoint</text>
+      <line class="separator" x1="1011.2" y1="1263" x2="1315.2" y2="1263"/>
+      <text class="attribute" x="1021.2" y="1279.9">+ amiBillingReady: AmiBillingReadyKind</text>
+      <text class="attribute" x="1021.2" y="1295.9">+ checkBilling: Boolean</text>
+      <text class="attribute" x="1021.2" y="1311.9">+ connectionCategory: String</text>
+      <text class="attribute" x="1021.2" y="1327.9">+ connectionState: UsagePointConnectedKind</text>
+      <text class="attribute" x="1021.2" y="1343.9">+ disconnectionMethod: String</text>
+      <text class="attribute" x="1021.2" y="1359.9">+ estimatedLoad: CurrentFlow</text>
+      <text class="attribute" x="1021.2" y="1375.9">+ grounded: Boolean</text>
+      <text class="attribute" x="1021.2" y="1391.9">+ isSdp: Boolean</text>
+      <text class="attribute" x="1021.2" y="1407.9">+ isVirtual: Boolean</text>
+      <text class="attribute" x="1021.2" y="1423.9">+ minimalUsageExpected: Boolean</text>
+      <text class="attribute" x="1021.2" y="1439.9">+ nominalServiceVoltage: Voltage</text>
+      <text class="attribute" x="1021.2" y="1455.9">+ outageRegion: String</text>
+      <text class="attribute" x="1021.2" y="1471.9">+ phaseCode: PhaseCode</text>
+      <text class="attribute" x="1021.2" y="1487.9">+ phaseCount: Integer</text>
+      <text class="attribute" x="1021.2" y="1503.9">+ physicalConnectionCapacity: DecimalQuantity</text>
+      <text class="attribute" x="1021.2" y="1519.9">+ ratedCurrent: CurrentFlow</text>
+      <text class="attribute" x="1021.2" y="1535.9">+ ratedPower: ActivePower</text>
+      <text class="attribute" x="1021.2" y="1551.9">+ readCycle: String</text>
+      <text class="attribute" x="1021.2" y="1567.9">+ readRoute: String</text>
+      <text class="attribute" x="1021.2" y="1583.9">+ serviceDeliveryRemark: String</text>
+      <text class="attribute" x="1021.2" y="1599.9">+ servicePriority: String</text>
+      <rect class="outline" x="1011.2" y="1220" width="304" height="389" rx="3"/>
+    </g>
+    <g class="class" data-name="UsagePointLocation" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/UsagePointLocation">
+      <rect class="box" x="1171.5" y="931" width="186" height="88" rx="3"/>
+      <path class="header" d="M1171.5,961 V934 Q1171.5,931 1174.5,931 H1354.5 Q1357.5,931 1357.5,934 V961 Z"/>
+      <text class="name" x="1264.5" y="950.2" text-anchor="middle">UsagePointLocation</text>
+      <line class="separator" x1="1171.5" y1="961" x2="1357.5" y2="961"/>
+      <text class="attribute" x="1181.5" y="977.9">+ accessMethod: String</text>
+      <text class="attribute" x="1181.5" y="993.9">+ remark: String</text>
+      <text class="attribute" x="1181.5" y="1009.9">+ siteAccessProblem: String</text>
+      <rect class="outline" x="1171.5" y="931" width="186" height="88" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="1311" y="1930.3">+lineFaults 0..*</text>
+    <text class="label" x="1232.5" y="1882.2" text-anchor="end">+acLineSegment 0..1</text>
+    <text class="label" x="677.5" y="741.5" text-anchor="end">+customer 0..*</text>
+    <text class="label" x="677.5" y="724.5" text-anchor="end">+customer 0..1</text>
+    <text class="label" x="771" y="933">+customerAgreements 0..*</text>
+    <text class="label" x="771" y="880">+customer 1</text>
+    <text class="label" x="1218.8" y="1171">+usagePoints 0..*</text>
+    <text class="label" x="771" y="1055">+customerAgreement 0..1</text>
+    <text class="label" x="1379.7" y="1681">+faults 0..*</text>
+    <text class="label" x="496.8" y="203" text-anchor="end">+faultyEquipment 0..1</text>
+    <text class="label" x="1408.9" y="398" text-anchor="end">+outages 0..*</text>
+    <text class="label" x="678.7" y="160.9">+equipments 0..*</text>
+    <text class="label" x="1056.8" y="1214" text-anchor="end">+usagePoints 0..*</text>
+    <text class="label" x="564.5" y="225">+equipments 0..*</text>
+    <text class="label" x="1585.9" y="1888">+equipmentFaults 0..*</text>
+    <text class="label" x="1585.9" y="1628">+terminal 0..1</text>
+    <text class="label" x="1325.9" y="1703" text-anchor="end">+faults 0..*</text>
+    <text class="label" x="416.5" y="1616">+faultCauseTypes 0..*</text>
+    <text class="label" x="1423.5" y="1702">+fault 0..*</text>
+    <text class="label" x="1319.7" y="845">+location 0..1</text>
+    <text class="label" x="1467.3" y="1681">+faults 0..*</text>
+    <text class="label" x="1551.6" y="548">+outage 0..1</text>
+    <text class="label" x="1664.1" y="982.9" text-anchor="end">+incident 0..1</text>
+    <text class="label" x="1362.1" y="861.8">+location 0..1</text>
+    <text class="label" x="1758.3" y="974">+incident 0..*</text>
+    <text class="label" x="1641" y="548">+outage 0..1</text>
+    <text class="label" x="1711.1" y="949" text-anchor="end">+incident 0..*</text>
+    <text class="label" x="1596.3" y="746">+unplannedOutage 0..1</text>
+    <text class="label" x="1092.8" y="930.8" text-anchor="end">+positionPoints 0..*</text>
+    <text class="label" x="1195.4" y="845.2">+location 1</text>
+    <text class="label" x="1107.5" y="1199" text-anchor="end">+deEnergizedUsagePoint 0..*</text>
+    <text class="label" x="1452.3" y="547" text-anchor="end">+outage 0..*</text>
+    <text class="label" x="1168.2" y="1213">+energizedUsagePoint 0..*</text>
+    <text class="label" x="1507" y="569">+outage 0..*</text>
+    <text class="label" x="136" y="405">+switchPhase 0..*</text>
+    <text class="label" x="136" y="352">+switch 1</text>
+    <text class="label" x="1269.5" y="1150">+usagePoints 0..*</text>
+    <text class="label" x="1269.5" y="1033">+usagePointLocation 0..1</text>
+  </g>
+</svg>

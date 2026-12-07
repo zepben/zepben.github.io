@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="744" height="1197" viewBox="0 0 744 1197">
+  <title>InfAssetContainersAndWorkRelated</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="AssetContainer" data-target="Asset" d="M364,478 L364,414 L106.7,414 L106.7,361" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Structure" data-target="AssetContainer" d="M374.8,585 L374.8,516" marker-end="url(#uml-generalisation)"/>
+    <path class="edge association" data-source="Asset" data-target="AssetContainer" d="M193.3,361 L193.3,404 L396.5,404 L396.5,478"/>
+    <path class="edge association" data-source="AssetContainer" data-target="LandProperty" d="M429,478 L429,361"/>
+    <path class="edge association" data-source="Seal" data-target="AssetContainer" d="M541.5,602 L422.7,516"/>
+    <path class="edge generalisation" data-source="Cabinet" data-target="AssetContainer" d="M74.3,604 L62.3,604 L62.3,585 L62.3,559 L374.8,559"/>
+    <path class="edge generalisation" data-source="DuctBank" data-target="AssetContainer" d="M74.3,663 L62.3,663 L62.3,604"/>
+    <path class="edge generalisation" data-source="Facility" data-target="AssetContainer" d="M74.3,731 L62.3,731 L62.3,663"/>
+    <path class="edge generalisation" data-source="Pole" data-target="Structure" d="M386.8,885 L374.8,885 L374.8,777 L374.8,737" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Tower" data-target="Structure" d="M386.8,1033 L374.8,1033 L374.8,885"/>
+    <path class="edge generalisation" data-source="UndergroundStructure" data-target="Structure" d="M386.8,1125 L374.8,1125 L374.8,1033"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Asset" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Asset">
+      <rect class="box" x="20" y="20" width="260" height="341" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H277 Q280,20 280,23 V63 Z"/>
+      <text class="parent" x="274" y="37" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="150" y="52.2" text-anchor="middle">Asset</text>
+      <line class="separator" x1="20" y1="63" x2="280" y2="63"/>
+      <text class="attribute" x="30" y="79.9">+ acceptanceTest: AcceptanceTest</text>
+      <text class="attribute" x="30" y="95.9">+ critical: Boolean</text>
+      <text class="attribute" x="30" y="111.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="30" y="127.9">+ inUseDate: InUseDate</text>
+      <text class="attribute" x="30" y="143.9">+ inUseState: InUseStateKind</text>
+      <text class="attribute" x="30" y="159.9">+ initialCondition: String</text>
+      <text class="attribute" x="30" y="175.9">+ initialLossOfLife: PerCent</text>
+      <text class="attribute" x="30" y="191.9">+ kind: AssetKind</text>
+      <text class="attribute" x="30" y="207.9">+ lifecycleDate: LifecycleDate</text>
+      <text class="attribute" x="30" y="223.9">+ lifecycleState: AssetLifecycleStateKind</text>
+      <text class="attribute" x="30" y="239.9">+ lotNumber: String</text>
+      <text class="attribute" x="30" y="255.9">+ position: String</text>
+      <text class="attribute" x="30" y="271.9">+ purchasePrice: Money</text>
+      <text class="attribute" x="30" y="287.9">+ retiredReason: RetiredReasonKind</text>
+      <text class="attribute" x="30" y="303.9">+ serialNumber: String</text>
+      <text class="attribute" x="30" y="319.9">+ status: Status</text>
+      <text class="attribute" x="30" y="335.9">+ type: String</text>
+      <text class="attribute" x="30" y="351.9">+ utcNumber: String</text>
+      <rect class="outline" x="20" y="20" width="260" height="341" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetContainer" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetContainer">
+      <rect class="box" x="331.5" y="478" width="130" height="38" rx="3"/>
+      <rect class="header" x="331.5" y="478" width="130" height="38" rx="3"/>
+      <text class="name" x="396.5" y="501.2" text-anchor="middle">AssetContainer</text>
+      <rect class="outline" x="331.5" y="478" width="130" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Cabinet" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Cabinet">
+      <rect class="box" x="74.3" y="585" width="100" height="38" rx="3"/>
+      <rect class="header" x="74.3" y="585" width="100" height="38" rx="3"/>
+      <text class="name" x="124.3" y="608.2" text-anchor="middle">Cabinet</text>
+      <rect class="outline" x="74.3" y="585" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="DuctBank" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/DuctBank">
+      <rect class="box" x="74.3" y="635" width="154" height="56" rx="3"/>
+      <path class="header" d="M74.3,665 V638 Q74.3,635 77.3,635 H225.3 Q228.3,635 228.3,638 V665 Z"/>
+      <text class="name" x="151.3" y="654.2" text-anchor="middle">DuctBank</text>
+      <line class="separator" x1="74.3" y1="665" x2="228.3" y2="665"/>
+      <text class="attribute" x="84.3" y="681.9">+ circuitCount: Integer</text>
+      <rect class="outline" x="74.3" y="635" width="154" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="Facility" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Facility">
+      <rect class="box" x="74.3" y="703" width="101" height="56" rx="3"/>
+      <path class="header" d="M74.3,733 V706 Q74.3,703 77.3,703 H172.3 Q175.3,703 175.3,706 V733 Z"/>
+      <text class="name" x="124.8" y="722.2" text-anchor="middle">Facility</text>
+      <line class="separator" x1="74.3" y1="733" x2="175.3" y2="733"/>
+      <text class="attribute" x="84.3" y="749.9">+ kind: String</text>
+      <rect class="outline" x="74.3" y="703" width="101" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="LandProperty" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfLocations/LandProperty">
+      <rect class="box" x="305" y="244" width="248" height="117" rx="3"/>
+      <path class="header" d="M305,287 V247 Q305,244 308,244 H550 Q553,244 553,247 V287 Z"/>
+      <text class="parent" x="547" y="261" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="429" y="276.2" text-anchor="middle">LandProperty</text>
+      <line class="separator" x1="305" y1="287" x2="553" y2="287"/>
+      <text class="attribute" x="315" y="303.9">+ demographicKind: DemographicKind</text>
+      <text class="attribute" x="315" y="319.9">+ externalRecordReference: String</text>
+      <text class="attribute" x="315" y="335.9">+ kind: LandPropertyKind</text>
+      <text class="attribute" x="315" y="351.9">+ status: Status</text>
+      <rect class="outline" x="305" y="244" width="248" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="Pole" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfAssets/Pole">
+      <rect class="box" x="386.8" y="777" width="264" height="216" rx="3"/>
+      <path class="header" d="M386.8,807 V780 Q386.8,777 389.8,777 H647.8 Q650.8,777 650.8,780 V807 Z"/>
+      <text class="name" x="518.8" y="796.2" text-anchor="middle">Pole</text>
+      <line class="separator" x1="386.8" y1="807" x2="650.8" y2="807"/>
+      <text class="attribute" x="396.8" y="823.9">+ baseKind: PoleBaseKind</text>
+      <text class="attribute" x="396.8" y="839.9">+ breastBlock: Boolean</text>
+      <text class="attribute" x="396.8" y="855.9">+ classification: String</text>
+      <text class="attribute" x="396.8" y="871.9">+ construction: String</text>
+      <text class="attribute" x="396.8" y="887.9">+ diameter: Length</text>
+      <text class="attribute" x="396.8" y="903.9">+ jpaReference: String</text>
+      <text class="attribute" x="396.8" y="919.9">+ length: Length</text>
+      <text class="attribute" x="396.8" y="935.9">+ preservativeKind: PolePreservativeKind</text>
+      <text class="attribute" x="396.8" y="951.9">+ speciesType: String</text>
+      <text class="attribute" x="396.8" y="967.9">+ treatedDateTime: DateTime</text>
+      <text class="attribute" x="396.8" y="983.9">+ treatmentKind: PoleTreatmentKind</text>
+      <rect class="outline" x="386.8" y="777" width="264" height="216" rx="3"/>
+    </g>
+    <g class="class" data-name="Seal" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Seal">
+      <rect class="box" x="521.3" y="602" width="202" height="117" rx="3"/>
+      <path class="header" d="M521.3,645 V605 Q521.3,602 524.3,602 H720.3 Q723.3,602 723.3,605 V645 Z"/>
+      <text class="parent" x="717.3" y="619" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="622.3" y="634.2" text-anchor="middle">Seal</text>
+      <line class="separator" x1="521.3" y1="645" x2="723.3" y2="645"/>
+      <text class="attribute" x="531.3" y="661.9">+ appliedDateTime: DateTime</text>
+      <text class="attribute" x="531.3" y="677.9">+ condition: SealConditionKind</text>
+      <text class="attribute" x="531.3" y="693.9">+ kind: SealKind</text>
+      <text class="attribute" x="531.3" y="709.9">+ sealNumber: String</text>
+      <rect class="outline" x="521.3" y="602" width="202" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="Structure" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Structure">
+      <rect class="box" x="253.3" y="585" width="243" height="152" rx="3"/>
+      <path class="header" d="M253.3,615 V588 Q253.3,585 256.3,585 H493.3 Q496.3,585 496.3,588 V615 Z"/>
+      <text class="name" x="374.8" y="604.2" text-anchor="middle">Structure</text>
+      <line class="separator" x1="253.3" y1="615" x2="496.3" y2="615"/>
+      <text class="attribute" x="263.3" y="631.9">+ fumigantAppliedDate: Date</text>
+      <text class="attribute" x="263.3" y="647.9">+ fumigantName: String</text>
+      <text class="attribute" x="263.3" y="663.9">+ height: Length</text>
+      <text class="attribute" x="263.3" y="679.9">+ materialKind: StructureMaterialKind</text>
+      <text class="attribute" x="263.3" y="695.9">+ ratedVoltage: Voltage</text>
+      <text class="attribute" x="263.3" y="711.9">+ removeWeed: Boolean</text>
+      <text class="attribute" x="263.3" y="727.9">+ weedRemovedDate: Date</text>
+      <rect class="outline" x="253.3" y="585" width="243" height="152" rx="3"/>
+    </g>
+    <g class="class" data-name="Tower" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfAssets/Tower">
+      <rect class="box" x="386.8" y="1005" width="275" height="56" rx="3"/>
+      <path class="header" d="M386.8,1035 V1008 Q386.8,1005 389.8,1005 H658.8 Q661.8,1005 661.8,1008 V1035 Z"/>
+      <text class="name" x="524.3" y="1024.2" text-anchor="middle">Tower</text>
+      <line class="separator" x1="386.8" y1="1035" x2="661.8" y2="1035"/>
+      <text class="attribute" x="396.8" y="1051.9">+ constructionKind: TowerConstructionKind</text>
+      <rect class="outline" x="386.8" y="1005" width="275" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="UndergroundStructure" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfAssets/UndergroundStructure">
+      <rect class="box" x="386.8" y="1073" width="236" height="104" rx="3"/>
+      <path class="header" d="M386.8,1103 V1076 Q386.8,1073 389.8,1073 H619.8 Q622.8,1073 622.8,1076 V1103 Z"/>
+      <text class="name" x="504.8" y="1092.2" text-anchor="middle">UndergroundStructure</text>
+      <line class="separator" x1="386.8" y1="1103" x2="622.8" y2="1103"/>
+      <text class="attribute" x="396.8" y="1119.9">+ hasVentilation: Boolean</text>
+      <text class="attribute" x="396.8" y="1135.9">+ kind: UndergroundStructureKind</text>
+      <text class="attribute" x="396.8" y="1151.9">+ material: String</text>
+      <text class="attribute" x="396.8" y="1167.9">+ sealingWarrantyExpiresDate: Date</text>
+      <rect class="outline" x="386.8" y="1073" width="236" height="104" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="198.3" y="375">+assets 0..*</text>
+    <text class="label" x="401.5" y="471">+assetContainer 0..1</text>
+    <text class="label" x="434" y="450">+assetContainers 0..*</text>
+    <text class="label" x="434" y="375">+landProperties 0..*</text>
+    <text class="label" x="540.9" y="594.8">+seals 0..*</text>
+    <text class="label" x="447.2" y="527">+assetContainer 0..1</text>
+  </g>
+</svg>

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="762" height="1019" viewBox="0 0 762 1019">
+  <title>AssetOilAnalysisAnalog</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="AnalogValue" data-target="MeasurementValue" d="M394.5,145 L394.5,105" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="AssetTemperaturePressureAnalog" data-target="AssetAnalog" d="M156,427 L144,427 L144,399 L144,359" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="InspectionAnalog" data-target="AssetAnalog" d="M156,495 L144,495 L144,427"/>
+    <path class="edge generalisation" data-source="OilAnalysisFluidAnalog" data-target="AssetAnalog" d="M156,563 L144,563 L144,495"/>
+    <path class="edge generalisation" data-source="OilAnalysisGasAnalog" data-target="AssetAnalog" d="M156,631 L144,631 L144,563"/>
+    <path class="edge generalisation" data-source="OilAnalysisMetalsAnalog" data-target="AssetAnalog" d="M156,699 L144,699 L144,631"/>
+    <path class="edge generalisation" data-source="OilAnalysisMoistureAnalog" data-target="AssetAnalog" d="M156,767 L144,767 L144,699"/>
+    <path class="edge generalisation" data-source="OilAnalysisPCBAnalog" data-target="AssetAnalog" d="M156,835 L144,835 L144,767"/>
+    <path class="edge generalisation" data-source="OilAnalysisPaperAnalog" data-target="AssetAnalog" d="M156,903 L144,903 L144,835"/>
+    <path class="edge generalisation" data-source="OilAnalysisParticleAnalog" data-target="AssetAnalog" d="M156,971 L144,971 L144,903"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="AnalogValue" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Meas/AnalogValue">
+      <rect class="box" x="339" y="145" width="111" height="56" rx="3"/>
+      <path class="header" d="M339,175 V148 Q339,145 342,145 H447 Q450,145 450,148 V175 Z"/>
+      <text class="name" x="394.5" y="164.2" text-anchor="middle">AnalogValue</text>
+      <line class="separator" x1="339" y1="175" x2="450" y2="175"/>
+      <text class="attribute" x="349" y="191.9">+ value: Float</text>
+      <rect class="outline" x="339" y="145" width="111" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetAnalog" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/AssetAnalog">
+      <rect class="box" x="20" y="258" width="248" height="101" rx="3"/>
+      <path class="header" d="M20,301 V261 Q20,258 23,258 H265 Q268,258 268,261 V301 Z"/>
+      <text class="parent" x="262" y="275" text-anchor="end">Analog</text>
+      <text class="name" x="144" y="290.2" text-anchor="middle">AssetAnalog</text>
+      <line class="separator" x1="20" y1="301" x2="268" y2="301"/>
+      <text class="attribute" x="30" y="317.9">+ detectionLimit: Float</text>
+      <text class="attribute" x="30" y="333.9">+ precision: Float</text>
+      <text class="attribute" x="30" y="349.9">+ reportingTemperature: Temperature</text>
+      <rect class="outline" x="20" y="258" width="248" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetTemperaturePressureAnalog" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/AssetTemperaturePressureAnalog">
+      <rect class="box" x="156" y="399" width="291" height="56" rx="3"/>
+      <path class="header" d="M156,429 V402 Q156,399 159,399 H444 Q447,399 447,402 V429 Z"/>
+      <text class="name" x="301.5" y="418.2" text-anchor="middle">AssetTemperaturePressureAnalog</text>
+      <line class="separator" x1="156" y1="429" x2="447" y2="429"/>
+      <text class="attribute" x="166" y="445.9">+ kind: AssetTemperaturePressureAnalogKind</text>
+      <rect class="outline" x="156" y="399" width="291" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetTemperaturePressureAnalogKind" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/AssetTemperaturePressureAnalogKind">
+      <rect class="box" x="20" y="125" width="299" height="85" rx="3"/>
+      <path class="header" d="M20,168 V128 Q20,125 23,125 H316 Q319,125 319,128 V168 Z"/>
+      <text class="stereotype" x="169.5" y="142" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="169.5" y="157.2" text-anchor="middle">AssetTemperaturePressureAnalogKind</text>
+      <line class="separator" x1="20" y1="168" x2="319" y2="168"/>
+      <text class="attribute" x="30" y="184.9">oilPressureAtValve</text>
+      <text class="attribute" x="30" y="200.9">oilTemperatureAtValve</text>
+      <rect class="outline" x="20" y="125" width="299" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="InspectionAnalog" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/InspectionAnalog">
+      <rect class="box" x="156" y="467" width="193" height="56" rx="3"/>
+      <path class="header" d="M156,497 V470 Q156,467 159,467 H346 Q349,467 349,470 V497 Z"/>
+      <text class="name" x="252.5" y="486.2" text-anchor="middle">InspectionAnalog</text>
+      <line class="separator" x1="156" y1="497" x2="349" y2="497"/>
+      <text class="attribute" x="166" y="513.9">+ kind: InspectionAnalogKind</text>
+      <rect class="outline" x="156" y="467" width="193" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="MeasurementValue" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Meas/MeasurementValue">
+      <rect class="box" x="304.5" y="20" width="180" height="85" rx="3"/>
+      <path class="header" d="M304.5,63 V23 Q304.5,20 307.5,20 H481.5 Q484.5,20 484.5,23 V63 Z"/>
+      <text class="parent" x="478.5" y="37" text-anchor="end">IOPoint</text>
+      <text class="name" x="394.5" y="52.2" text-anchor="middle">MeasurementValue</text>
+      <line class="separator" x1="304.5" y1="63" x2="484.5" y2="63"/>
+      <text class="attribute" x="314.5" y="79.9">+ sensorAccuracy: PerCent</text>
+      <text class="attribute" x="314.5" y="95.9">+ timeStamp: DateTime</text>
+      <rect class="outline" x="304.5" y="20" width="180" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="OilAnalysisFluidAnalog" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/OilAnalysisFluidAnalog">
+      <rect class="box" x="156" y="535" width="224" height="56" rx="3"/>
+      <path class="header" d="M156,565 V538 Q156,535 159,535 H377 Q380,535 380,538 V565 Z"/>
+      <text class="name" x="268" y="554.2" text-anchor="middle">OilAnalysisFluidAnalog</text>
+      <line class="separator" x1="156" y1="565" x2="380" y2="565"/>
+      <text class="attribute" x="166" y="581.9">+ kind: OilAnalysisFluidAnalogKind</text>
+      <rect class="outline" x="156" y="535" width="224" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="OilAnalysisGasAnalog" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/OilAnalysisGasAnalog">
+      <rect class="box" x="156" y="603" width="218" height="56" rx="3"/>
+      <path class="header" d="M156,633 V606 Q156,603 159,603 H371 Q374,603 374,606 V633 Z"/>
+      <text class="name" x="265" y="622.2" text-anchor="middle">OilAnalysisGasAnalog</text>
+      <line class="separator" x1="156" y1="633" x2="374" y2="633"/>
+      <text class="attribute" x="166" y="649.9">+ kind: OilAnalysisGasAnalogKind</text>
+      <rect class="outline" x="156" y="603" width="218" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="OilAnalysisMetalsAnalog" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/OilAnalysisMetalsAnalog">
+      <rect class="box" x="156" y="671" width="234" height="56" rx="3"/>
+      <path class="header" d="M156,701 V674 Q156,671 159,671 H387 Q390,671 390,674 V701 Z"/>
+      <text class="name" x="273" y="690.2" text-anchor="middle">OilAnalysisMetalsAnalog</text>
+      <line class="separator" x1="156" y1="701" x2="390" y2="701"/>
+      <text class="attribute" x="166" y="717.9">+ kind: OilAnalysisMetalsAnalogKind</text>
+      <rect class="outline" x="156" y="671" width="234" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="OilAnalysisMoistureAnalog" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/OilAnalysisMoistureAnalog">
+      <rect class="box" x="156" y="739" width="246" height="56" rx="3"/>
+      <path class="header" d="M156,769 V742 Q156,739 159,739 H399 Q402,739 402,742 V769 Z"/>
+      <text class="name" x="279" y="758.2" text-anchor="middle">OilAnalysisMoistureAnalog</text>
+      <line class="separator" x1="156" y1="769" x2="402" y2="769"/>
+      <text class="attribute" x="166" y="785.9">+ kind: OilAnalysisMoistureAnalogKind</text>
+      <rect class="outline" x="156" y="739" width="246" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="OilAnalysisPCBAnalog" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/OilAnalysisPCBAnalog">
+      <rect class="box" x="156" y="807" width="219" height="56" rx="3"/>
+      <path class="header" d="M156,837 V810 Q156,807 159,807 H372 Q375,807 375,810 V837 Z"/>
+      <text class="name" x="265.5" y="826.2" text-anchor="middle">OilAnalysisPCBAnalog</text>
+      <line class="separator" x1="156" y1="837" x2="375" y2="837"/>
+      <text class="attribute" x="166" y="853.9">+ kind: OilAnalysisPCBAnalogKind</text>
+      <rect class="outline" x="156" y="807" width="219" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="OilAnalysisPCBAnalogKind" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/OilAnalysisPCBAnalogKind">
+      <rect class="box" x="288" y="230" width="210" height="149" rx="3"/>
+      <path class="header" d="M288,273 V233 Q288,230 291,230 H495 Q498,230 498,233 V273 Z"/>
+      <text class="stereotype" x="393" y="247" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="393" y="262.2" text-anchor="middle">OilAnalysisPCBAnalogKind</text>
+      <line class="separator" x1="288" y1="273" x2="498" y2="273"/>
+      <text class="attribute" x="298" y="289.9">aroclor1016</text>
+      <text class="attribute" x="298" y="305.9">aroclor1221</text>
+      <text class="attribute" x="298" y="321.9">aroclor1242</text>
+      <text class="attribute" x="298" y="337.9">aroclor1254</text>
+      <text class="attribute" x="298" y="353.9">aroclor1260</text>
+      <text class="attribute" x="298" y="369.9">totalPCB</text>
+      <rect class="outline" x="288" y="230" width="210" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="OilAnalysisPaperAnalog" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/OilAnalysisPaperAnalog">
+      <rect class="box" x="156" y="875" width="230" height="56" rx="3"/>
+      <path class="header" d="M156,905 V878 Q156,875 159,875 H383 Q386,875 386,878 V905 Z"/>
+      <text class="name" x="271" y="894.2" text-anchor="middle">OilAnalysisPaperAnalog</text>
+      <line class="separator" x1="156" y1="905" x2="386" y2="905"/>
+      <text class="attribute" x="166" y="921.9">+ kind: OilAnalysisPaperAnalogKind</text>
+      <rect class="outline" x="156" y="875" width="230" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="OilAnalysisParticleAnalog" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/OilAnalysisParticleAnalog">
+      <rect class="box" x="156" y="943" width="240" height="56" rx="3"/>
+      <path class="header" d="M156,973 V946 Q156,943 159,943 H393 Q396,943 396,946 V973 Z"/>
+      <text class="name" x="276" y="962.2" text-anchor="middle">OilAnalysisParticleAnalog</text>
+      <line class="separator" x1="156" y1="973" x2="396" y2="973"/>
+      <text class="attribute" x="166" y="989.9">+ kind: OilAnalysisParticleAnalogKind</text>
+      <rect class="outline" x="156" y="943" width="240" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="OilAnalysisParticleAnalogKind" data-uml-href="/cim100/TC57CIM/IEC61968/AssetMeas/OilAnalysisParticleAnalogKind">
+      <rect class="box" x="504.5" y="20" width="237" height="325" rx="3"/>
+      <path class="header" d="M504.5,63 V23 Q504.5,20 507.5,20 H738.5 Q741.5,20 741.5,23 V63 Z"/>
+      <text class="stereotype" x="623" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="623" y="52.2" text-anchor="middle">OilAnalysisParticleAnalogKind</text>
+      <line class="separator" x1="504.5" y1="63" x2="741.5" y2="63"/>
+      <text class="attribute" x="514.5" y="79.9">carbonPercent</text>
+      <text class="attribute" x="514.5" y="95.9">count100Plus</text>
+      <text class="attribute" x="514.5" y="111.9">count10Plus</text>
+      <text class="attribute" x="514.5" y="127.9">count14Plus</text>
+      <text class="attribute" x="514.5" y="143.9">count15Plus</text>
+      <text class="attribute" x="514.5" y="159.9">count21Plus</text>
+      <text class="attribute" x="514.5" y="175.9">count25Plus</text>
+      <text class="attribute" x="514.5" y="191.9">count2Plus</text>
+      <text class="attribute" x="514.5" y="207.9">count38Plus</text>
+      <text class="attribute" x="514.5" y="223.9">count4Plus</text>
+      <text class="attribute" x="514.5" y="239.9">count50Plus</text>
+      <text class="attribute" x="514.5" y="255.9">count5Plus</text>
+      <text class="attribute" x="514.5" y="271.9">count6Plus</text>
+      <text class="attribute" x="514.5" y="287.9">count70Plus</text>
+      <text class="attribute" x="514.5" y="303.9">fibrePercent</text>
+      <text class="attribute" x="514.5" y="319.9">metalPercent</text>
+      <text class="attribute" x="514.5" y="335.9">otherPercent</text>
+      <rect class="outline" x="504.5" y="20" width="237" height="325" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+  </g>
+</svg>

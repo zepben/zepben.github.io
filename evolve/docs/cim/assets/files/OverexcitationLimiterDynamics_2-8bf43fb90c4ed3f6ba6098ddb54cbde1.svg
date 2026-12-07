@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="441" height="1118" viewBox="0 0 441 1118">
+  <title>OverexcitationLimiterDynamics</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="DynamicsFunctionBlock" data-target="IdentifiedObject" d="M143,164 L143,124" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="OverexcitationLimiterDynamics" data-target="DynamicsFunctionBlock" d="M143,260 L143,220" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="OverexcLim2" data-target="OverexcitationLimiterDynamics" d="M155,390 L143,390 L143,338 L143,298" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="OverexcLimIEEE" data-target="OverexcitationLimiterDynamics" d="M155,522 L143,522 L143,390"/>
+    <path class="edge generalisation" data-source="OverexcLimX1" data-target="OverexcitationLimiterDynamics" d="M155,702 L143,702 L143,522"/>
+    <path class="edge generalisation" data-source="OverexcLimX2" data-target="OverexcitationLimiterDynamics" d="M155,922 L143,922 L143,702"/>
+    <path class="edge generalisation" data-source="OverexcitationLimiterUserDefined" data-target="OverexcitationLimiterDynamics" d="M155,1070 L143,1070 L143,922"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="DynamicsFunctionBlock" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/DynamicsFunctionBlock">
+      <rect class="box" x="47.5" y="164" width="191" height="56" rx="3"/>
+      <path class="header" d="M47.5,194 V167 Q47.5,164 50.5,164 H235.5 Q238.5,164 238.5,167 V194 Z"/>
+      <text class="name" x="143" y="183.2" text-anchor="middle">DynamicsFunctionBlock</text>
+      <line class="separator" x1="47.5" y1="194" x2="238.5" y2="194"/>
+      <text class="attribute" x="57.5" y="210.9">+ enabled: Boolean</text>
+      <rect class="outline" x="47.5" y="164" width="191" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="IdentifiedObject" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/IdentifiedObject">
+      <rect class="box" x="72.5" y="20" width="141" height="104" rx="3"/>
+      <path class="header" d="M72.5,50 V23 Q72.5,20 75.5,20 H210.5 Q213.5,20 213.5,23 V50 Z"/>
+      <text class="name" x="143" y="39.2" text-anchor="middle">IdentifiedObject</text>
+      <line class="separator" x1="72.5" y1="50" x2="213.5" y2="50"/>
+      <text class="attribute" x="82.5" y="66.9">+ aliasName: String</text>
+      <text class="attribute" x="82.5" y="82.9">+ description: String</text>
+      <text class="attribute" x="82.5" y="98.9">+ mRID: String</text>
+      <text class="attribute" x="82.5" y="114.9">+ name: String</text>
+      <rect class="outline" x="72.5" y="20" width="141" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="OverexcLim2" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/OverexcitationLimiterDynamics/OverexcLim2">
+      <rect class="box" x="155" y="338" width="113" height="104" rx="3"/>
+      <path class="header" d="M155,368 V341 Q155,338 158,338 H265 Q268,338 268,341 V368 Z"/>
+      <text class="name" x="211.5" y="357.2" text-anchor="middle">OverexcLim2</text>
+      <line class="separator" x1="155" y1="368" x2="268" y2="368"/>
+      <text class="attribute" x="165" y="384.9">+ ifdlim: PU</text>
+      <text class="attribute" x="165" y="400.9">+ koi: PU</text>
+      <text class="attribute" x="165" y="416.9">+ voimax: PU</text>
+      <text class="attribute" x="165" y="432.9">+ voimin: PU</text>
+      <rect class="outline" x="155" y="338" width="113" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="OverexcLimIEEE" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/OverexcitationLimiterDynamics/OverexcLimIEEE">
+      <rect class="box" x="155" y="454" width="135" height="136" rx="3"/>
+      <path class="header" d="M155,484 V457 Q155,454 158,454 H287 Q290,454 290,457 V484 Z"/>
+      <text class="name" x="222.5" y="473.2" text-anchor="middle">OverexcLimIEEE</text>
+      <line class="separator" x1="155" y1="484" x2="290" y2="484"/>
+      <text class="attribute" x="165" y="500.9">+ hyst: PU</text>
+      <text class="attribute" x="165" y="516.9">+ ifdlim: PU</text>
+      <text class="attribute" x="165" y="532.9">+ ifdmax: PU</text>
+      <text class="attribute" x="165" y="548.9">+ itfpu: PU</text>
+      <text class="attribute" x="165" y="564.9">+ kcd: PU</text>
+      <text class="attribute" x="165" y="580.9">+ kramp: Float</text>
+      <rect class="outline" x="155" y="454" width="135" height="136" rx="3"/>
+    </g>
+    <g class="class" data-name="OverexcLimX1" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/OverexcitationLimiterDynamics/OverexcLimX1">
+      <rect class="box" x="155" y="602" width="123" height="200" rx="3"/>
+      <path class="header" d="M155,632 V605 Q155,602 158,602 H275 Q278,602 278,605 V632 Z"/>
+      <text class="name" x="216.5" y="621.2" text-anchor="middle">OverexcLimX1</text>
+      <line class="separator" x1="155" y1="632" x2="278" y2="632"/>
+      <text class="attribute" x="165" y="648.9">+ efd1: PU</text>
+      <text class="attribute" x="165" y="664.9">+ efd2: PU</text>
+      <text class="attribute" x="165" y="680.9">+ efd3: PU</text>
+      <text class="attribute" x="165" y="696.9">+ efddes: PU</text>
+      <text class="attribute" x="165" y="712.9">+ efdrated: PU</text>
+      <text class="attribute" x="165" y="728.9">+ kmx: PU</text>
+      <text class="attribute" x="165" y="744.9">+ t1: Seconds</text>
+      <text class="attribute" x="165" y="760.9">+ t2: Seconds</text>
+      <text class="attribute" x="165" y="776.9">+ t3: Seconds</text>
+      <text class="attribute" x="165" y="792.9">+ vlow: PU</text>
+      <rect class="outline" x="155" y="602" width="123" height="200" rx="3"/>
+    </g>
+    <g class="class" data-name="OverexcLimX2" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/OverexcitationLimiterDynamics/OverexcLimX2">
+      <rect class="box" x="155" y="814" width="123" height="216" rx="3"/>
+      <path class="header" d="M155,844 V817 Q155,814 158,814 H275 Q278,814 278,817 V844 Z"/>
+      <text class="name" x="216.5" y="833.2" text-anchor="middle">OverexcLimX2</text>
+      <line class="separator" x1="155" y1="844" x2="278" y2="844"/>
+      <text class="attribute" x="165" y="860.9">+ efd1: PU</text>
+      <text class="attribute" x="165" y="876.9">+ efd2: PU</text>
+      <text class="attribute" x="165" y="892.9">+ efd3: PU</text>
+      <text class="attribute" x="165" y="908.9">+ efddes: PU</text>
+      <text class="attribute" x="165" y="924.9">+ efdrated: PU</text>
+      <text class="attribute" x="165" y="940.9">+ kmx: PU</text>
+      <text class="attribute" x="165" y="956.9">+ m: Boolean</text>
+      <text class="attribute" x="165" y="972.9">+ t1: Seconds</text>
+      <text class="attribute" x="165" y="988.9">+ t2: Seconds</text>
+      <text class="attribute" x="165" y="1004.9">+ t3: Seconds</text>
+      <text class="attribute" x="165" y="1020.9">+ vlow: PU</text>
+      <rect class="outline" x="155" y="814" width="123" height="216" rx="3"/>
+    </g>
+    <g class="class" data-name="OverexcitationLimiterDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/OverexcitationLimiterDynamics/OverexcitationLimiterDynamics">
+      <rect class="box" x="20" y="260" width="246" height="38" rx="3"/>
+      <rect class="header" x="20" y="260" width="246" height="38" rx="3"/>
+      <text class="name" x="143" y="283.2" text-anchor="middle">OverexcitationLimiterDynamics</text>
+      <rect class="outline" x="20" y="260" width="246" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="OverexcitationLimiterUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/OverexcitationLimiterUserDefined">
+      <rect class="box" x="155" y="1042" width="266" height="56" rx="3"/>
+      <path class="header" d="M155,1072 V1045 Q155,1042 158,1042 H418 Q421,1042 421,1045 V1072 Z"/>
+      <text class="name" x="288" y="1061.2" text-anchor="middle">OverexcitationLimiterUserDefined</text>
+      <line class="separator" x1="155" y1="1072" x2="421" y2="1072"/>
+      <text class="attribute" x="165" y="1088.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="155" y="1042" width="266" height="56" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+  </g>
+</svg>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="392" height="504" viewBox="0 0 392 504">
+  <title>HVDCDynamics</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="CSCDynamics" data-target="HVDCDynamics" d="M115.5,350 L115.5,298" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="CSCUserDefined" data-target="CSCDynamics" d="M115.5,428 L115.5,388" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="DynamicsFunctionBlock" data-target="IdentifiedObject" d="M115.5,164 L115.5,124" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="HVDCDynamics" data-target="DynamicsFunctionBlock" d="M115.5,260 L115.5,220" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="VSCDynamics" data-target="HVDCDynamics" d="M294.5,350 L294.5,324 L115.5,324"/>
+    <path class="edge generalisation" data-source="VSCUserDefined" data-target="VSCDynamics" d="M294.5,428 L294.5,388" marker-end="url(#uml-generalisation)"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="CSCDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/HVDCDynamics/CSCDynamics">
+      <rect class="box" x="56.5" y="350" width="118" height="38" rx="3"/>
+      <rect class="header" x="56.5" y="350" width="118" height="38" rx="3"/>
+      <text class="name" x="115.5" y="373.2" text-anchor="middle">CSCDynamics</text>
+      <rect class="outline" x="56.5" y="350" width="118" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="CSCUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/CSCUserDefined">
+      <rect class="box" x="38.5" y="428" width="154" height="56" rx="3"/>
+      <path class="header" d="M38.5,458 V431 Q38.5,428 41.5,428 H189.5 Q192.5,428 192.5,431 V458 Z"/>
+      <text class="name" x="115.5" y="447.2" text-anchor="middle">CSCUserDefined</text>
+      <line class="separator" x1="38.5" y1="458" x2="192.5" y2="458"/>
+      <text class="attribute" x="48.5" y="474.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="38.5" y="428" width="154" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="DynamicsFunctionBlock" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/DynamicsFunctionBlock">
+      <rect class="box" x="20" y="164" width="191" height="56" rx="3"/>
+      <path class="header" d="M20,194 V167 Q20,164 23,164 H208 Q211,164 211,167 V194 Z"/>
+      <text class="name" x="115.5" y="183.2" text-anchor="middle">DynamicsFunctionBlock</text>
+      <line class="separator" x1="20" y1="194" x2="211" y2="194"/>
+      <text class="attribute" x="30" y="210.9">+ enabled: Boolean</text>
+      <rect class="outline" x="20" y="164" width="191" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="HVDCDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/HVDCDynamics/HVDCDynamics">
+      <rect class="box" x="50.5" y="260" width="130" height="38" rx="3"/>
+      <rect class="header" x="50.5" y="260" width="130" height="38" rx="3"/>
+      <text class="name" x="115.5" y="283.2" text-anchor="middle">HVDCDynamics</text>
+      <rect class="outline" x="50.5" y="260" width="130" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="IdentifiedObject" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/IdentifiedObject">
+      <rect class="box" x="45" y="20" width="141" height="104" rx="3"/>
+      <path class="header" d="M45,50 V23 Q45,20 48,20 H183 Q186,20 186,23 V50 Z"/>
+      <text class="name" x="115.5" y="39.2" text-anchor="middle">IdentifiedObject</text>
+      <line class="separator" x1="45" y1="50" x2="186" y2="50"/>
+      <text class="attribute" x="55" y="66.9">+ aliasName: String</text>
+      <text class="attribute" x="55" y="82.9">+ description: String</text>
+      <text class="attribute" x="55" y="98.9">+ mRID: String</text>
+      <text class="attribute" x="55" y="114.9">+ name: String</text>
+      <rect class="outline" x="45" y="20" width="141" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="VSCDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/HVDCDynamics/VSCDynamics">
+      <rect class="box" x="235.5" y="350" width="118" height="38" rx="3"/>
+      <rect class="header" x="235.5" y="350" width="118" height="38" rx="3"/>
+      <text class="name" x="294.5" y="373.2" text-anchor="middle">VSCDynamics</text>
+      <rect class="outline" x="235.5" y="350" width="118" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="VSCUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/VSCUserDefined">
+      <rect class="box" x="217.5" y="428" width="154" height="56" rx="3"/>
+      <path class="header" d="M217.5,458 V431 Q217.5,428 220.5,428 H368.5 Q371.5,428 371.5,431 V458 Z"/>
+      <text class="name" x="294.5" y="447.2" text-anchor="middle">VSCUserDefined</text>
+      <line class="separator" x1="217.5" y1="458" x2="371.5" y2="458"/>
+      <text class="attribute" x="227.5" y="474.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="217.5" y="428" width="154" height="56" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+  </g>
+</svg>

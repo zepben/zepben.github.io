@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1116" height="884" viewBox="0 0 1116 884">
+  <title>MktConnectivityNode</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="MktConnectivityNode" data-target="ConnectivityNode" d="M487.5,224 L487.5,129 L887,129 L887,103" marker-end="url(#uml-generalisation)"/>
+    <path class="edge association" data-source="CnodeDistributionFactor" data-target="MktConnectivityNode" d="M452.5,421 L452.5,262"/>
+    <path class="edge association" data-source="MktConnectivityNode" data-target="IndividualPnode" d="M452.5,224 L452.5,119 L666.5,119 L666.5,76"/>
+    <path class="edge association" data-source="LossSensitivity" data-target="MktConnectivityNode" d="M706.5,421 L706.5,378 L487.5,378 L487.5,262"/>
+    <path class="edge association" data-source="NodeConstraintTerm" data-target="MktConnectivityNode" d="M946.5,411 L946.5,368 L522.5,368 L522.5,262"/>
+    <path class="edge association" data-source="RegisteredResource" data-target="MktConnectivityNode" d="M174.5,411 L174.5,368 L417.5,368 L417.5,262"/>
+    <path class="edge association" data-source="MktConnectivityNode" data-target="RTO" d="M522.5,224 L522.5,139 L1040.5,139 L1040.5,96"/>
+    <path class="edge association" data-source="MktConnectivityNode" data-target="SysLoadDistributionFactor" d="M417.5,224 L417.5,76"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="CnodeDistributionFactor" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/CnodeDistributionFactor">
+      <rect class="box" x="354" y="421" width="197" height="85" rx="3"/>
+      <path class="header" d="M354,464 V424 Q354,421 357,421 H548 Q551,421 551,424 V464 Z"/>
+      <text class="parent" x="545" y="438" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="452.5" y="453.2" text-anchor="middle">CnodeDistributionFactor</text>
+      <line class="separator" x1="354" y1="464" x2="551" y2="464"/>
+      <text class="attribute" x="364" y="480.9">+ factor: Float</text>
+      <text class="attribute" x="364" y="496.9">+ podLossFactor: Float</text>
+      <rect class="outline" x="354" y="421" width="197" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="ConnectivityNode" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/ConnectivityNode">
+      <rect class="box" x="813.5" y="52" width="147" height="51" rx="3"/>
+      <rect class="header" x="813.5" y="52" width="147" height="51" rx="3"/>
+      <text class="parent" x="954.5" y="73" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="887" y="88.2" text-anchor="middle">ConnectivityNode</text>
+      <rect class="outline" x="813.5" y="52" width="147" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="IndividualPnode" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/IndividualPnode">
+      <rect class="box" x="598.5" y="25" width="136" height="51" rx="3"/>
+      <rect class="header" x="598.5" y="25" width="136" height="51" rx="3"/>
+      <text class="parent" x="728.5" y="46" text-anchor="end">Pnode</text>
+      <text class="name" x="666.5" y="61.2" text-anchor="middle">IndividualPnode</text>
+      <rect class="outline" x="598.5" y="25" width="136" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="LossSensitivity" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/LossSensitivity">
+      <rect class="box" x="641.5" y="421" width="130" height="69" rx="3"/>
+      <path class="header" d="M641.5,464 V424 Q641.5,421 644.5,421 H768.5 Q771.5,421 771.5,424 V464 Z"/>
+      <text class="parent" x="765.5" y="438" text-anchor="end">MarketFactors</text>
+      <text class="name" x="706.5" y="453.2" text-anchor="middle">LossSensitivity</text>
+      <line class="separator" x1="641.5" y1="464" x2="771.5" y2="464"/>
+      <text class="attribute" x="651.5" y="480.9">+ lossFactor: Float</text>
+      <rect class="outline" x="641.5" y="421" width="130" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="MktConnectivityNode" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketOpCommon/MktConnectivityNode">
+      <rect class="box" x="382.5" y="224" width="175" height="38" rx="3"/>
+      <rect class="header" x="382.5" y="224" width="175" height="38" rx="3"/>
+      <text class="name" x="470" y="247.2" text-anchor="middle">MktConnectivityNode</text>
+      <rect class="outline" x="382.5" y="224" width="175" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="NodeConstraintTerm" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/NodeConstraintTerm">
+      <rect class="box" x="861.5" y="411" width="170" height="51" rx="3"/>
+      <rect class="header" x="861.5" y="411" width="170" height="51" rx="3"/>
+      <text class="parent" x="1025.5" y="432" text-anchor="end">ConstraintTerm</text>
+      <text class="name" x="946.5" y="447.2" text-anchor="middle">NodeConstraintTerm</text>
+      <rect class="outline" x="861.5" y="411" width="170" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="RTO" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/RTO">
+      <rect class="box" x="985.5" y="45" width="110" height="51" rx="3"/>
+      <rect class="header" x="985.5" y="45" width="110" height="51" rx="3"/>
+      <text class="parent" x="1089.5" y="66" text-anchor="end">MarketParticipant</text>
+      <text class="name" x="1040.5" y="81.2" text-anchor="middle">RTO</text>
+      <rect class="outline" x="985.5" y="45" width="110" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="RegisteredResource" data-uml-href="/cim100/TC57CIM/IEC62325/MarketCommon/RegisteredResource">
+      <rect class="box" x="20" y="411" width="309" height="453" rx="3"/>
+      <path class="header" d="M20,454 V414 Q20,411 23,411 H326 Q329,411 329,414 V454 Z"/>
+      <text class="parent" x="323" y="428" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="174.5" y="443.2" text-anchor="middle">RegisteredResource</text>
+      <line class="separator" x1="20" y1="454" x2="329" y2="454"/>
+      <text class="attribute" x="30" y="470.9">+ ACAFlag: YesNo</text>
+      <text class="attribute" x="30" y="486.9">+ ASSPOptimizationFlag: YesNo</text>
+      <text class="attribute" x="30" y="502.9">+ ECAFlag: YesNo</text>
+      <text class="attribute" x="30" y="518.9">+ LMPMFlag: YesNo</text>
+      <text class="attribute" x="30" y="534.9">+ SMPMFlag: YesNo</text>
+      <text class="attribute" x="30" y="550.9">+ commercialOpDate: DateTime</text>
+      <text class="attribute" x="30" y="566.9">+ contingencyAvailFlag: YesNo</text>
+      <text class="attribute" x="30" y="582.9">+ dispatchable: Boolean</text>
+      <text class="attribute" x="30" y="598.9">+ flexibleOfferFlag: YesNo</text>
+      <text class="attribute" x="30" y="614.9">+ hourlyPredispatch: YesNo</text>
+      <text class="attribute" x="30" y="630.9">+ isAggregatedRes: YesNo</text>
+      <text class="attribute" x="30" y="646.9">+ lastModified: DateTime</text>
+      <text class="attribute" x="30" y="662.9">+ marketParticipationFlag: YesNo</text>
+      <text class="attribute" x="30" y="678.9">+ maxBaseSelfSchedQty: Float</text>
+      <text class="attribute" x="30" y="694.9">+ maxOnTime: Float</text>
+      <text class="attribute" x="30" y="710.9">+ minDispatchTime: Hours</text>
+      <text class="attribute" x="30" y="726.9">+ minOffTime: Float</text>
+      <text class="attribute" x="30" y="742.9">+ minOnTime: Float</text>
+      <text class="attribute" x="30" y="758.9">+ mustOfferFlag: YesNo</text>
+      <text class="attribute" x="30" y="774.9">+ nonMarket: YesNo</text>
+      <text class="attribute" x="30" y="790.9">+ pointOfDeliveryFlag: YesNo</text>
+      <text class="attribute" x="30" y="806.9">+ priceSetFlagDA: YesNo</text>
+      <text class="attribute" x="30" y="822.9">+ priceSetFlagRT: YesNo</text>
+      <text class="attribute" x="30" y="838.9">+ registrationStatus: ResourceRegistrationStatus</text>
+      <text class="attribute" x="30" y="854.9">+ resourceAdequacyFlag: YesNo</text>
+      <rect class="outline" x="20" y="411" width="309" height="453" rx="3"/>
+    </g>
+    <g class="class" data-name="SysLoadDistributionFactor" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/SysLoadDistributionFactor">
+      <rect class="box" x="311.5" y="20" width="212" height="56" rx="3"/>
+      <path class="header" d="M311.5,50 V23 Q311.5,20 314.5,20 H520.5 Q523.5,20 523.5,23 V50 Z"/>
+      <text class="name" x="417.5" y="39.2" text-anchor="middle">SysLoadDistributionFactor</text>
+      <line class="separator" x1="311.5" y1="50" x2="523.5" y2="50"/>
+      <text class="attribute" x="321.5" y="66.9">+ factor: Float</text>
+      <rect class="outline" x="311.5" y="20" width="212" height="56" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="457.5" y="414">+cnodeDistributionFactor 0..*</text>
+    <text class="label" x="447.5" y="290" text-anchor="end">+mktConnectivityNode 1</text>
+    <text class="label" x="447.5" y="203" text-anchor="end">+mktConnectivityNode 1</text>
+    <text class="label" x="671.5" y="90">+individualPnode 0..1</text>
+    <text class="label" x="711.5" y="414">+lossPenaltyFactor 0..*</text>
+    <text class="label" x="492.5" y="318">+mktConnectivityNode 1</text>
+    <text class="label" x="951.5" y="404">+nodeConstraintTerm 0..*</text>
+    <text class="label" x="527.5" y="339">+mktConnectivityNode 1</text>
+    <text class="label" x="179.5" y="404">+registeredResource 0..*</text>
+    <text class="label" x="412.5" y="275" text-anchor="end">+mktConnectivityNode 0..1</text>
+    <text class="label" x="527.5" y="175">+mktConnectivityNode 0..*</text>
+    <text class="label" x="1045.5" y="110">+rto 1</text>
+    <text class="label" x="412.5" y="218" text-anchor="end">+mktConnectivityNode 1</text>
+    <text class="label" x="422.5" y="90">+sysLoadDistribuFactor 0..1</text>
+  </g>
+</svg>

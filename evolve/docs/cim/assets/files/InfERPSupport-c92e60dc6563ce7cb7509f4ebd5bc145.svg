@@ -1,0 +1,635 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="3790" height="1684" viewBox="0 0 3790 1684">
+  <title>InfERPSupport</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge association" data-source="Asset" data-target="ErpInventory" d="M632.3,713.3 L632.3,647.3 L780.8,647.3 L780.8,618.3"/>
+    <path class="edge association" data-source="Asset" data-target="ErpItemMaster" d="M580.3,713.3 L580.3,618.3"/>
+    <path class="edge association" data-source="Asset" data-target="ErpRecDelvLineItem" d="M736.3,810.2 L1121.1,592.3"/>
+    <path class="edge association" data-source="Asset" data-target="Location" d="M493.9,713.3 L431.3,618.3"/>
+    <path class="edge association" data-source="ErpPOLineItem" data-target="AssetModelCatalogueItem" d="M1742.2,783.3 L1742.2,675.3 L1932.3,675.3 L1932.3,625.3"/>
+    <path class="edge association" data-source="ErpQuoteLineItem" data-target="AssetModelCatalogueItem" d="M2261.2,768.3 L2261.2,681.3 L2255.4,681.3 A4.5,4.5 0 0 0 2246.4,681.3 L2001.9,681.3 L2001.9,625.3"/>
+    <path class="edge association" data-source="ErpBomItemData" data-target="CatalogAssetType" d="M1482.6,467.3 L1482.6,417.3 L2109.4,417.3 A4.5,4.5 0 0 1 2118.4,417.3 L2227.7,417.3 L2227.7,361.3"/>
+    <path class="edge association" data-source="ErpIssueInventory" data-target="CatalogAssetType" d="M3105.2,499.2 L2775.8,418.2 A4.5,4.5 0 0 0 2767.1,416 L2369.4,318.1"/>
+    <path class="edge association" data-source="ErpReqLineItem" data-target="CatalogAssetType" d="M2274.9,498.3 L2274.9,361.3"/>
+    <path class="edge association" data-source="ErpBomItemData" data-target="ErpBOM" d="M1434.9,467.3 L1434.9,372.3"/>
+    <path class="edge association" data-source="OldPerson" data-target="ErpCompetency" d="M234.3,168 L234.3,73"/>
+    <path class="edge association" data-source="ErpInvoiceLineItem" data-target="ErpInvoice" d="M2610.2,1089.3 L2610.2,906.3"/>
+    <path class="edge association" data-source="ErpInvoiceLineItem" data-target="ErpInvoiceLineItem" d="M2508.2,1220.7 L2498.2,1220.7 L2498.2,1155 L2508.2,1155"/>
+    <path class="edge association" data-source="ErpJournalEntry" data-target="ErpInvoiceLineItem" d="M2864.8,1423.3 L2864.8,1315.3 L2610.2,1315.3 L2610.2,1286.3"/>
+    <path class="edge association" data-source="ErpInvoiceLineItem" data-target="ErpPayableLineItem" d="M2661.2,1089.3 L2661.2,945.3 L2941.5,945.3 L2941.5,895.3"/>
+    <path class="edge association" data-source="ErpInvoiceLineItem" data-target="ErpPayment" d="M2635.7,1089.3 L2635.7,935.3 L2732.7,935.3 L2732.7,610.3"/>
+    <path class="edge association" data-source="ErpInvoiceLineItem" data-target="ErpQuoteLineItem" d="M2584.7,1089.3 L2584.7,935.3 L2298.9,935.3 L2298.9,837.3"/>
+    <path class="edge association" data-source="ErpInvoiceLineItem" data-target="ErpRecDelvLineItem" d="M2559.2,1089.3 L2559.2,945.3 L1182,945.3 L1182,592.3"/>
+    <path class="edge association" data-source="ErpInvoiceLineItem" data-target="ErpRecLineItem" d="M2712.2,1156 L2991.9,1068.5 A4.5,4.5 0 0 1 3000.5,1065.8 L3570.7,887.6"/>
+    <path class="edge association" data-source="ErpInvoiceLineItem" data-target="UserAttribute" d="M2533.7,1089.3 L2533.7,955.3 L1058,955.3 L1058,905.3"/>
+    <path class="edge association" data-source="ErpIssueInventory" data-target="TypeMaterial" d="M3205.8,483.3 L3205.8,346.3"/>
+    <path class="edge association" data-source="ErpJournalEntry" data-target="ErpJournal" d="M2901.7,1423.3 L2901.7,1286.3"/>
+    <path class="edge association" data-source="ErpJournalEntry" data-target="ErpLedgerEntry" d="M2791.2,1482 L976.7,1222.6"/>
+    <path class="edge association" data-source="ErpJournalEntry" data-target="ErpPayableLineItem" d="M2938.5,1423.3 L2938.5,1315.3 L2996.2,1315.3 L2996.2,895.3"/>
+    <path class="edge association" data-source="ErpJournalEntry" data-target="ErpRecLineItem" d="M2975.3,1423.3 L2975.3,1325.3 L3659.3,1325.3 L3659.3,901.3"/>
+    <path class="edge association" data-source="ErpLedBudLineItem" data-target="ErpLedgerEntry" d="M217.3,1392.8 L755.7,1238.5"/>
+    <path class="edge association" data-source="ErpLedBudLineItem" data-target="ErpLedgerBudget" d="M110,1381.3 L110,1286.3"/>
+    <path class="edge association" data-source="ErpLedgerEntry" data-target="ErpLedger" d="M829.3,1132.3 L829.3,1037.3"/>
+    <path class="edge association" data-source="ErpLedgerEntry" data-target="UserAttribute" d="M903,1132.3 L903,1066.3 L995.7,1066.3 L995.7,905.3"/>
+    <path class="edge association" data-source="ErpPOLineItem" data-target="ErpPurchaseOrder" d="M1716.6,783.3 L1716.6,646.3"/>
+    <path class="edge association" data-source="ErpPOLineItem" data-target="ErpRecDelvLineItem" d="M1691,783.3 L1691,675.3 L1223.3,675.3 L1223.3,592.3"/>
+    <path class="edge association" data-source="ErpPOLineItem" data-target="ErpReqLineItem" d="M1767.8,783.3 L1767.8,691.3 L2250.9,691.3 L2250.9,631.3"/>
+    <path class="edge association" data-source="ErpPayableLineItem" data-target="ErpPayable" d="M2996.2,826.3 L2996.2,731.3"/>
+    <path class="edge association" data-source="ErpPayableLineItem" data-target="ErpPayment" d="M2941.5,826.3 L2941.5,776.3 L2773.2,776.3 L2773.2,610.3"/>
+    <path class="edge association" data-source="ErpRecLineItem" data-target="ErpPayment" d="M3570.7,844.4 L2854.2,603.1"/>
+    <path class="edge association" data-source="OldPerson" data-target="ErpPersonnel" d="M272.7,168 L272.7,118 L441.8,118 L441.8,89"/>
+    <path class="edge association" data-source="ErpTimeEntry" data-target="ErpProjectAccounting" d="M626.3,166 L626.3,71"/>
+    <path class="edge association" data-source="ErpQuoteLineItem" data-target="ErpQuote" d="M2336.7,768.3 L2336.7,681.3 L2511.9,681.3 L2511.9,652.3"/>
+    <path class="edge association" data-source="ErpQuoteLineItem" data-target="ErpReqLineItem" d="M2298.9,768.3 L2298.9,631.3"/>
+    <path class="edge association" data-source="ErpRecDelvLineItem" data-target="ErpReceiveDelivery" d="M1182,523.3 L1182,449.3"/>
+    <path class="edge association" data-source="ErpRecLineItem" data-target="ErpReceivable" d="M3659.3,832.3 L3659.3,737.3"/>
+    <path class="edge association" data-source="ErpReqLineItem" data-target="ErpRequisition" d="M2202.9,498.9 L2082.3,388.3"/>
+    <path class="edge association" data-source="ErpReqLineItem" data-target="TypeMaterial" d="M2346.9,543.4 L3131.8,309.9"/>
+    <path class="edge association" data-source="ErpSiteLevelData" data-target="LandProperty" d="M324.5,883.3 L324.5,809.3"/>
+    <path class="edge association" data-source="ErpTimeEntry" data-target="ErpTimeSheet" d="M666,166 L666,116 L863.8,116 L863.8,87"/>
+    <path class="edge association" data-source="LandProperty" data-target="Location" d="M324.5,692.3 L324.5,618.3"/>
+    <path class="edge association" data-source="MaterialItem" data-target="TypeMaterial" d="M3463.3,446.3 L3463.3,417.3 L3242.8,417.3 L3242.8,346.3"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Asset" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Asset">
+      <rect class="box" x="476.3" y="713.3" width="260" height="341" rx="3"/>
+      <path class="header" d="M476.3,756.3 V716.3 Q476.3,713.3 479.3,713.3 H733.3 Q736.3,713.3 736.3,716.3 V756.3 Z"/>
+      <text class="parent" x="730.3" y="730.3" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="606.3" y="745.5" text-anchor="middle">Asset</text>
+      <line class="separator" x1="476.3" y1="756.3" x2="736.3" y2="756.3"/>
+      <text class="attribute" x="486.3" y="773.2">+ acceptanceTest: AcceptanceTest</text>
+      <text class="attribute" x="486.3" y="789.2">+ critical: Boolean</text>
+      <text class="attribute" x="486.3" y="805.2">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="486.3" y="821.2">+ inUseDate: InUseDate</text>
+      <text class="attribute" x="486.3" y="837.2">+ inUseState: InUseStateKind</text>
+      <text class="attribute" x="486.3" y="853.2">+ initialCondition: String</text>
+      <text class="attribute" x="486.3" y="869.2">+ initialLossOfLife: PerCent</text>
+      <text class="attribute" x="486.3" y="885.2">+ kind: AssetKind</text>
+      <text class="attribute" x="486.3" y="901.2">+ lifecycleDate: LifecycleDate</text>
+      <text class="attribute" x="486.3" y="917.2">+ lifecycleState: AssetLifecycleStateKind</text>
+      <text class="attribute" x="486.3" y="933.2">+ lotNumber: String</text>
+      <text class="attribute" x="486.3" y="949.2">+ position: String</text>
+      <text class="attribute" x="486.3" y="965.2">+ purchasePrice: Money</text>
+      <text class="attribute" x="486.3" y="981.2">+ retiredReason: RetiredReasonKind</text>
+      <text class="attribute" x="486.3" y="997.2">+ serialNumber: String</text>
+      <text class="attribute" x="486.3" y="1013.2">+ status: Status</text>
+      <text class="attribute" x="486.3" y="1029.2">+ type: String</text>
+      <text class="attribute" x="486.3" y="1045.2">+ utcNumber: String</text>
+      <rect class="outline" x="476.3" y="713.3" width="260" height="341" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetModelCatalogueItem" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfAssetInfo/AssetModelCatalogueItem">
+      <rect class="box" x="1862.6" y="556.3" width="209" height="69" rx="3"/>
+      <path class="header" d="M1862.6,599.3 V559.3 Q1862.6,556.3 1865.6,556.3 H2068.6 Q2071.6,556.3 2071.6,559.3 V599.3 Z"/>
+      <text class="parent" x="2065.6" y="573.3" text-anchor="end">Document</text>
+      <text class="name" x="1967.1" y="588.5" text-anchor="middle">AssetModelCatalogueItem</text>
+      <line class="separator" x1="1862.6" y1="599.3" x2="2071.6" y2="599.3"/>
+      <text class="attribute" x="1872.6" y="616.2">+ unitCost: Money</text>
+      <rect class="outline" x="1862.6" y="556.3" width="209" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="CatalogAssetType" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/CatalogAssetType">
+      <rect class="box" x="2180.4" y="228.3" width="189" height="133" rx="3"/>
+      <path class="header" d="M2180.4,271.3 V231.3 Q2180.4,228.3 2183.4,228.3 H2366.4 Q2369.4,228.3 2369.4,231.3 V271.3 Z"/>
+      <text class="parent" x="2363.4" y="245.3" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="2274.9" y="260.5" text-anchor="middle">CatalogAssetType</text>
+      <line class="separator" x1="2180.4" y1="271.3" x2="2369.4" y2="271.3"/>
+      <text class="attribute" x="2190.4" y="288.2">+ estimatedUnitCost: Money</text>
+      <text class="attribute" x="2190.4" y="304.2">+ kind: AssetKind</text>
+      <text class="attribute" x="2190.4" y="320.2">+ quantity: StringQuantity</text>
+      <text class="attribute" x="2190.4" y="336.2">+ stockItem: Boolean</text>
+      <text class="attribute" x="2190.4" y="352.2">+ type: String</text>
+      <rect class="outline" x="2180.4" y="228.3" width="189" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpBOM" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpBOM">
+      <rect class="box" x="1384.9" y="321.3" width="100" height="51" rx="3"/>
+      <rect class="header" x="1384.9" y="321.3" width="100" height="51" rx="3"/>
+      <text class="parent" x="1478.9" y="342.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="1434.9" y="357.5" text-anchor="middle">ErpBOM</text>
+      <rect class="outline" x="1384.9" y="321.3" width="100" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpBankAccount" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpBankAccount">
+      <rect class="box" x="536" y="332.3" width="138" height="69" rx="3"/>
+      <path class="header" d="M536,375.3 V335.3 Q536,332.3 539,332.3 H671 Q674,332.3 674,335.3 V375.3 Z"/>
+      <text class="parent" x="668" y="349.3" text-anchor="end">BankAccount</text>
+      <text class="name" x="605" y="364.5" text-anchor="middle">ErpBankAccount</text>
+      <line class="separator" x1="536" y1="375.3" x2="674" y2="375.3"/>
+      <text class="attribute" x="546" y="392.2">+ bankABA: String</text>
+      <rect class="outline" x="536" y="332.3" width="138" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpBomItemData" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpBomItemData">
+      <rect class="box" x="1387.3" y="467.3" width="143" height="51" rx="3"/>
+      <rect class="header" x="1387.3" y="467.3" width="143" height="51" rx="3"/>
+      <text class="parent" x="1524.3" y="488.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="1458.8" y="503.5" text-anchor="middle">ErpBomItemData</text>
+      <rect class="outline" x="1387.3" y="467.3" width="143" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpChartOfAccounts" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpChartOfAccounts">
+      <rect class="box" x="164" y="330.7" width="166" height="51" rx="3"/>
+      <rect class="header" x="164" y="330.7" width="166" height="51" rx="3"/>
+      <text class="parent" x="324" y="351.7" text-anchor="end">ErpDocument</text>
+      <text class="name" x="247" y="366.9" text-anchor="middle">ErpChartOfAccounts</text>
+      <rect class="outline" x="164" y="330.7" width="166" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpCompetency" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpCompetency">
+      <rect class="box" x="167.8" y="22" width="133" height="51" rx="3"/>
+      <rect class="header" x="167.8" y="22" width="133" height="51" rx="3"/>
+      <text class="parent" x="294.8" y="43" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="234.3" y="58.2" text-anchor="middle">ErpCompetency</text>
+      <rect class="outline" x="167.8" y="22" width="133" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpEngChangeOrder" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpEngChangeOrder">
+      <rect class="box" x="350" y="157.5" width="166" height="51" rx="3"/>
+      <rect class="header" x="350" y="157.5" width="166" height="51" rx="3"/>
+      <text class="parent" x="510" y="178.5" text-anchor="end">ErpDocument</text>
+      <text class="name" x="433" y="193.7" text-anchor="middle">ErpEngChangeOrder</text>
+      <rect class="outline" x="350" y="157.5" width="166" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpInventory" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpInventory">
+      <rect class="box" x="721.3" y="549.3" width="119" height="69" rx="3"/>
+      <path class="header" d="M721.3,592.3 V552.3 Q721.3,549.3 724.3,549.3 H837.3 Q840.3,549.3 840.3,552.3 V592.3 Z"/>
+      <text class="parent" x="834.3" y="566.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="780.8" y="581.5" text-anchor="middle">ErpInventory</text>
+      <line class="separator" x1="721.3" y1="592.3" x2="840.3" y2="592.3"/>
+      <text class="attribute" x="731.3" y="609.2">+ status: Status</text>
+      <rect class="outline" x="721.3" y="549.3" width="119" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpInventoryCount" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpInventoryCount">
+      <rect class="box" x="20" y="149.5" width="156" height="69" rx="3"/>
+      <path class="header" d="M20,192.5 V152.5 Q20,149.5 23,149.5 H173 Q176,149.5 176,152.5 V192.5 Z"/>
+      <text class="parent" x="170" y="166.5" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="98" y="181.7" text-anchor="middle">ErpInventoryCount</text>
+      <line class="separator" x1="20" y1="192.5" x2="176" y2="192.5"/>
+      <text class="attribute" x="30" y="209.4">+ status: Status</text>
+      <rect class="outline" x="20" y="149.5" width="156" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpInvoice" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpInvoice">
+      <rect class="box" x="2499.7" y="709.3" width="221" height="197" rx="3"/>
+      <path class="header" d="M2499.7,752.3 V712.3 Q2499.7,709.3 2502.7,709.3 H2717.7 Q2720.7,709.3 2720.7,712.3 V752.3 Z"/>
+      <text class="parent" x="2714.7" y="726.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="2610.2" y="741.5" text-anchor="middle">ErpInvoice</text>
+      <line class="separator" x1="2499.7" y1="752.3" x2="2720.7" y2="752.3"/>
+      <text class="attribute" x="2509.7" y="769.2">+ amount: Money</text>
+      <text class="attribute" x="2509.7" y="785.2">+ billMediaKind: BillMediaKind</text>
+      <text class="attribute" x="2509.7" y="801.2">+ dueDate: Date</text>
+      <text class="attribute" x="2509.7" y="817.2">+ kind: ErpInvoiceKind</text>
+      <text class="attribute" x="2509.7" y="833.2">+ mailedDate: Date</text>
+      <text class="attribute" x="2509.7" y="849.2">+ proForma: Boolean</text>
+      <text class="attribute" x="2509.7" y="865.2">+ referenceNumber: String</text>
+      <text class="attribute" x="2509.7" y="881.2">+ transactionDateTime: DateTime</text>
+      <text class="attribute" x="2509.7" y="897.2">+ transferType: String</text>
+      <rect class="outline" x="2499.7" y="709.3" width="221" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpInvoiceLineItem" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpInvoiceLineItem">
+      <rect class="box" x="2508.2" y="1089.3" width="204" height="197" rx="3"/>
+      <path class="header" d="M2508.2,1132.3 V1092.3 Q2508.2,1089.3 2511.2,1089.3 H2709.2 Q2712.2,1089.3 2712.2,1092.3 V1132.3 Z"/>
+      <text class="parent" x="2706.2" y="1106.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="2610.2" y="1121.5" text-anchor="middle">ErpInvoiceLineItem</text>
+      <line class="separator" x1="2508.2" y1="1132.3" x2="2712.2" y2="1132.3"/>
+      <text class="attribute" x="2518.2" y="1149.2">+ billPeriod: DateTimeInterval</text>
+      <text class="attribute" x="2518.2" y="1165.2">+ glAccount: String</text>
+      <text class="attribute" x="2518.2" y="1181.2">+ glDateTime: DateTime</text>
+      <text class="attribute" x="2518.2" y="1197.2">+ kind: ErpInvoiceLineItemKind</text>
+      <text class="attribute" x="2518.2" y="1213.2">+ lineAmount: Float</text>
+      <text class="attribute" x="2518.2" y="1229.2">+ lineNumber: String</text>
+      <text class="attribute" x="2518.2" y="1245.2">+ lineVersion: String</text>
+      <text class="attribute" x="2518.2" y="1261.2">+ netAmount: Float</text>
+      <text class="attribute" x="2518.2" y="1277.2">+ previousAmount: Float</text>
+      <rect class="outline" x="2508.2" y="1089.3" width="204" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpIssueInventory" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpIssueInventory">
+      <rect class="box" x="3105.2" y="483.3" width="151" height="69" rx="3"/>
+      <path class="header" d="M3105.2,526.3 V486.3 Q3105.2,483.3 3108.2,483.3 H3253.2 Q3256.2,483.3 3256.2,486.3 V526.3 Z"/>
+      <text class="parent" x="3250.2" y="500.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="3180.7" y="515.5" text-anchor="middle">ErpIssueInventory</text>
+      <line class="separator" x1="3105.2" y1="526.3" x2="3256.2" y2="526.3"/>
+      <text class="attribute" x="3115.2" y="543.2">+ status: Status</text>
+      <rect class="outline" x="3105.2" y="483.3" width="151" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpItemMaster" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpItemMaster">
+      <rect class="box" x="516.8" y="549.3" width="127" height="69" rx="3"/>
+      <path class="header" d="M516.8,592.3 V552.3 Q516.8,549.3 519.8,549.3 H640.8 Q643.8,549.3 643.8,552.3 V592.3 Z"/>
+      <text class="parent" x="637.8" y="566.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="580.3" y="581.5" text-anchor="middle">ErpItemMaster</text>
+      <line class="separator" x1="516.8" y1="592.3" x2="643.8" y2="592.3"/>
+      <text class="attribute" x="526.8" y="609.2">+ status: Status</text>
+      <rect class="outline" x="516.8" y="549.3" width="127" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpJournal" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpJournal">
+      <rect class="box" x="2851.7" y="1235.3" width="100" height="51" rx="3"/>
+      <rect class="header" x="2851.7" y="1235.3" width="100" height="51" rx="3"/>
+      <text class="parent" x="2945.7" y="1256.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="2901.7" y="1271.5" text-anchor="middle">ErpJournal</text>
+      <rect class="outline" x="2851.7" y="1235.3" width="100" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpJournalEntry" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpJournalEntry">
+      <rect class="box" x="2791.2" y="1423.3" width="221" height="149" rx="3"/>
+      <path class="header" d="M2791.2,1466.3 V1426.3 Q2791.2,1423.3 2794.2,1423.3 H3009.2 Q3012.2,1423.3 3012.2,1426.3 V1466.3 Z"/>
+      <text class="parent" x="3006.2" y="1440.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="2901.7" y="1455.5" text-anchor="middle">ErpJournalEntry</text>
+      <line class="separator" x1="2791.2" y1="1466.3" x2="3012.2" y2="1466.3"/>
+      <text class="attribute" x="2801.2" y="1483.2">+ accountID: String</text>
+      <text class="attribute" x="2801.2" y="1499.2">+ amount: Money</text>
+      <text class="attribute" x="2801.2" y="1515.2">+ postingDateTime: DateTime</text>
+      <text class="attribute" x="2801.2" y="1531.2">+ sourceID: String</text>
+      <text class="attribute" x="2801.2" y="1547.2">+ status: Status</text>
+      <text class="attribute" x="2801.2" y="1563.2">+ transactionDateTime: DateTime</text>
+      <rect class="outline" x="2791.2" y="1423.3" width="221" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpLedBudLineItem" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpLedBudLineItem">
+      <rect class="box" x="56.3" y="1381.3" width="161" height="69" rx="3"/>
+      <path class="header" d="M56.3,1424.3 V1384.3 Q56.3,1381.3 59.3,1381.3 H214.3 Q217.3,1381.3 217.3,1384.3 V1424.3 Z"/>
+      <text class="parent" x="211.3" y="1398.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="136.8" y="1413.5" text-anchor="middle">ErpLedBudLineItem</text>
+      <line class="separator" x1="56.3" y1="1424.3" x2="217.3" y2="1424.3"/>
+      <text class="attribute" x="66.3" y="1441.2">+ status: Status</text>
+      <rect class="outline" x="56.3" y="1381.3" width="161" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpLedger" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpLedger">
+      <rect class="box" x="779.3" y="986.3" width="100" height="51" rx="3"/>
+      <rect class="header" x="779.3" y="986.3" width="100" height="51" rx="3"/>
+      <text class="parent" x="873.3" y="1007.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="829.3" y="1022.5" text-anchor="middle">ErpLedger</text>
+      <rect class="outline" x="779.3" y="986.3" width="100" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpLedgerBudget" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpLedgerBudget">
+      <rect class="box" x="37" y="1235.3" width="146" height="51" rx="3"/>
+      <rect class="header" x="37" y="1235.3" width="146" height="51" rx="3"/>
+      <text class="parent" x="177" y="1256.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="110" y="1271.5" text-anchor="middle">ErpLedgerBudget</text>
+      <rect class="outline" x="37" y="1235.3" width="146" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpLedgerEntry" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpLedgerEntry">
+      <rect class="box" x="755.7" y="1132.3" width="221" height="149" rx="3"/>
+      <path class="header" d="M755.7,1175.3 V1135.3 Q755.7,1132.3 758.7,1132.3 H973.7 Q976.7,1132.3 976.7,1135.3 V1175.3 Z"/>
+      <text class="parent" x="970.7" y="1149.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="866.2" y="1164.5" text-anchor="middle">ErpLedgerEntry</text>
+      <line class="separator" x1="755.7" y1="1175.3" x2="976.7" y2="1175.3"/>
+      <text class="attribute" x="765.7" y="1192.2">+ accountID: String</text>
+      <text class="attribute" x="765.7" y="1208.2">+ accountKind: ErpAccountKind</text>
+      <text class="attribute" x="765.7" y="1224.2">+ amount: Money</text>
+      <text class="attribute" x="765.7" y="1240.2">+ postedDateTime: DateTime</text>
+      <text class="attribute" x="765.7" y="1256.2">+ status: Status</text>
+      <text class="attribute" x="765.7" y="1272.2">+ transactionDateTime: DateTime</text>
+      <rect class="outline" x="755.7" y="1132.3" width="221" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpPOLineItem" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpPOLineItem">
+      <rect class="box" x="1665.4" y="783.3" width="128" height="51" rx="3"/>
+      <rect class="header" x="1665.4" y="783.3" width="128" height="51" rx="3"/>
+      <text class="parent" x="1787.4" y="804.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="1729.4" y="819.5" text-anchor="middle">ErpPOLineItem</text>
+      <rect class="outline" x="1665.4" y="783.3" width="128" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpPayable" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpPayable">
+      <rect class="box" x="2945.7" y="680.3" width="101" height="51" rx="3"/>
+      <rect class="header" x="2945.7" y="680.3" width="101" height="51" rx="3"/>
+      <text class="parent" x="3040.7" y="701.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="2996.2" y="716.5" text-anchor="middle">ErpPayable</text>
+      <rect class="outline" x="2945.7" y="680.3" width="101" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpPayableLineItem" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpPayableLineItem">
+      <rect class="box" x="2886.8" y="826.3" width="164" height="69" rx="3"/>
+      <path class="header" d="M2886.8,869.3 V829.3 Q2886.8,826.3 2889.8,826.3 H3047.8 Q3050.8,826.3 3050.8,829.3 V869.3 Z"/>
+      <text class="parent" x="3044.8" y="843.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="2968.8" y="858.5" text-anchor="middle">ErpPayableLineItem</text>
+      <line class="separator" x1="2886.8" y1="869.3" x2="3050.8" y2="869.3"/>
+      <text class="attribute" x="2896.8" y="886.2">+ status: Status</text>
+      <rect class="outline" x="2886.8" y="826.3" width="164" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpPayment" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpPayment">
+      <rect class="box" x="2692.2" y="541.3" width="162" height="69" rx="3"/>
+      <path class="header" d="M2692.2,584.3 V544.3 Q2692.2,541.3 2695.2,541.3 H2851.2 Q2854.2,541.3 2854.2,544.3 V584.3 Z"/>
+      <text class="parent" x="2848.2" y="558.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="2773.2" y="573.5" text-anchor="middle">ErpPayment</text>
+      <line class="separator" x1="2692.2" y1="584.3" x2="2854.2" y2="584.3"/>
+      <text class="attribute" x="2702.2" y="601.2">+ termsPayment: String</text>
+      <rect class="outline" x="2692.2" y="541.3" width="162" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpPersonnel" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpPersonnel">
+      <rect class="box" x="382.3" y="20" width="119" height="69" rx="3"/>
+      <path class="header" d="M382.3,63 V23 Q382.3,20 385.3,20 H498.3 Q501.3,20 501.3,23 V63 Z"/>
+      <text class="parent" x="495.3" y="37" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="441.8" y="52.2" text-anchor="middle">ErpPersonnel</text>
+      <line class="separator" x1="382.3" y1="63" x2="501.3" y2="63"/>
+      <text class="attribute" x="392.3" y="79.9">+ status: Status</text>
+      <rect class="outline" x="382.3" y="20" width="119" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpProjectAccounting" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpProjectAccounting">
+      <rect class="box" x="538.3" y="20" width="176" height="51" rx="3"/>
+      <rect class="header" x="538.3" y="20" width="176" height="51" rx="3"/>
+      <text class="parent" x="708.3" y="41" text-anchor="end">ErpDocument</text>
+      <text class="name" x="626.3" y="56.2" text-anchor="middle">ErpProjectAccounting</text>
+      <rect class="outline" x="538.3" y="20" width="176" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpPurchaseOrder" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpPurchaseOrder">
+      <rect class="box" x="1640.6" y="595.3" width="152" height="51" rx="3"/>
+      <rect class="header" x="1640.6" y="595.3" width="152" height="51" rx="3"/>
+      <text class="parent" x="1786.6" y="616.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="1716.6" y="631.5" text-anchor="middle">ErpPurchaseOrder</text>
+      <rect class="outline" x="1640.6" y="595.3" width="152" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpQuote" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpQuote">
+      <rect class="box" x="2461.9" y="601.3" width="100" height="51" rx="3"/>
+      <rect class="header" x="2461.9" y="601.3" width="100" height="51" rx="3"/>
+      <text class="parent" x="2555.9" y="622.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="2511.9" y="637.5" text-anchor="middle">ErpQuote</text>
+      <rect class="outline" x="2461.9" y="601.3" width="100" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpQuoteLineItem" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpQuoteLineItem">
+      <rect class="box" x="2223.4" y="768.3" width="151" height="69" rx="3"/>
+      <path class="header" d="M2223.4,811.3 V771.3 Q2223.4,768.3 2226.4,768.3 H2371.4 Q2374.4,768.3 2374.4,771.3 V811.3 Z"/>
+      <text class="parent" x="2368.4" y="785.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="2298.9" y="800.5" text-anchor="middle">ErpQuoteLineItem</text>
+      <line class="separator" x1="2223.4" y1="811.3" x2="2374.4" y2="811.3"/>
+      <text class="attribute" x="2233.4" y="828.2">+ status: Status</text>
+      <rect class="outline" x="2223.4" y="768.3" width="151" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpRecDelvLineItem" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpRecDelvLineItem">
+      <rect class="box" x="1099.5" y="523.3" width="165" height="69" rx="3"/>
+      <path class="header" d="M1099.5,566.3 V526.3 Q1099.5,523.3 1102.5,523.3 H1261.5 Q1264.5,523.3 1264.5,526.3 V566.3 Z"/>
+      <text class="parent" x="1258.5" y="540.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="1182" y="555.5" text-anchor="middle">ErpRecDelvLineItem</text>
+      <line class="separator" x1="1099.5" y1="566.3" x2="1264.5" y2="566.3"/>
+      <text class="attribute" x="1109.5" y="583.2">+ status: Status</text>
+      <rect class="outline" x="1099.5" y="523.3" width="165" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpRecLineItem" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpRecLineItem">
+      <rect class="box" x="3570.7" y="832.3" width="133" height="69" rx="3"/>
+      <path class="header" d="M3570.7,875.3 V835.3 Q3570.7,832.3 3573.7,832.3 H3700.7 Q3703.7,832.3 3703.7,835.3 V875.3 Z"/>
+      <text class="parent" x="3697.7" y="849.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="3637.2" y="864.5" text-anchor="middle">ErpRecLineItem</text>
+      <line class="separator" x1="3570.7" y1="875.3" x2="3703.7" y2="875.3"/>
+      <text class="attribute" x="3580.7" y="892.2">+ status: Status</text>
+      <rect class="outline" x="3570.7" y="832.3" width="133" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpReceivable" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpReceivable">
+      <rect class="box" x="3598.3" y="686.3" width="122" height="51" rx="3"/>
+      <rect class="header" x="3598.3" y="686.3" width="122" height="51" rx="3"/>
+      <text class="parent" x="3714.3" y="707.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="3659.3" y="722.5" text-anchor="middle">ErpReceivable</text>
+      <rect class="outline" x="3598.3" y="686.3" width="122" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpReceiveDelivery" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpReceiveDelivery">
+      <rect class="box" x="1102" y="398.3" width="160" height="51" rx="3"/>
+      <rect class="header" x="1102" y="398.3" width="160" height="51" rx="3"/>
+      <text class="parent" x="1256" y="419.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="1182" y="434.5" text-anchor="middle">ErpReceiveDelivery</text>
+      <rect class="outline" x="1102" y="398.3" width="160" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpReqLineItem" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpReqLineItem">
+      <rect class="box" x="2202.9" y="498.3" width="144" height="133" rx="3"/>
+      <path class="header" d="M2202.9,541.3 V501.3 Q2202.9,498.3 2205.9,498.3 H2343.9 Q2346.9,498.3 2346.9,501.3 V541.3 Z"/>
+      <text class="parent" x="2340.9" y="515.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="2274.9" y="530.5" text-anchor="middle">ErpReqLineItem</text>
+      <line class="separator" x1="2202.9" y1="541.3" x2="2346.9" y2="541.3"/>
+      <text class="attribute" x="2212.9" y="558.2">+ code: String</text>
+      <text class="attribute" x="2212.9" y="574.2">+ cost: Money</text>
+      <text class="attribute" x="2212.9" y="590.2">+ deliveryDate: Date</text>
+      <text class="attribute" x="2212.9" y="606.2">+ quantity: Integer</text>
+      <text class="attribute" x="2212.9" y="622.2">+ status: Status</text>
+      <rect class="outline" x="2202.9" y="498.3" width="144" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpRequisition" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpRequisition">
+      <rect class="box" x="1991.4" y="337.3" width="126" height="51" rx="3"/>
+      <rect class="header" x="1991.4" y="337.3" width="126" height="51" rx="3"/>
+      <text class="parent" x="2111.4" y="358.3" text-anchor="end">ErpDocument</text>
+      <text class="name" x="2054.4" y="373.5" text-anchor="middle">ErpRequisition</text>
+      <rect class="outline" x="1991.4" y="337.3" width="126" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpSalesOrder" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpSalesOrder">
+      <rect class="box" x="20" y="238.5" width="124" height="51" rx="3"/>
+      <rect class="header" x="20" y="238.5" width="124" height="51" rx="3"/>
+      <text class="parent" x="138" y="259.5" text-anchor="end">ErpDocument</text>
+      <text class="name" x="82" y="274.7" text-anchor="middle">ErpSalesOrder</text>
+      <rect class="outline" x="20" y="238.5" width="124" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpSiteLevelData" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpSiteLevelData">
+      <rect class="box" x="252" y="883.3" width="145" height="69" rx="3"/>
+      <path class="header" d="M252,926.3 V886.3 Q252,883.3 255,883.3 H394 Q397,883.3 397,886.3 V926.3 Z"/>
+      <text class="parent" x="391" y="900.3" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="324.5" y="915.5" text-anchor="middle">ErpSiteLevelData</text>
+      <line class="separator" x1="252" y1="926.3" x2="397" y2="926.3"/>
+      <text class="attribute" x="262" y="943.2">+ status: Status</text>
+      <rect class="outline" x="252" y="883.3" width="145" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpTimeEntry" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpTimeEntry">
+      <rect class="box" x="586.7" y="166" width="119" height="69" rx="3"/>
+      <path class="header" d="M586.7,209 V169 Q586.7,166 589.7,166 H702.7 Q705.7,166 705.7,169 V209 Z"/>
+      <text class="parent" x="699.7" y="183" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="646.2" y="198.2" text-anchor="middle">ErpTimeEntry</text>
+      <line class="separator" x1="586.7" y1="209" x2="705.7" y2="209"/>
+      <text class="attribute" x="596.7" y="225.9">+ status: Status</text>
+      <rect class="outline" x="586.7" y="166" width="119" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpTimeSheet" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpTimeSheet">
+      <rect class="box" x="803.3" y="36" width="121" height="51" rx="3"/>
+      <rect class="header" x="803.3" y="36" width="121" height="51" rx="3"/>
+      <text class="parent" x="918.3" y="57" text-anchor="end">ErpDocument</text>
+      <text class="name" x="863.8" y="72.2" text-anchor="middle">ErpTimeSheet</text>
+      <rect class="outline" x="803.3" y="36" width="121" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="LandProperty" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfLocations/LandProperty">
+      <rect class="box" x="200.5" y="692.3" width="248" height="117" rx="3"/>
+      <path class="header" d="M200.5,735.3 V695.3 Q200.5,692.3 203.5,692.3 H445.5 Q448.5,692.3 448.5,695.3 V735.3 Z"/>
+      <text class="parent" x="442.5" y="709.3" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="324.5" y="724.5" text-anchor="middle">LandProperty</text>
+      <line class="separator" x1="200.5" y1="735.3" x2="448.5" y2="735.3"/>
+      <text class="attribute" x="210.5" y="752.2">+ demographicKind: DemographicKind</text>
+      <text class="attribute" x="210.5" y="768.2">+ externalRecordReference: String</text>
+      <text class="attribute" x="210.5" y="784.2">+ kind: LandPropertyKind</text>
+      <text class="attribute" x="210.5" y="800.2">+ status: Status</text>
+      <rect class="outline" x="200.5" y="692.3" width="248" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="Location" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Location">
+      <rect class="box" x="240.8" y="421.3" width="251" height="197" rx="3"/>
+      <path class="header" d="M240.8,464.3 V424.3 Q240.8,421.3 243.8,421.3 H488.8 Q491.8,421.3 491.8,424.3 V464.3 Z"/>
+      <text class="parent" x="485.8" y="438.3" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="366.3" y="453.5" text-anchor="middle">Location</text>
+      <line class="separator" x1="240.8" y1="464.3" x2="491.8" y2="464.3"/>
+      <text class="attribute" x="250.8" y="481.2">+ direction: String</text>
+      <text class="attribute" x="250.8" y="497.2">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="250.8" y="513.2">+ geoInfoReference: String</text>
+      <text class="attribute" x="250.8" y="529.2">+ mainAddress: StreetAddress</text>
+      <text class="attribute" x="250.8" y="545.2">+ phone1: TelephoneNumber</text>
+      <text class="attribute" x="250.8" y="561.2">+ phone2: TelephoneNumber</text>
+      <text class="attribute" x="250.8" y="577.2">+ secondaryAddress: StreetAddress</text>
+      <text class="attribute" x="250.8" y="593.2">+ status: Status</text>
+      <text class="attribute" x="250.8" y="609.2">+ type: String</text>
+      <rect class="outline" x="240.8" y="421.3" width="251" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="MaterialItem" data-uml-href="/cim100/TC57CIM/IEC61968/Work/MaterialItem">
+      <rect class="box" x="3371.8" y="446.3" width="183" height="69" rx="3"/>
+      <path class="header" d="M3371.8,489.3 V449.3 Q3371.8,446.3 3374.8,446.3 H3551.8 Q3554.8,446.3 3554.8,449.3 V489.3 Z"/>
+      <text class="parent" x="3548.8" y="463.3" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="3463.3" y="478.5" text-anchor="middle">MaterialItem</text>
+      <line class="separator" x1="3371.8" y1="489.3" x2="3554.8" y2="489.3"/>
+      <text class="attribute" x="3381.8" y="506.2">+ quantity: IntegerQuantity</text>
+      <rect class="outline" x="3371.8" y="446.3" width="183" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="OldPerson" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfCommon/OldPerson">
+      <rect class="box" x="196" y="168" width="115" height="85" rx="3"/>
+      <path class="header" d="M196,211 V171 Q196,168 199,168 H308 Q311,168 311,171 V211 Z"/>
+      <text class="parent" x="305" y="185" text-anchor="end">Person</text>
+      <text class="name" x="253.5" y="200.2" text-anchor="middle">OldPerson</text>
+      <line class="separator" x1="196" y1="211" x2="311" y2="211"/>
+      <text class="attribute" x="206" y="227.9">+ status: Status</text>
+      <text class="attribute" x="206" y="243.9">+ type: String</text>
+      <rect class="outline" x="196" y="168" width="115" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="TypeMaterial" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfWork/TypeMaterial">
+      <rect class="box" x="3131.8" y="229.3" width="148" height="117" rx="3"/>
+      <path class="header" d="M3131.8,272.3 V232.3 Q3131.8,229.3 3134.8,229.3 H3276.8 Q3279.8,229.3 3279.8,232.3 V272.3 Z"/>
+      <text class="parent" x="3273.8" y="246.3" text-anchor="end">WorkDocument</text>
+      <text class="name" x="3205.8" y="261.5" text-anchor="middle">TypeMaterial</text>
+      <line class="separator" x1="3131.8" y1="272.3" x2="3279.8" y2="272.3"/>
+      <text class="attribute" x="3141.8" y="289.2">+ costType: String</text>
+      <text class="attribute" x="3141.8" y="305.2">+ estUnitCost: Money</text>
+      <text class="attribute" x="3141.8" y="321.2">+ quantity: String</text>
+      <text class="attribute" x="3141.8" y="337.2">+ stockItem: Boolean</text>
+      <rect class="outline" x="3131.8" y="229.3" width="148" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="UserAttribute" data-uml-href="/cim100/TC57CIM/IEC61968/Common/UserAttribute">
+      <rect class="box" x="933.3" y="817.3" width="187" height="88" rx="3"/>
+      <path class="header" d="M933.3,847.3 V820.3 Q933.3,817.3 936.3,817.3 H1117.3 Q1120.3,817.3 1120.3,820.3 V847.3 Z"/>
+      <text class="name" x="1026.8" y="836.5" text-anchor="middle">UserAttribute</text>
+      <line class="separator" x1="933.3" y1="847.3" x2="1120.3" y2="847.3"/>
+      <text class="attribute" x="943.3" y="864.2">+ name: String</text>
+      <text class="attribute" x="943.3" y="880.2">+ sequenceNumber: Integer</text>
+      <text class="attribute" x="943.3" y="896.2">+ value: StringQuantity</text>
+      <rect class="outline" x="933.3" y="817.3" width="187" height="88" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="637.3" y="706.3">+asset 0..1</text>
+    <text class="label" x="785.8" y="632.3">+erpInventory 0..1</text>
+    <text class="label" x="575.3" y="692.3" text-anchor="end">+asset 0..1</text>
+    <text class="label" x="585.3" y="632.3">+erpItemMaster 0..1</text>
+    <text class="label" x="740.4" y="821.3">+assets 0..*</text>
+    <text class="label" x="1095.2" y="600.5" text-anchor="end">+erpRecDeliveryItems 0..*</text>
+    <text class="label" x="494.8" y="706.2">+assets 0..*</text>
+    <text class="label" x="363.7" y="645">+location 0..1</text>
+    <text class="label" x="1747.2" y="734.3">+erpPOLineItems 0..*</text>
+    <text class="label" x="1937.3" y="639.3">+assetModelCatalogueItem 0..1</text>
+    <text class="label" x="2256.2" y="762.3" text-anchor="end">+erpQuoteLineItems 0..*</text>
+    <text class="label" x="2006.9" y="660.3">+assetModelCatalogueItem 0..1</text>
+    <text class="label" x="1487.6" y="439.3">+erpBomItemDatas 0..*</text>
+    <text class="label" x="2222.7" y="374.3" text-anchor="end">+typeAsset 0..1</text>
+    <text class="label" x="3101.5" y="511.4" text-anchor="end">+erpInventoryIssues 0..*</text>
+    <text class="label" x="2373" y="312.9">+typeAsset 0..1</text>
+    <text class="label" x="2279.9" y="470.3">+erpReqLineItems 0..*</text>
+    <text class="label" x="2279.9" y="396.3">+typeAsset 0..1</text>
+    <text class="label" x="1429.9" y="446.3" text-anchor="end">+erpBomItemDatas 0..*</text>
+    <text class="label" x="1439.9" y="386.3">+erpBOM 1</text>
+    <text class="label" x="229.3" y="147" text-anchor="end">+erpPersons 0..*</text>
+    <text class="label" x="239.3" y="87">+erpCompetency 0..1</text>
+    <text class="label" x="2615.2" y="1019.3">+erpInvoiceLineItems 0..*</text>
+    <text class="label" x="2615.2" y="920.3">+erpInvoice 1</text>
+    <text class="label" x="2494.2" y="1200.8" text-anchor="end">+componentErpInvoiceLineItems 0..*</text>
+    <text class="label" x="2494.2" y="1183.8" text-anchor="end">+containerErpInvoiceLineItem 0..1</text>
+    <text class="label" x="2859.8" y="1417.3" text-anchor="end">+erpJournalEntries 0..*</text>
+    <text class="label" x="2615.2" y="1300.3">+erpInvoiceLineItem 0..1</text>
+    <text class="label" x="2666.2" y="977.3">+erpInvoiceLineItem 0..1</text>
+    <text class="label" x="2936.5" y="908.3" text-anchor="end">+erpPayableLineItem 0..1</text>
+    <text class="label" x="2640.7" y="998.3">+erpInvoiceLineItems 0..*</text>
+    <text class="label" x="2727.7" y="623.3" text-anchor="end">+erpPayments 0..*</text>
+    <text class="label" x="2579.7" y="1046.3" text-anchor="end">+erpInvoiceLineItem 0..1</text>
+    <text class="label" x="2303.9" y="851.3">+erpQuoteLineItem 0..1</text>
+    <text class="label" x="2554.2" y="1068.3" text-anchor="end">+erpInvoiceLineItem 0..1</text>
+    <text class="label" x="1187" y="627.3">+erpRecDelvLineItem 0..1</text>
+    <text class="label" x="2715.9" y="1167.9">+erpInvoiceLineItem 0..1</text>
+    <text class="label" x="3566.9" y="882.7" text-anchor="end">+erpRecLineItem 0..1</text>
+    <text class="label" x="2528.7" y="1083.3" text-anchor="end">+erpInvoiceLineItems 0..*</text>
+    <text class="label" x="1063" y="940.3">+userAttributes 0..*</text>
+    <text class="label" x="3210.8" y="455.3">+erpIssueInventories 0..*</text>
+    <text class="label" x="3200.8" y="359.3" text-anchor="end">+typeMaterial 0..1</text>
+    <text class="label" x="2896.7" y="1402.3" text-anchor="end">+erpJournalEntries 0..*</text>
+    <text class="label" x="2906.7" y="1300.3">+erpJournal 1</text>
+    <text class="label" x="2787.8" y="1494.6" text-anchor="end">+erpJounalEntry 0..1</text>
+    <text class="label" x="980.1" y="1217.1">+erpLedgerEntry 0..1</text>
+    <text class="label" x="2943.5" y="1353.3">+erpJournalEntries 0..*</text>
+    <text class="label" x="3001.2" y="930.3">+erpPayableLineItems 0..*</text>
+    <text class="label" x="2980.3" y="1416.3">+erpJournalEntries 0..*</text>
+    <text class="label" x="3664.3" y="936.3">+erpRecLineItems 0..*</text>
+    <text class="label" x="221" y="1404.8">+erpLedgerEntry 0..1</text>
+    <text class="label" x="752" y="1233.4" text-anchor="end">+erpLedBudLineItem 0..1</text>
+    <text class="label" x="115" y="1374.3">+erpLedBudLineItems 0..*</text>
+    <text class="label" x="115" y="1300.3">+erpLedgerBudget 1</text>
+    <text class="label" x="824.3" y="1126.3" text-anchor="end">+erpLedgerEntries 0..*</text>
+    <text class="label" x="834.3" y="1051.3">+erpLedger 1</text>
+    <text class="label" x="908" y="1104.3">+erpLedgerEntries 0..*</text>
+    <text class="label" x="990.7" y="918.3" text-anchor="end">+userAttributes 0..*</text>
+    <text class="label" x="1711.6" y="762.3" text-anchor="end">+erpPOLineItems 0..*</text>
+    <text class="label" x="1721.6" y="660.3">+erpPurchaseOrder 1</text>
+    <text class="label" x="1686" y="777.3" text-anchor="end">+erpPOLineItem 0..1</text>
+    <text class="label" x="1228.3" y="648.3">+erpRecDelLineItem 0..1</text>
+    <text class="label" x="1772.8" y="713.3">+erpPOLineItem 0..1</text>
+    <text class="label" x="2245.9" y="644.3" text-anchor="end">+erpReqLineItem 0..1</text>
+    <text class="label" x="3001.2" y="798.3">+erpPayableLineItems 0..*</text>
+    <text class="label" x="3001.2" y="745.3">+erpPayable 1</text>
+    <text class="label" x="2936.5" y="820.3" text-anchor="end">+erpPayableLineItems 0..*</text>
+    <text class="label" x="2778.2" y="645.3">+erpPayments 0..*</text>
+    <text class="label" x="3566.9" y="856.3" text-anchor="end">+erpRecLineItems 0..*</text>
+    <text class="label" x="2858" y="598.2">+erpPayments 0..*</text>
+    <text class="label" x="277.7" y="140">+erpPersons 0..*</text>
+    <text class="label" x="446.8" y="103">+erpPersonnel 0..1</text>
+    <text class="label" x="621.3" y="153" text-anchor="end">+erpTimeEntries 0..*</text>
+    <text class="label" x="631.3" y="85">+erpProjectAccounting 0..1</text>
+    <text class="label" x="2341.7" y="719.3">+erpQuoteLineItems 0..*</text>
+    <text class="label" x="2516.9" y="666.3">+erpQuote 1</text>
+    <text class="label" x="2303.9" y="740.3">+erpQuoteLineItem 0..1</text>
+    <text class="label" x="2303.9" y="666.3">+erpReqLineItem 0..1</text>
+    <text class="label" x="1187" y="516.3">+erpRecDelvLineItems 0..*</text>
+    <text class="label" x="1187" y="463.3">+erpReceiveDelivery 1</text>
+    <text class="label" x="3664.3" y="804.3">+erpRecLineItems 0..*</text>
+    <text class="label" x="3664.3" y="751.3">+erpReceivable 1</text>
+    <text class="label" x="2198.7" y="509.1" text-anchor="end">+erpReqLineItems 0..*</text>
+    <text class="label" x="2082.4" y="402.6" text-anchor="end">+erpRequisition 1</text>
+    <text class="label" x="2350.6" y="555.4">+erpReqLineItems 0..*</text>
+    <text class="label" x="3128.1" y="304.8" text-anchor="end">+typeMaterial 0..1</text>
+    <text class="label" x="329.5" y="876.3">+erpSiteLevelDatas 0..*</text>
+    <text class="label" x="329.5" y="823.3">+landProperty 0..1</text>
+    <text class="label" x="671" y="138">+erpTimeEntries 0..*</text>
+    <text class="label" x="868.8" y="101">+erpTimeSheet 1</text>
+    <text class="label" x="329.5" y="685.3">+landProperties 0..*</text>
+    <text class="label" x="329.5" y="632.3">+locations 0..*</text>
+    <text class="label" x="3468.3" y="439.3">+materialItems 0..*</text>
+    <text class="label" x="3247.8" y="402.3">+typeMaterial 0..1</text>
+  </g>
+</svg>

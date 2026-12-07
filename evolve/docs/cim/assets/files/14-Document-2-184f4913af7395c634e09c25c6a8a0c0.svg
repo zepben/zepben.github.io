@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="400" height="1933" viewBox="0 0 400 1933">
+  <title>14-Document-2</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="Bid" data-target="Document" d="M157.5,333 L145.5,333 L145.5,289 L145.5,249" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="BillDeterminant" data-target="Document" d="M157.5,545 L145.5,545 L145.5,333"/>
+    <path class="edge generalisation" data-source="ChargeType" data-target="Document" d="M157.5,789 L145.5,789 L145.5,545"/>
+    <path class="edge generalisation" data-source="CongestionRevenueRight" data-target="Document" d="M157.5,937 L145.5,937 L145.5,789"/>
+    <path class="edge generalisation" data-source="EnergyTransaction" data-target="Document" d="M157.5,1101 L145.5,1101 L145.5,937"/>
+    <path class="edge generalisation" data-source="MarketFactors" data-target="Document" d="M157.5,1241 L145.5,1241 L145.5,1101"/>
+    <path class="edge generalisation" data-source="MarketStatement" data-target="Document" d="M157.5,1349 L145.5,1349 L145.5,1241"/>
+    <path class="edge generalisation" data-source="PassThroughBill" data-target="Document" d="M157.5,1633 L145.5,1633 L145.5,1349"/>
+    <path class="edge generalisation" data-source="Settlement" data-target="Document" d="M157.5,1885 L145.5,1885 L145.5,1633"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Bid" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/Bid">
+      <rect class="box" x="157.5" y="289" width="181" height="88" rx="3"/>
+      <path class="header" d="M157.5,319 V292 Q157.5,289 160.5,289 H335.5 Q338.5,289 338.5,292 V319 Z"/>
+      <text class="name" x="248" y="308.2" text-anchor="middle">Bid</text>
+      <line class="separator" x1="157.5" y1="319" x2="338.5" y2="319"/>
+      <text class="attribute" x="167.5" y="335.9">+ marketType: MarketType</text>
+      <text class="attribute" x="167.5" y="351.9">+ startTime: DateTime</text>
+      <text class="attribute" x="167.5" y="367.9">+ stopTime: DateTime</text>
+      <rect class="outline" x="157.5" y="289" width="181" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="BillDeterminant" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/BillDeterminant">
+      <rect class="box" x="157.5" y="389" width="194" height="312" rx="3"/>
+      <path class="header" d="M157.5,419 V392 Q157.5,389 160.5,389 H348.5 Q351.5,389 351.5,392 V419 Z"/>
+      <text class="name" x="254.5" y="408.2" text-anchor="middle">BillDeterminant</text>
+      <line class="separator" x1="157.5" y1="419" x2="351.5" y2="419"/>
+      <text class="attribute" x="167.5" y="435.9">+ calculationLevel: String</text>
+      <text class="attribute" x="167.5" y="451.9">+ configVersion: String</text>
+      <text class="attribute" x="167.5" y="467.9">+ deleteStatus: String</text>
+      <text class="attribute" x="167.5" y="483.9">+ effectiveDate: DateTime</text>
+      <text class="attribute" x="167.5" y="499.9">+ exception: String</text>
+      <text class="attribute" x="167.5" y="515.9">+ factor: String</text>
+      <text class="attribute" x="167.5" y="531.9">+ frequency: String</text>
+      <text class="attribute" x="167.5" y="547.9">+ numberInterval: Integer</text>
+      <text class="attribute" x="167.5" y="563.9">+ offset: String</text>
+      <text class="attribute" x="167.5" y="579.9">+ precisionLevel: String</text>
+      <text class="attribute" x="167.5" y="595.9">+ primaryYN: String</text>
+      <text class="attribute" x="167.5" y="611.9">+ referenceFlag: String</text>
+      <text class="attribute" x="167.5" y="627.9">+ reportable: String</text>
+      <text class="attribute" x="167.5" y="643.9">+ roundOff: String</text>
+      <text class="attribute" x="167.5" y="659.9">+ source: String</text>
+      <text class="attribute" x="167.5" y="675.9">+ terminationDate: DateTime</text>
+      <text class="attribute" x="167.5" y="691.9">+ unitOfMeasure: String</text>
+      <rect class="outline" x="157.5" y="389" width="194" height="312" rx="3"/>
+    </g>
+    <g class="class" data-name="ChargeType" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ParticipantInterfaces/ChargeType">
+      <rect class="box" x="157.5" y="713" width="194" height="152" rx="3"/>
+      <path class="header" d="M157.5,743 V716 Q157.5,713 160.5,713 H348.5 Q351.5,713 351.5,716 V743 Z"/>
+      <text class="name" x="254.5" y="732.2" text-anchor="middle">ChargeType</text>
+      <line class="separator" x1="157.5" y1="743" x2="351.5" y2="743"/>
+      <text class="attribute" x="167.5" y="759.9">+ chargeOrder: String</text>
+      <text class="attribute" x="167.5" y="775.9">+ chargeVersion: String</text>
+      <text class="attribute" x="167.5" y="791.9">+ effectiveDate: DateTime</text>
+      <text class="attribute" x="167.5" y="807.9">+ factor: String</text>
+      <text class="attribute" x="167.5" y="823.9">+ frequencyType: String</text>
+      <text class="attribute" x="167.5" y="839.9">+ terminationDate: DateTime</text>
+      <text class="attribute" x="167.5" y="855.9">+ totalInterval: String</text>
+      <rect class="outline" x="157.5" y="713" width="194" height="152" rx="3"/>
+    </g>
+    <g class="class" data-name="CongestionRevenueRight" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/CongestionRevenueRights/CongestionRevenueRight">
+      <rect class="box" x="157.5" y="877" width="222" height="120" rx="3"/>
+      <path class="header" d="M157.5,907 V880 Q157.5,877 160.5,877 H376.5 Q379.5,877 379.5,880 V907 Z"/>
+      <text class="name" x="268.5" y="896.2" text-anchor="middle">CongestionRevenueRight</text>
+      <line class="separator" x1="157.5" y1="907" x2="379.5" y2="907"/>
+      <text class="attribute" x="167.5" y="923.9">+ cRRcategory: CRRCategoryType</text>
+      <text class="attribute" x="167.5" y="939.9">+ cRRtype: CRRSegmentType</text>
+      <text class="attribute" x="167.5" y="955.9">+ hedgeType: CRRHedgeType</text>
+      <text class="attribute" x="167.5" y="971.9">+ timeOfUse: TimeOfUse</text>
+      <text class="attribute" x="167.5" y="987.9">+ tradeSliceID: String</text>
+      <rect class="outline" x="157.5" y="877" width="222" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="Document" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Document">
+      <rect class="box" x="20" y="20" width="251" height="229" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H268 Q271,20 271,23 V63 Z"/>
+      <text class="parent" x="265" y="37" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="145.5" y="52.2" text-anchor="middle">Document</text>
+      <line class="separator" x1="20" y1="63" x2="271" y2="63"/>
+      <text class="attribute" x="30" y="79.9">+ authorName: String</text>
+      <text class="attribute" x="30" y="95.9">+ comment: String</text>
+      <text class="attribute" x="30" y="111.9">+ createdDateTime: DateTime</text>
+      <text class="attribute" x="30" y="127.9">+ docStatus: Status</text>
+      <text class="attribute" x="30" y="143.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="30" y="159.9">+ lastModifiedDateTime: DateTime</text>
+      <text class="attribute" x="30" y="175.9">+ revisionNumber: String</text>
+      <text class="attribute" x="30" y="191.9">+ status: Status</text>
+      <text class="attribute" x="30" y="207.9">+ subject: String</text>
+      <text class="attribute" x="30" y="223.9">+ title: String</text>
+      <text class="attribute" x="30" y="239.9">+ type: String</text>
+      <rect class="outline" x="20" y="20" width="251" height="229" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyTransaction" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/EnergyTransaction">
+      <rect class="box" x="157.5" y="1009" width="209" height="184" rx="3"/>
+      <path class="header" d="M157.5,1039 V1012 Q157.5,1009 160.5,1009 H363.5 Q366.5,1009 366.5,1012 V1039 Z"/>
+      <text class="name" x="262" y="1028.2" text-anchor="middle">EnergyTransaction</text>
+      <line class="separator" x1="157.5" y1="1039" x2="366.5" y2="1039"/>
+      <text class="attribute" x="167.5" y="1055.9">+ capacityBacked: Boolean</text>
+      <text class="attribute" x="167.5" y="1071.9">+ congestChargeMax: Money</text>
+      <text class="attribute" x="167.5" y="1087.9">+ deliveryPointP: ActivePower</text>
+      <text class="attribute" x="167.5" y="1103.9">+ energyMin: ActivePower</text>
+      <text class="attribute" x="167.5" y="1119.9">+ firmInterchangeFlag: Boolean</text>
+      <text class="attribute" x="167.5" y="1135.9">+ payCongestion: Boolean</text>
+      <text class="attribute" x="167.5" y="1151.9">+ reason: String</text>
+      <text class="attribute" x="167.5" y="1167.9">+ receiptPointP: ActivePower</text>
+      <text class="attribute" x="167.5" y="1183.9">+ state: EnergyTransactionType</text>
+      <rect class="outline" x="157.5" y="1009" width="209" height="184" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketFactors" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketPlan/MarketFactors">
+      <rect class="box" x="157.5" y="1205" width="200" height="72" rx="3"/>
+      <path class="header" d="M157.5,1235 V1208 Q157.5,1205 160.5,1205 H354.5 Q357.5,1205 357.5,1208 V1235 Z"/>
+      <text class="name" x="257.5" y="1224.2" text-anchor="middle">MarketFactors</text>
+      <line class="separator" x1="157.5" y1="1235" x2="357.5" y2="1235"/>
+      <text class="attribute" x="167.5" y="1251.9">+ intervalEndTime: DateTime</text>
+      <text class="attribute" x="167.5" y="1267.9">+ intervalStartTime: DateTime</text>
+      <rect class="outline" x="157.5" y="1205" width="200" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketStatement" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/MarketStatement">
+      <rect class="box" x="157.5" y="1289" width="192" height="120" rx="3"/>
+      <path class="header" d="M157.5,1319 V1292 Q157.5,1289 160.5,1289 H346.5 Q349.5,1289 349.5,1292 V1319 Z"/>
+      <text class="name" x="253.5" y="1308.2" text-anchor="middle">MarketStatement</text>
+      <line class="separator" x1="157.5" y1="1319" x2="349.5" y2="1319"/>
+      <text class="attribute" x="167.5" y="1335.9">+ end: DateTime</text>
+      <text class="attribute" x="167.5" y="1351.9">+ referenceNumber: String</text>
+      <text class="attribute" x="167.5" y="1367.9">+ start: DateTime</text>
+      <text class="attribute" x="167.5" y="1383.9">+ tradeDate: DateTime</text>
+      <text class="attribute" x="167.5" y="1399.9">+ transactionDate: DateTime</text>
+      <rect class="outline" x="157.5" y="1289" width="192" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="PassThroughBill" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/PassThroughBill">
+      <rect class="box" x="157.5" y="1421" width="192" height="424" rx="3"/>
+      <path class="header" d="M157.5,1451 V1424 Q157.5,1421 160.5,1421 H346.5 Q349.5,1421 349.5,1424 V1451 Z"/>
+      <text class="name" x="253.5" y="1440.2" text-anchor="middle">PassThroughBill</text>
+      <line class="separator" x1="157.5" y1="1451" x2="349.5" y2="1451"/>
+      <text class="attribute" x="167.5" y="1467.9">+ adjustedAmount: Money</text>
+      <text class="attribute" x="167.5" y="1483.9">+ amount: Money</text>
+      <text class="attribute" x="167.5" y="1499.9">+ billEnd: DateTime</text>
+      <text class="attribute" x="167.5" y="1515.9">+ billRunType: String</text>
+      <text class="attribute" x="167.5" y="1531.9">+ billStart: DateTime</text>
+      <text class="attribute" x="167.5" y="1547.9">+ billedTo: String</text>
+      <text class="attribute" x="167.5" y="1563.9">+ effectiveDate: DateTime</text>
+      <text class="attribute" x="167.5" y="1579.9">+ isDisputed: Boolean</text>
+      <text class="attribute" x="167.5" y="1595.9">+ isProfiled: Boolean</text>
+      <text class="attribute" x="167.5" y="1611.9">+ paidTo: String</text>
+      <text class="attribute" x="167.5" y="1627.9">+ previousEnd: DateTime</text>
+      <text class="attribute" x="167.5" y="1643.9">+ previousStart: DateTime</text>
+      <text class="attribute" x="167.5" y="1659.9">+ price: Money</text>
+      <text class="attribute" x="167.5" y="1675.9">+ productCode: String</text>
+      <text class="attribute" x="167.5" y="1691.9">+ providedBy: String</text>
+      <text class="attribute" x="167.5" y="1707.9">+ quantity: FloatQuantity</text>
+      <text class="attribute" x="167.5" y="1723.9">+ serviceEnd: DateTime</text>
+      <text class="attribute" x="167.5" y="1739.9">+ serviceStart: DateTime</text>
+      <text class="attribute" x="167.5" y="1755.9">+ soldTo: String</text>
+      <text class="attribute" x="167.5" y="1771.9">+ taxAmount: Money</text>
+      <text class="attribute" x="167.5" y="1787.9">+ timeZone: String</text>
+      <text class="attribute" x="167.5" y="1803.9">+ tradeDate: DateTime</text>
+      <text class="attribute" x="167.5" y="1819.9">+ transactionDate: DateTime</text>
+      <text class="attribute" x="167.5" y="1835.9">+ transactionType: String</text>
+      <rect class="outline" x="157.5" y="1421" width="192" height="424" rx="3"/>
+    </g>
+    <g class="class" data-name="Settlement" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/Settlement">
+      <rect class="box" x="157.5" y="1857" width="157" height="56" rx="3"/>
+      <path class="header" d="M157.5,1887 V1860 Q157.5,1857 160.5,1857 H311.5 Q314.5,1857 314.5,1860 V1887 Z"/>
+      <text class="name" x="236" y="1876.2" text-anchor="middle">Settlement</text>
+      <line class="separator" x1="157.5" y1="1887" x2="314.5" y2="1887"/>
+      <text class="attribute" x="167.5" y="1903.9">+ tradeDate: DateTime</text>
+      <rect class="outline" x="157.5" y="1857" width="157" height="56" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+  </g>
+</svg>

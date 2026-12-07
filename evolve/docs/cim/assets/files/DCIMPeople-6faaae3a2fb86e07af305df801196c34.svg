@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1315" height="1488" viewBox="0 0 1315 1488">
+  <title>DCIMPeople</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="Approver" data-target="DocumentPersonRole" d="M696.8,573.5 L696.8,515 L857.8,515 L857.8,474" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Author" data-target="DocumentPersonRole" d="M1146.8,568 L1146.8,515 L857.8,515"/>
+    <path class="edge generalisation" data-source="ConfigurationEvent" data-target="ActivityRecord" d="M823.6,1380 L823.6,1280 L1130.1,1280 L1130.1,1244" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="CrewMember" data-target="OperationPersonRole" d="M229,817.7 L229,690 L518.2,690 L518.2,611.5" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="DocumentPersonRole" data-target="PersonRole" d="M857.8,436 L857.8,395 L518.2,395 L518.2,342" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Editor" data-target="DocumentPersonRole" d="M857.8,573.5 L857.8,515"/>
+    <path class="edge generalisation" data-source="FieldSafetySupervisor" data-target="CrewMember" d="M209.8,1149 L209.8,855.7" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Issuer" data-target="DocumentPersonRole" d="M1001.8,573.5 L1001.8,515"/>
+    <path class="edge generalisation" data-source="OperationPersonRole" data-target="PersonRole" d="M518.2,573.5 L518.2,395"/>
+    <path class="edge generalisation" data-source="OperationsSafetySupervisor" data-target="Operator" d="M518.2,1149 L518.2,887.5" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Operator" data-target="OperationPersonRole" d="M518.2,849.5 L518.2,690"/>
+    <path class="edge generalisation" data-source="SafetyDocument" data-target="Document" d="M316.7,1396 L316.7,1290 L709.3,1290 L709.3,983" marker-end="url(#uml-generalisation)"/>
+    <path class="edge association" data-source="ActivityRecord" data-target="Author" d="M1163.5,1111 L1163.5,606"/>
+    <path class="edge association" data-source="ActivityRecord" data-target="Document" d="M1096.8,1111 L1096.8,1047 L834.8,1047 L834.8,983"/>
+    <path class="edge association" data-source="Document" data-target="Approver" d="M696.8,754 L696.8,611.5"/>
+    <path class="edge association" data-source="Document" data-target="Author" d="M897.6,774.2 L1121.5,606"/>
+    <path class="edge association" data-source="ConfigurationEvent" data-target="Document" d="M772.1,1380 L772.1,983"/>
+    <path class="edge association" data-source="ConfigurationEvent" data-target="PersonRole" d="M875.1,1380 L875.1,1290 L1293.4,1290 L1293.4,385 L552.2,385 L552.2,342"/>
+    <path class="edge association" data-source="CrewMember" data-target="Crew" d="M190.7,817.7 L190.7,627"/>
+    <path class="edge association" data-source="Crew" data-target="CrewType" d="M190.7,558 L190.7,472"/>
+    <path class="edge association" data-source="Document" data-target="Editor" d="M747,754 L747,670 L857.8,670 L857.8,611.5"/>
+    <path class="edge association" data-source="Document" data-target="Issuer" d="M797.2,754 L797.2,680 L1001.8,680 L1001.8,611.5"/>
+    <path class="edge association" data-source="SafetyDocument" data-target="FieldSafetySupervisor" d="M214.2,1396 L214.2,1290 L239.7,1290 L239.7,1187"/>
+    <path class="edge association" data-source="SafetyDocument" data-target="FieldSafetySupervisor" d="M180,1396 L180,1187"/>
+    <path class="edge association" data-source="SafetyDocument" data-target="OperationsSafetySupervisor" d="M282.5,1396 L282.5,1280 L555.3,1280 L555.3,1187"/>
+    <path class="edge association" data-source="SafetyDocument" data-target="OperationsSafetySupervisor" d="M248.3,1396 L248.3,1270 L481,1270 L481,1187"/>
+    <path class="edge association" data-source="PersonRole" data-target="Person" d="M535.2,291 L535.2,217"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="ActivityRecord" data-uml-href="/cim100/TC57CIM/IEC61968/Common/ActivityRecord">
+      <rect class="box" x="1030.1" y="1111" width="200" height="133" rx="3"/>
+      <path class="header" d="M1030.1,1154 V1114 Q1030.1,1111 1033.1,1111 H1227.1 Q1230.1,1111 1230.1,1114 V1154 Z"/>
+      <text class="parent" x="1224.1" y="1128" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1130.1" y="1143.2" text-anchor="middle">ActivityRecord</text>
+      <line class="separator" x1="1030.1" y1="1154" x2="1230.1" y2="1154"/>
+      <text class="attribute" x="1040.1" y="1170.9">+ createdDateTime: DateTime</text>
+      <text class="attribute" x="1040.1" y="1186.9">+ reason: String</text>
+      <text class="attribute" x="1040.1" y="1202.9">+ severity: String</text>
+      <text class="attribute" x="1040.1" y="1218.9">+ status: Status</text>
+      <text class="attribute" x="1040.1" y="1234.9">+ type: String</text>
+      <rect class="outline" x="1030.1" y="1111" width="200" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="Approver" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Approver">
+      <rect class="box" x="646.8" y="573.5" width="100" height="38" rx="3"/>
+      <rect class="header" x="646.8" y="573.5" width="100" height="38" rx="3"/>
+      <text class="name" x="696.8" y="596.7" text-anchor="middle">Approver</text>
+      <rect class="outline" x="646.8" y="573.5" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Author" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Author">
+      <rect class="box" x="1096.8" y="568" width="100" height="38" rx="3"/>
+      <rect class="header" x="1096.8" y="568" width="100" height="38" rx="3"/>
+      <text class="name" x="1146.8" y="591.2" text-anchor="middle">Author</text>
+      <rect class="outline" x="1096.8" y="568" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="ConfigurationEvent" data-uml-href="/cim100/TC57CIM/IEC61968/Common/ConfigurationEvent">
+      <rect class="box" x="720.6" y="1380" width="206" height="88" rx="3"/>
+      <path class="header" d="M720.6,1410 V1383 Q720.6,1380 723.6,1380 H923.6 Q926.6,1380 926.6,1383 V1410 Z"/>
+      <text class="name" x="823.6" y="1399.2" text-anchor="middle">ConfigurationEvent</text>
+      <line class="separator" x1="720.6" y1="1410" x2="926.6" y2="1410"/>
+      <text class="attribute" x="730.6" y="1426.9">+ effectiveDateTime: DateTime</text>
+      <text class="attribute" x="730.6" y="1442.9">+ modifiedBy: String</text>
+      <text class="attribute" x="730.6" y="1458.9">+ remark: String</text>
+      <rect class="outline" x="720.6" y="1380" width="206" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="Crew" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Crew">
+      <rect class="box" x="133.2" y="558" width="115" height="69" rx="3"/>
+      <path class="header" d="M133.2,601 V561 Q133.2,558 136.2,558 H245.2 Q248.2,558 248.2,561 V601 Z"/>
+      <text class="parent" x="242.2" y="575" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="190.7" y="590.2" text-anchor="middle">Crew</text>
+      <line class="separator" x1="133.2" y1="601" x2="248.2" y2="601"/>
+      <text class="attribute" x="143.2" y="617.9">+ status: Status</text>
+      <rect class="outline" x="133.2" y="558" width="115" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="CrewMember" data-uml-href="/cim100/TC57CIM/IEC61968/Common/CrewMember">
+      <rect class="box" x="152.3" y="817.7" width="115" height="38" rx="3"/>
+      <rect class="header" x="152.3" y="817.7" width="115" height="38" rx="3"/>
+      <text class="name" x="209.8" y="840.9" text-anchor="middle">CrewMember</text>
+      <rect class="outline" x="152.3" y="817.7" width="115" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="CrewType" data-uml-href="/cim100/TC57CIM/IEC61968/Common/CrewType">
+      <rect class="box" x="140.2" y="421" width="101" height="51" rx="3"/>
+      <rect class="header" x="140.2" y="421" width="101" height="51" rx="3"/>
+      <text class="parent" x="235.2" y="442" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="190.7" y="457.2" text-anchor="middle">CrewType</text>
+      <rect class="outline" x="140.2" y="421" width="101" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="Document" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Document">
+      <rect class="box" x="646.6" y="754" width="251" height="229" rx="3"/>
+      <path class="header" d="M646.6,797 V757 Q646.6,754 649.6,754 H894.6 Q897.6,754 897.6,757 V797 Z"/>
+      <text class="parent" x="891.6" y="771" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="772.1" y="786.2" text-anchor="middle">Document</text>
+      <line class="separator" x1="646.6" y1="797" x2="897.6" y2="797"/>
+      <text class="attribute" x="656.6" y="813.9">+ authorName: String</text>
+      <text class="attribute" x="656.6" y="829.9">+ comment: String</text>
+      <text class="attribute" x="656.6" y="845.9">+ createdDateTime: DateTime</text>
+      <text class="attribute" x="656.6" y="861.9">+ docStatus: Status</text>
+      <text class="attribute" x="656.6" y="877.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="656.6" y="893.9">+ lastModifiedDateTime: DateTime</text>
+      <text class="attribute" x="656.6" y="909.9">+ revisionNumber: String</text>
+      <text class="attribute" x="656.6" y="925.9">+ status: Status</text>
+      <text class="attribute" x="656.6" y="941.9">+ subject: String</text>
+      <text class="attribute" x="656.6" y="957.9">+ title: String</text>
+      <text class="attribute" x="656.6" y="973.9">+ type: String</text>
+      <rect class="outline" x="646.6" y="754" width="251" height="229" rx="3"/>
+    </g>
+    <g class="class" data-name="DocumentPersonRole" data-uml-href="/cim100/TC57CIM/IEC61968/Common/DocumentPersonRole">
+      <rect class="box" x="770.3" y="436" width="175" height="38" rx="3"/>
+      <rect class="header" x="770.3" y="436" width="175" height="38" rx="3"/>
+      <text class="name" x="857.8" y="459.2" text-anchor="middle">DocumentPersonRole</text>
+      <rect class="outline" x="770.3" y="436" width="175" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Editor" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Editor">
+      <rect class="box" x="807.8" y="573.5" width="100" height="38" rx="3"/>
+      <rect class="header" x="807.8" y="573.5" width="100" height="38" rx="3"/>
+      <text class="name" x="857.8" y="596.7" text-anchor="middle">Editor</text>
+      <rect class="outline" x="807.8" y="573.5" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="FieldSafetySupervisor" data-uml-href="/cim100/TC57CIM/IEC61968/Operations/FieldSafetySupervisor">
+      <rect class="box" x="120.3" y="1149" width="179" height="38" rx="3"/>
+      <rect class="header" x="120.3" y="1149" width="179" height="38" rx="3"/>
+      <text class="name" x="209.8" y="1172.2" text-anchor="middle">FieldSafetySupervisor</text>
+      <rect class="outline" x="120.3" y="1149" width="179" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Issuer" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Issuer">
+      <rect class="box" x="951.8" y="573.5" width="100" height="38" rx="3"/>
+      <rect class="header" x="951.8" y="573.5" width="100" height="38" rx="3"/>
+      <text class="name" x="1001.8" y="596.7" text-anchor="middle">Issuer</text>
+      <rect class="outline" x="951.8" y="573.5" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="OperationPersonRole" data-uml-href="/cim100/TC57CIM/IEC61968/Common/OperationPersonRole">
+      <rect class="box" x="431.7" y="573.5" width="173" height="38" rx="3"/>
+      <rect class="header" x="431.7" y="573.5" width="173" height="38" rx="3"/>
+      <text class="name" x="518.2" y="596.7" text-anchor="middle">OperationPersonRole</text>
+      <rect class="outline" x="431.7" y="573.5" width="173" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="OperationsSafetySupervisor" data-uml-href="/cim100/TC57CIM/IEC61968/Operations/OperationsSafetySupervisor">
+      <rect class="box" x="406.7" y="1149" width="223" height="38" rx="3"/>
+      <rect class="header" x="406.7" y="1149" width="223" height="38" rx="3"/>
+      <text class="name" x="518.2" y="1172.2" text-anchor="middle">OperationsSafetySupervisor</text>
+      <rect class="outline" x="406.7" y="1149" width="223" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Operator" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Operator">
+      <rect class="box" x="468.2" y="849.5" width="100" height="38" rx="3"/>
+      <rect class="header" x="468.2" y="849.5" width="100" height="38" rx="3"/>
+      <text class="name" x="518.2" y="872.7" text-anchor="middle">Operator</text>
+      <rect class="outline" x="468.2" y="849.5" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Person" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Person">
+      <rect class="box" x="409.7" y="20" width="251" height="197" rx="3"/>
+      <path class="header" d="M409.7,63 V23 Q409.7,20 412.7,20 H657.7 Q660.7,20 660.7,23 V63 Z"/>
+      <text class="parent" x="654.7" y="37" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="535.2" y="52.2" text-anchor="middle">Person</text>
+      <line class="separator" x1="409.7" y1="63" x2="660.7" y2="63"/>
+      <text class="attribute" x="419.7" y="79.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="419.7" y="95.9">+ firstName: String</text>
+      <text class="attribute" x="419.7" y="111.9">+ landlinePhone: TelephoneNumber</text>
+      <text class="attribute" x="419.7" y="127.9">+ lastName: String</text>
+      <text class="attribute" x="419.7" y="143.9">+ mName: String</text>
+      <text class="attribute" x="419.7" y="159.9">+ mobilePhone: TelephoneNumber</text>
+      <text class="attribute" x="419.7" y="175.9">+ prefix: String</text>
+      <text class="attribute" x="419.7" y="191.9">+ specialNeed: String</text>
+      <text class="attribute" x="419.7" y="207.9">+ suffix: String</text>
+      <rect class="outline" x="409.7" y="20" width="251" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="PersonRole" data-uml-href="/cim100/TC57CIM/IEC61968/Common/PersonRole">
+      <rect class="box" x="484.2" y="291" width="102" height="51" rx="3"/>
+      <rect class="header" x="484.2" y="291" width="102" height="51" rx="3"/>
+      <text class="parent" x="580.2" y="312" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="535.2" y="327.2" text-anchor="middle">PersonRole</text>
+      <rect class="outline" x="484.2" y="291" width="102" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="SafetyDocument" data-uml-href="/cim100/TC57CIM/IEC61968/Operations/SafetyDocument">
+      <rect class="box" x="145.8" y="1396" width="205" height="72" rx="3"/>
+      <path class="header" d="M145.8,1426 V1399 Q145.8,1396 148.8,1396 H347.8 Q350.8,1396 350.8,1399 V1426 Z"/>
+      <text class="name" x="248.3" y="1415.2" text-anchor="middle">SafetyDocument</text>
+      <line class="separator" x1="145.8" y1="1426" x2="350.8" y2="1426"/>
+      <text class="attribute" x="155.8" y="1442.9">+ issuedDateTime: DateTime</text>
+      <text class="attribute" x="155.8" y="1458.9">+ releasedDateTime: DateTime</text>
+      <rect class="outline" x="145.8" y="1396" width="205" height="72" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="1168.5" y="1083">+activityRecords 0..*</text>
+    <text class="label" x="1168.5" y="641">+author 0..1</text>
+    <text class="label" x="1091.8" y="1105" text-anchor="end">+activityRecord 0..*</text>
+    <text class="label" x="839.8" y="1018">+document 0..1</text>
+    <text class="label" x="691.8" y="748" text-anchor="end">+documents 0..*</text>
+    <text class="label" x="701.8" y="625.5">+approver 0..1</text>
+    <text class="label" x="901.8" y="784.8">+documents 0..*</text>
+    <text class="label" x="1091.3" y="642.4">+author 0..1</text>
+    <text class="label" x="767.1" y="1374" text-anchor="end">+configurationEvents 0..*</text>
+    <text class="label" x="777.1" y="997">+changedDocument 0..1</text>
+    <text class="label" x="880.1" y="1352">+configurationEvents 0..*</text>
+    <text class="label" x="557.2" y="356">+changedPersonRole 0..1</text>
+    <text class="label" x="185.7" y="811.7" text-anchor="end">+crewMembers 0..*</text>
+    <text class="label" x="195.7" y="641">+crew 0..1</text>
+    <text class="label" x="195.7" y="551">+crews 0..*</text>
+    <text class="label" x="195.7" y="486">+crewType 0..1</text>
+    <text class="label" x="752" y="726">+documents 0..*</text>
+    <text class="label" x="862.8" y="625.5">+editor 0..1</text>
+    <text class="label" x="802.2" y="747">+documents 0..*</text>
+    <text class="label" x="1006.8" y="625.5">+issuer 0..1</text>
+    <text class="label" x="209.2" y="1375" text-anchor="end">+issuedSafetyDocuments 0..*</text>
+    <text class="label" x="244.7" y="1222">+issuedToSupervisor 0..1</text>
+    <text class="label" x="175" y="1390" text-anchor="end">+releasedSafetyDocuments 0..*</text>
+    <text class="label" x="175" y="1200" text-anchor="end">+releasedBySupervisor 0..1</text>
+    <text class="label" x="287.5" y="1326">+issuedSafetyDocuments 0..*</text>
+    <text class="label" x="560.3" y="1222">+issuedBySupervisor 0..1</text>
+    <text class="label" x="253.3" y="1347">+releasedSafetyDocuments 0..*</text>
+    <text class="label" x="476" y="1200" text-anchor="end">+releasedToSupervisor 0..1</text>
+    <text class="label" x="540.2" y="284">+roles 0..*</text>
+    <text class="label" x="540.2" y="231">+person 0..1</text>
+  </g>
+</svg>
