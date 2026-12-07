@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="801" height="466" viewBox="0 0 801 466">
+  <title>PnodeClearing</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="AggregatedPnode" data-target="Pnode" d="M181,250 L181,171" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="IndividualPnode" data-target="Pnode" d="M435,250 L435,224 L181,224"/>
+    <path class="edge generalisation" data-source="PnodeClearing" data-target="MarketFactors" d="M665.3,145 L665.3,105" marker-end="url(#uml-generalisation)"/>
+    <path class="edge association" data-source="PnodeResults" data-target="Pnode" d="M596.7,278 L596.7,214 L225.3,214 L225.3,171"/>
+    <path class="edge association" data-source="PnodeResults" data-target="PnodeClearing" d="M665.3,278 L665.3,183"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="AggregatedPnode" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/AggregatedPnode">
+      <rect class="box" x="20" y="250" width="322" height="72" rx="3"/>
+      <path class="header" d="M20,280 V253 Q20,250 23,250 H339 Q342,250 342,253 V280 Z"/>
+      <text class="name" x="181" y="269.2" text-anchor="middle">AggregatedPnode</text>
+      <line class="separator" x1="20" y1="280" x2="342" y2="280"/>
+      <text class="attribute" x="30" y="296.9">+ apnodeType: ApnodeType</text>
+      <text class="attribute" x="30" y="312.9">+ participationCategory: ParticipationCategoryMPM</text>
+      <rect class="outline" x="20" y="250" width="322" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="IndividualPnode" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/IndividualPnode">
+      <rect class="box" x="367" y="250" width="136" height="38" rx="3"/>
+      <rect class="header" x="367" y="250" width="136" height="38" rx="3"/>
+      <text class="name" x="435" y="273.2" text-anchor="middle">IndividualPnode</text>
+      <rect class="outline" x="367" y="250" width="136" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketFactors" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketPlan/MarketFactors">
+      <rect class="box" x="565.3" y="20" width="200" height="85" rx="3"/>
+      <path class="header" d="M565.3,63 V23 Q565.3,20 568.3,20 H762.3 Q765.3,20 765.3,23 V63 Z"/>
+      <text class="parent" x="759.3" y="37" text-anchor="end">Document</text>
+      <text class="name" x="665.3" y="52.2" text-anchor="middle">MarketFactors</text>
+      <line class="separator" x1="565.3" y1="63" x2="765.3" y2="63"/>
+      <text class="attribute" x="575.3" y="79.9">+ intervalEndTime: DateTime</text>
+      <text class="attribute" x="575.3" y="95.9">+ intervalStartTime: DateTime</text>
+      <rect class="outline" x="565.3" y="20" width="200" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="Pnode" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/Pnode">
+      <rect class="box" x="136.7" y="102" width="133" height="69" rx="3"/>
+      <path class="header" d="M136.7,145 V105 Q136.7,102 139.7,102 H266.7 Q269.7,102 269.7,105 V145 Z"/>
+      <text class="parent" x="263.7" y="119" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="203.2" y="134.2" text-anchor="middle">Pnode</text>
+      <line class="separator" x1="136.7" y1="145" x2="269.7" y2="145"/>
+      <text class="attribute" x="146.7" y="161.9">+ isPublic: Boolean</text>
+      <rect class="outline" x="136.7" y="102" width="133" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="PnodeClearing" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/PnodeClearing">
+      <rect class="box" x="602.8" y="145" width="125" height="38" rx="3"/>
+      <rect class="header" x="602.8" y="145" width="125" height="38" rx="3"/>
+      <text class="name" x="665.3" y="168.2" text-anchor="middle">PnodeClearing</text>
+      <rect class="outline" x="602.8" y="145" width="125" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="PnodeResults" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/PnodeResults">
+      <rect class="box" x="528" y="278" width="206" height="168" rx="3"/>
+      <path class="header" d="M528,308 V281 Q528,278 531,278 H731 Q734,278 734,281 V308 Z"/>
+      <text class="name" x="631" y="297.2" text-anchor="middle">PnodeResults</text>
+      <line class="separator" x1="528" y1="308" x2="734" y2="308"/>
+      <text class="attribute" x="538" y="324.9">+ congestLMP: Float</text>
+      <text class="attribute" x="538" y="340.9">+ costLMP: Float</text>
+      <text class="attribute" x="538" y="356.9">+ lossLMP: Float</text>
+      <text class="attribute" x="538" y="372.9">+ marginalClearingPrice: Float</text>
+      <text class="attribute" x="538" y="388.9">+ scheduledMW: Float</text>
+      <text class="attribute" x="538" y="404.9">+ updateTimeStamp: DateTime</text>
+      <text class="attribute" x="538" y="420.9">+ updateType: MQSCHGType</text>
+      <text class="attribute" x="538" y="436.9">+ updateUser: String</text>
+      <rect class="outline" x="528" y="278" width="206" height="168" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="591.7" y="247" text-anchor="end">+pnodeResults 1..*</text>
+    <text class="label" x="230.3" y="185">+pnode 0..1</text>
+    <text class="label" x="670.3" y="250">+pnodeResults 1..*</text>
+    <text class="label" x="670.3" y="197">+pnodeClearing 0..1</text>
+  </g>
+</svg>

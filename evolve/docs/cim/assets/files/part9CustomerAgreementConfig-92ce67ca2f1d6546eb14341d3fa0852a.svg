@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="901" height="848" viewBox="0 0 901 848">
+  <title>part9CustomerAgreementConfig</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge association" data-source="Customer" data-target="Customer" d="M397,227 L387,227 L387,172 L397,172"/>
+    <path class="edge association" data-source="CustomerAccount" data-target="Customer" d="M496.3,377 L496.3,282"/>
+    <path class="edge association" data-source="CustomerAgreement" data-target="Customer" d="M456.7,615 L456.7,507 L400.8,507 L400.8,348 L446.7,348 L446.7,282"/>
+    <path class="edge association" data-source="CustomerAgreement" data-target="CustomerAccount" d="M496.3,615 L496.3,478"/>
+    <path class="edge association" data-source="CustomerAgreement" data-target="PricingStructure" d="M535.9,615 L535.9,507 L759.8,507 L759.8,478"/>
+    <path class="edge association" data-source="CustomerAgreement" data-target="ServiceSupplier" d="M401.4,615 L221.3,494"/>
+    <path class="edge association" data-source="PricingStructure" data-target="Tariff" d="M759.8,329 L759.8,255"/>
+    <path class="edge association" data-source="Tariff" data-target="TariffProfile" d="M759.8,170 L759.8,96"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Customer" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/Customer">
+      <rect class="box" x="397" y="117" width="149" height="165" rx="3"/>
+      <path class="header" d="M397,160 V120 Q397,117 400,117 H543 Q546,117 546,120 V160 Z"/>
+      <text class="parent" x="540" y="134" text-anchor="end">OrganisationRole</text>
+      <text class="name" x="471.5" y="149.2" text-anchor="middle">Customer</text>
+      <line class="separator" x1="397" y1="160" x2="546" y2="160"/>
+      <text class="attribute" x="407" y="176.9">+ kind: CustomerKind</text>
+      <text class="attribute" x="407" y="192.9">+ locale: String</text>
+      <text class="attribute" x="407" y="208.9">+ priority: Priority</text>
+      <text class="attribute" x="407" y="224.9">+ pucNumber: String</text>
+      <text class="attribute" x="407" y="240.9">+ specialNeed: String</text>
+      <text class="attribute" x="407" y="256.9">+ status: Status</text>
+      <text class="attribute" x="407" y="272.9">+ vip: Boolean</text>
+      <rect class="outline" x="397" y="117" width="149" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="CustomerAccount" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/CustomerAccount">
+      <rect class="box" x="413.8" y="377" width="165" height="101" rx="3"/>
+      <path class="header" d="M413.8,420 V380 Q413.8,377 416.8,377 H575.8 Q578.8,377 578.8,380 V420 Z"/>
+      <text class="parent" x="572.8" y="394" text-anchor="end">Document</text>
+      <text class="name" x="496.3" y="409.2" text-anchor="middle">CustomerAccount</text>
+      <line class="separator" x1="413.8" y1="420" x2="578.8" y2="420"/>
+      <text class="attribute" x="423.8" y="436.9">+ billingCycle: String</text>
+      <text class="attribute" x="423.8" y="452.9">+ budgetBill: String</text>
+      <text class="attribute" x="423.8" y="468.9">+ lastBillAmount: Money</text>
+      <rect class="outline" x="413.8" y="377" width="165" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="CustomerAgreement" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/CustomerAgreement">
+      <rect class="box" x="377.5" y="615" width="198" height="101" rx="3"/>
+      <path class="header" d="M377.5,658 V618 Q377.5,615 380.5,615 H572.5 Q575.5,615 575.5,618 V658 Z"/>
+      <text class="parent" x="569.5" y="632" text-anchor="end">Agreement</text>
+      <text class="name" x="476.5" y="647.2" text-anchor="middle">CustomerAgreement</text>
+      <line class="separator" x1="377.5" y1="658" x2="575.5" y2="658"/>
+      <text class="attribute" x="387.5" y="674.9">+ isPrePay: Boolean</text>
+      <text class="attribute" x="387.5" y="690.9">+ loadMgmt: String</text>
+      <text class="attribute" x="387.5" y="706.9">+ shutOffDateTime: DateTime</text>
+      <rect class="outline" x="377.5" y="615" width="198" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="DateTimeInterval" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Domain/DateTimeInterval">
+      <rect class="box" x="20" y="20" width="145" height="72" rx="3"/>
+      <path class="header" d="M20,50 V23 Q20,20 23,20 H162 Q165,20 165,23 V50 Z"/>
+      <text class="name" x="92.5" y="39.2" text-anchor="middle">DateTimeInterval</text>
+      <line class="separator" x1="20" y1="50" x2="165" y2="50"/>
+      <text class="attribute" x="30" y="66.9">+ end: DateTime</text>
+      <text class="attribute" x="30" y="82.9">+ start: DateTime</text>
+      <rect class="outline" x="20" y="20" width="145" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="PricingStructure" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/PricingStructure">
+      <rect class="box" x="656.3" y="329" width="207" height="149" rx="3"/>
+      <path class="header" d="M656.3,372 V332 Q656.3,329 659.3,329 H860.3 Q863.3,329 863.3,332 V372 Z"/>
+      <text class="parent" x="857.3" y="346" text-anchor="end">Document</text>
+      <text class="name" x="759.8" y="361.2" text-anchor="middle">PricingStructure</text>
+      <line class="separator" x1="656.3" y1="372" x2="863.3" y2="372"/>
+      <text class="attribute" x="666.3" y="388.9">+ code: String</text>
+      <text class="attribute" x="666.3" y="404.9">+ dailyCeilingUsage: Integer</text>
+      <text class="attribute" x="666.3" y="420.9">+ dailyEstimatedUsage: Integer</text>
+      <text class="attribute" x="666.3" y="436.9">+ dailyFloorUsage: Integer</text>
+      <text class="attribute" x="666.3" y="452.9">+ revenueKind: RevenueKind</text>
+      <text class="attribute" x="666.3" y="468.9">+ taxExemption: Boolean</text>
+      <rect class="outline" x="656.3" y="329" width="207" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="ServiceSupplier" data-uml-href="/cim100/TC57CIM/IEC61968/PaymentMetering/ServiceSupplier">
+      <rect class="box" x="41" y="409" width="234" height="85" rx="3"/>
+      <path class="header" d="M41,452 V412 Q41,409 44,409 H272 Q275,409 275,412 V452 Z"/>
+      <text class="parent" x="269" y="426" text-anchor="end">OrganisationRole</text>
+      <text class="name" x="158" y="441.2" text-anchor="middle">ServiceSupplier</text>
+      <line class="separator" x1="41" y1="452" x2="275" y2="452"/>
+      <text class="attribute" x="51" y="468.9">+ issuerIdentificationNumber: String</text>
+      <text class="attribute" x="51" y="484.9">+ kind: SupplierKind</text>
+      <rect class="outline" x="41" y="409" width="234" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="Status" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Status">
+      <rect class="box" x="185" y="20" width="154" height="104" rx="3"/>
+      <path class="header" d="M185,50 V23 Q185,20 188,20 H336 Q339,20 339,23 V50 Z"/>
+      <text class="name" x="262" y="39.2" text-anchor="middle">Status</text>
+      <line class="separator" x1="185" y1="50" x2="339" y2="50"/>
+      <text class="attribute" x="195" y="66.9">+ dateTime: DateTime</text>
+      <text class="attribute" x="195" y="82.9">+ reason: String</text>
+      <text class="attribute" x="195" y="98.9">+ remark: String</text>
+      <text class="attribute" x="195" y="114.9">+ value: String</text>
+      <rect class="outline" x="185" y="20" width="154" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="Tariff" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/Tariff">
+      <rect class="box" x="697.3" y="170" width="125" height="85" rx="3"/>
+      <path class="header" d="M697.3,213 V173 Q697.3,170 700.3,170 H819.3 Q822.3,170 822.3,173 V213 Z"/>
+      <text class="parent" x="816.3" y="187" text-anchor="end">Document</text>
+      <text class="name" x="759.8" y="202.2" text-anchor="middle">Tariff</text>
+      <line class="separator" x1="697.3" y1="213" x2="822.3" y2="213"/>
+      <text class="attribute" x="707.3" y="229.9">+ endDate: Date</text>
+      <text class="attribute" x="707.3" y="245.9">+ startDate: Date</text>
+      <rect class="outline" x="697.3" y="170" width="125" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="TariffProfile" data-uml-href="/cim100/TC57CIM/IEC61968/PaymentMetering/TariffProfile">
+      <rect class="box" x="691.8" y="27" width="136" height="69" rx="3"/>
+      <path class="header" d="M691.8,70 V30 Q691.8,27 694.8,27 H824.8 Q827.8,27 827.8,30 V70 Z"/>
+      <text class="parent" x="821.8" y="44" text-anchor="end">Document</text>
+      <text class="name" x="759.8" y="59.2" text-anchor="middle">TariffProfile</text>
+      <line class="separator" x1="691.8" y1="70" x2="827.8" y2="70"/>
+      <text class="attribute" x="701.8" y="86.9">+ tariffCycle: String</text>
+      <rect class="outline" x="691.8" y="27" width="136" height="69" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="383" y="164.5" text-anchor="end">+customer 0..*</text>
+    <text class="label" x="383" y="147.5" text-anchor="end">+customer 0..1</text>
+    <text class="label" x="501.3" y="370">+customerAccounts 0..*</text>
+    <text class="label" x="501.3" y="317">+customer 1</text>
+    <text class="label" x="451.7" y="594" text-anchor="end">+customerAgreements 0..*</text>
+    <text class="label" x="441.7" y="295" text-anchor="end">+customer 1</text>
+    <text class="label" x="501.3" y="566">+customerAgreements 0..*</text>
+    <text class="label" x="501.3" y="492">+customerAccount 1</text>
+    <text class="label" x="540.9" y="545">+customerAgreements 0..*</text>
+    <text class="label" x="764.8" y="492">+pricingStructures 0..*</text>
+    <text class="label" x="376.5" y="611.9" text-anchor="end">+customerAgreements 0..*</text>
+    <text class="label" x="121.1" y="508.2">+serviceSupplier 1</text>
+    <text class="label" x="764.8" y="322">+pricingStructures 0..*</text>
+    <text class="label" x="764.8" y="269">+tariffs 0..*</text>
+    <text class="label" x="764.8" y="163">+tariffs 0..*</text>
+    <text class="label" x="764.8" y="110">+tariffProfiles 0..*</text>
+  </g>
+</svg>

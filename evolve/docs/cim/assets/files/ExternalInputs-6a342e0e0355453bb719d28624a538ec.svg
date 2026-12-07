@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="467" height="262" viewBox="0 0 467 262">
+  <title>ExternalInputs</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+  </g>
+  <g class="classes">
+    <g class="class" data-name="BidCalculationBasis" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MktDomain/BidCalculationBasis">
+      <rect class="box" x="286" y="20" width="161" height="101" rx="3"/>
+      <path class="header" d="M286,63 V23 Q286,20 289,20 H444 Q447,20 447,23 V63 Z"/>
+      <text class="stereotype" x="366.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="366.5" y="52.2" text-anchor="middle">BidCalculationBasis</text>
+      <line class="separator" x1="286" y1="63" x2="447" y2="63"/>
+      <text class="attribute" x="296" y="79.9">COST_BASED</text>
+      <text class="attribute" x="296" y="95.9">LMP_BASED</text>
+      <text class="attribute" x="296" y="111.9">NEGOTIATED</text>
+      <rect class="outline" x="286" y="20" width="161" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="BidType" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MktDomain/BidType">
+      <rect class="box" x="221" y="141" width="199" height="101" rx="3"/>
+      <path class="header" d="M221,184 V144 Q221,141 224,141 H417 Q420,141 420,144 V184 Z"/>
+      <text class="stereotype" x="320.5" y="158" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="320.5" y="173.2" text-anchor="middle">BidType</text>
+      <line class="separator" x1="221" y1="184" x2="420" y2="184"/>
+      <text class="attribute" x="231" y="200.9">DEFAULT_ENERGY_BID</text>
+      <text class="attribute" x="231" y="216.9">DEFAULT_MINIMUM_LOAD_BID</text>
+      <text class="attribute" x="231" y="232.9">DEFAULT_STARTUP_BID</text>
+      <rect class="outline" x="221" y="141" width="199" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="CheckOutType" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MktDomain/CheckOutType">
+      <rect class="box" x="142" y="20" width="124" height="101" rx="3"/>
+      <path class="header" d="M142,63 V23 Q142,20 145,20 H263 Q266,20 266,23 V63 Z"/>
+      <text class="stereotype" x="204" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="204" y="52.2" text-anchor="middle">CheckOutType</text>
+      <line class="separator" x1="142" y1="63" x2="266" y2="63"/>
+      <text class="attribute" x="152" y="79.9">AFTER_THE_FACT</text>
+      <text class="attribute" x="152" y="95.9">PRE_HOUR</text>
+      <text class="attribute" x="152" y="111.9">PRE_SCHEDULE</text>
+      <rect class="outline" x="142" y="20" width="124" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyPriceIndexType" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MktDomain/EnergyPriceIndexType">
+      <rect class="box" x="20" y="141" width="181" height="101" rx="3"/>
+      <path class="header" d="M20,184 V144 Q20,141 23,141 H198 Q201,141 201,144 V184 Z"/>
+      <text class="stereotype" x="110.5" y="158" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="110.5" y="173.2" text-anchor="middle">EnergyPriceIndexType</text>
+      <line class="separator" x1="20" y1="184" x2="201" y2="184"/>
+      <text class="attribute" x="30" y="200.9">BOTH</text>
+      <text class="attribute" x="30" y="216.9">RETAIL</text>
+      <text class="attribute" x="30" y="232.9">WHOLESALE</text>
+      <rect class="outline" x="20" y="141" width="181" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="OnOff" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MktDomain/OnOff">
+      <rect class="box" x="20" y="20" width="102" height="85" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H119 Q122,20 122,23 V63 Z"/>
+      <text class="stereotype" x="71" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="71" y="52.2" text-anchor="middle">OnOff</text>
+      <line class="separator" x1="20" y1="63" x2="122" y2="63"/>
+      <text class="attribute" x="30" y="79.9">OFF</text>
+      <text class="attribute" x="30" y="95.9">ON</text>
+      <rect class="outline" x="20" y="20" width="102" height="85" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+  </g>
+</svg>

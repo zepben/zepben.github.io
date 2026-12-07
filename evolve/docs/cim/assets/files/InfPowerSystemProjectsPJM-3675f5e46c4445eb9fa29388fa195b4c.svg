@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="629" height="963" viewBox="0 0 629 963">
+  <title>InfPowerSystemProjectsPJM</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="AnnotatedProjectDependency" data-target="IdentifiedObject" d="M282.2,799 L282.2,735 L608.7,735 L608.7,262 L293.5,262 L293.5,236" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="CurrentState" data-target="IdentifiedObject" d="M293.5,288 L293.5,262"/>
+    <path class="edge generalisation" data-source="NetworkModelProject2" data-target="NetworkModelProjectComponent2" d="M462.4,600 L462.4,557 L204.9,557 L204.9,504" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="NetworkModelProjectComponent2" data-target="IdentifiedObject" d="M204.9,400 L204.9,262 L293.5,262"/>
+    <path class="edge generalisation" data-source="NetworkModelProjectStage" data-target="NetworkModelProjectComponent2" d="M204.9,583 L204.9,557"/>
+    <path class="edge association" data-source="AnnotatedProjectDependency" data-target="NetworkModelProjectStage" d="M211.5,799 L200.6,671"/>
+    <path class="edge association" data-source="AnnotatedProjectDependency" data-target="NetworkModelProjectStage" d="M227.6,799 L216.6,671"/>
+    <path class="edge association" data-source="NetworkModelProjectComponent2" data-target="CurrentState" d="M293.5,400 L293.5,326"/>
+    <path class="edge association" data-source="NetworkModelProjectComponent2" data-target="NetworkModelProject2" d="M293.5,504 L293.5,547 L523.7,547 L523.7,600"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="AnnotatedProjectDependency" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfPart303/NetworkModelProjects/AnnotatedProjectDependency">
+      <rect class="box" x="101.4" y="799" width="241" height="56" rx="3"/>
+      <path class="header" d="M101.4,829 V802 Q101.4,799 104.4,799 H339.4 Q342.4,799 342.4,802 V829 Z"/>
+      <text class="name" x="221.9" y="818.2" text-anchor="middle">AnnotatedProjectDependency</text>
+      <line class="separator" x1="101.4" y1="829" x2="342.4" y2="829"/>
+      <text class="attribute" x="111.4" y="845.9">+ dependencyType: DependencyKind</text>
+      <rect class="outline" x="101.4" y="799" width="241" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="CurrentState" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfPart303/NetworkModelProjects/CurrentState">
+      <rect class="box" x="236.5" y="288" width="114" height="38" rx="3"/>
+      <rect class="header" x="236.5" y="288" width="114" height="38" rx="3"/>
+      <text class="name" x="293.5" y="311.2" text-anchor="middle">CurrentState</text>
+      <rect class="outline" x="236.5" y="288" width="114" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="DependencyKind" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfPart303/NetworkModelProjects/DependencyKind">
+      <rect class="box" x="304.4" y="20" width="141" height="85" rx="3"/>
+      <path class="header" d="M304.4,63 V23 Q304.4,20 307.4,20 H442.4 Q445.4,20 445.4,23 V63 Z"/>
+      <text class="stereotype" x="374.9" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="374.9" y="52.2" text-anchor="middle">DependencyKind</text>
+      <line class="separator" x1="304.4" y1="63" x2="445.4" y2="63"/>
+      <text class="attribute" x="314.4" y="79.9">mutuallyExclusive</text>
+      <text class="attribute" x="314.4" y="95.9">required</text>
+      <rect class="outline" x="304.4" y="20" width="141" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="IdentifiedObject" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/IdentifiedObject">
+      <rect class="box" x="223" y="132" width="141" height="104" rx="3"/>
+      <path class="header" d="M223,162 V135 Q223,132 226,132 H361 Q364,132 364,135 V162 Z"/>
+      <text class="name" x="293.5" y="151.2" text-anchor="middle">IdentifiedObject</text>
+      <line class="separator" x1="223" y1="162" x2="364" y2="162"/>
+      <text class="attribute" x="233" y="178.9">+ aliasName: String</text>
+      <text class="attribute" x="233" y="194.9">+ description: String</text>
+      <text class="attribute" x="233" y="210.9">+ mRID: String</text>
+      <text class="attribute" x="233" y="226.9">+ name: String</text>
+      <rect class="outline" x="223" y="132" width="141" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="NetworkModelProject2" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfPart303/NetworkModelProjects/NetworkModelProject2">
+      <rect class="box" x="401" y="600" width="184" height="38" rx="3"/>
+      <rect class="header" x="401" y="600" width="184" height="38" rx="3"/>
+      <text class="name" x="493" y="623.2" text-anchor="middle">NetworkModelProject2</text>
+      <rect class="outline" x="401" y="600" width="184" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="NetworkModelProjectCollection" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfPart303/NetworkModelProjects/NetworkModelProjectCollection">
+      <rect class="box" x="37.4" y="20" width="247" height="38" rx="3"/>
+      <rect class="header" x="37.4" y="20" width="247" height="38" rx="3"/>
+      <text class="name" x="160.9" y="43.2" text-anchor="middle">NetworkModelProjectCollection</text>
+      <rect class="outline" x="37.4" y="20" width="247" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="NetworkModelProjectComponent2" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfPart303/NetworkModelProjects/NetworkModelProjectComponent2">
+      <rect class="box" x="116.2" y="400" width="266" height="104" rx="3"/>
+      <path class="header" d="M116.2,430 V403 Q116.2,400 119.2,400 H379.2 Q382.2,400 382.2,403 V430 Z"/>
+      <text class="name" x="249.2" y="419.2" text-anchor="middle">NetworkModelProjectComponent2</text>
+      <line class="separator" x1="116.2" y1="430" x2="382.2" y2="430"/>
+      <text class="attribute" x="126.2" y="446.9">+ closed: DateTime</text>
+      <text class="attribute" x="126.2" y="462.9">+ created: DateTime</text>
+      <text class="attribute" x="126.2" y="478.9">+ updated: DateTime</text>
+      <text class="attribute" x="126.2" y="494.9">+ version: Integer</text>
+      <rect class="outline" x="116.2" y="400" width="266" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="NetworkModelProjectStage" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfPart303/NetworkModelProjects/NetworkModelProjectStage">
+      <rect class="box" x="75.4" y="583" width="259" height="88" rx="3"/>
+      <path class="header" d="M75.4,613 V586 Q75.4,583 78.4,583 H331.4 Q334.4,583 334.4,586 V613 Z"/>
+      <text class="name" x="204.9" y="602.2" text-anchor="middle">NetworkModelProjectStage</text>
+      <line class="separator" x1="75.4" y1="613" x2="334.4" y2="613"/>
+      <text class="attribute" x="85.4" y="629.9">+ changesetVersion: Integer</text>
+      <text class="attribute" x="85.4" y="645.9">+ commissionedDate: DateTime</text>
+      <text class="attribute" x="85.4" y="661.9">+ plannedCommissionedDate: DateTime</text>
+      <rect class="outline" x="75.4" y="583" width="259" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="ProjectStatusKind" data-uml-href="/cim100/TC57CIM/IEC61970/InfIEC61970/InfPart303/NetworkModelProjects/ProjectStatusKind">
+      <rect class="box" x="384" y="125" width="150" height="117" rx="3"/>
+      <path class="header" d="M384,168 V128 Q384,125 387,125 H531 Q534,125 534,128 V168 Z"/>
+      <text class="stereotype" x="459" y="142" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="459" y="157.2" text-anchor="middle">ProjectStatusKind</text>
+      <line class="separator" x1="384" y1="168" x2="534" y2="168"/>
+      <text class="attribute" x="394" y="184.9">cancelled</text>
+      <text class="attribute" x="394" y="200.9">closed</text>
+      <text class="attribute" x="394" y="216.9">draft</text>
+      <text class="attribute" x="394" y="232.9">frozen</text>
+      <rect class="outline" x="384" y="125" width="150" height="117" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="207" y="791.3" text-anchor="end">+dependencyDependentOnStage 0..1</text>
+    <text class="label" x="197.9" y="684.2" text-anchor="end">+dependentOnStage 1</text>
+    <text class="label" x="202.3" y="771" text-anchor="end">+denpendecyDependingStage 0..*</text>
+    <text class="label" x="221.2" y="685.7">+dependingStage 1</text>
+    <text class="label" x="298.5" y="393">0..*</text>
+    <text class="label" x="298.5" y="340">1</text>
+    <text class="label" x="298.5" y="518">+child 0..*</text>
+    <text class="label" x="528.7" y="593">+parent 0..1</text>
+  </g>
+</svg>

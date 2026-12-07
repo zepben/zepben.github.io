@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1833" height="1467" viewBox="0 0 1833 1467">
+  <title>ExPost Market</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="AggregatedPnode" data-target="Pnode" d="M837.5,535 L837.5,466" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ExPostLoss" data-target="MarketFactors" d="M1476.8,378 L1476.8,334 L1066.5,334 L1066.5,308" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ExPostMarketRegion" data-target="MarketFactors" d="M1066.5,377 L1066.5,334"/>
+    <path class="edge generalisation" data-source="ExPostPricing" data-target="MarketFactors" d="M1238.1,360 L1238.1,334"/>
+    <path class="edge generalisation" data-source="ExPostResource" data-target="MarketFactors" d="M1703.3,1118 L1703.3,334 L1476.8,334"/>
+    <path class="edge association" data-source="EnergyTransaction" data-target="SubControlArea" d="M182.5,428 L218.6,217"/>
+    <path class="edge association" data-source="EnergyTransaction" data-target="SubControlArea" d="M198.7,428 L234.8,217"/>
+    <path class="edge association" data-source="ExPostLossResults" data-target="ExPostLoss" d="M1476.8,523 L1476.8,416"/>
+    <path class="edge association" data-source="ExPostLossResults" data-target="SubControlArea" d="M1425.5,523 L1425.5,459 L1242.6,459 A4.5,4.5 0 0 0 1233.6,459 L940.8,459 L940.8,344 L313.5,344 L313.5,217"/>
+    <path class="edge association" data-source="ExPostMarketRegion" data-target="ExPostMarketRegionResults" d="M1010.1,377 L1010.1,334 L755.5,334 L755.5,291"/>
+    <path class="edge association" data-source="ExPostMarketRegionResults" data-target="MarketRegion" d="M755.5,235 L755.5,161"/>
+    <path class="edge association" data-source="ExPostPricingResults" data-target="ExPostPricing" d="M1238.1,573 L1238.1,416"/>
+    <path class="edge association" data-source="ExPostPricingResults" data-target="Pnode" d="M1123.5,574.1 L904,464.7"/>
+    <path class="edge association" data-source="ExPostResourceResults" data-target="ExPostResource" d="M591.4,1336.5 L1635.8,1149.1"/>
+    <path class="edge association" data-source="ExPostResourceResults" data-target="RegisteredResource" d="M454,1263 L454,1156"/>
+    <path class="edge association" data-source="RegisteredResource" data-target="Pnode" d="M505.5,703 L505.5,509 L804.3,509 L804.3,466"/>
+    <path class="edge association" data-source="Pnode" data-target="SubControlArea" d="M837.5,397 L837.5,354 L278.5,354 L278.5,217"/>
+    <path class="edge association" data-source="RegisteredResource" data-target="SubControlArea" d="M402.5,703 L402.5,364 L243.5,364 L243.5,217"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="AggregatedPnode" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/AggregatedPnode">
+      <rect class="box" x="676.5" y="535" width="322" height="72" rx="3"/>
+      <path class="header" d="M676.5,565 V538 Q676.5,535 679.5,535 H995.5 Q998.5,535 998.5,538 V565 Z"/>
+      <text class="name" x="837.5" y="554.2" text-anchor="middle">AggregatedPnode</text>
+      <line class="separator" x1="676.5" y1="565" x2="998.5" y2="565"/>
+      <text class="attribute" x="686.5" y="581.9">+ apnodeType: ApnodeType</text>
+      <text class="attribute" x="686.5" y="597.9">+ participationCategory: ParticipationCategoryMPM</text>
+      <rect class="outline" x="676.5" y="535" width="322" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyTransaction" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/ExternalInputs/EnergyTransaction">
+      <rect class="box" x="69.2" y="428" width="209" height="197" rx="3"/>
+      <path class="header" d="M69.2,471 V431 Q69.2,428 72.2,428 H275.2 Q278.2,428 278.2,431 V471 Z"/>
+      <text class="parent" x="272.2" y="445" text-anchor="end">Document</text>
+      <text class="name" x="173.7" y="460.2" text-anchor="middle">EnergyTransaction</text>
+      <line class="separator" x1="69.2" y1="471" x2="278.2" y2="471"/>
+      <text class="attribute" x="79.2" y="487.9">+ capacityBacked: Boolean</text>
+      <text class="attribute" x="79.2" y="503.9">+ congestChargeMax: Money</text>
+      <text class="attribute" x="79.2" y="519.9">+ deliveryPointP: ActivePower</text>
+      <text class="attribute" x="79.2" y="535.9">+ energyMin: ActivePower</text>
+      <text class="attribute" x="79.2" y="551.9">+ firmInterchangeFlag: Boolean</text>
+      <text class="attribute" x="79.2" y="567.9">+ payCongestion: Boolean</text>
+      <text class="attribute" x="79.2" y="583.9">+ reason: String</text>
+      <text class="attribute" x="79.2" y="599.9">+ receiptPointP: ActivePower</text>
+      <text class="attribute" x="79.2" y="615.9">+ state: EnergyTransactionType</text>
+      <rect class="outline" x="69.2" y="428" width="209" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="ExPostLoss" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/ExPostLoss">
+      <rect class="box" x="1426.3" y="378" width="101" height="38" rx="3"/>
+      <rect class="header" x="1426.3" y="378" width="101" height="38" rx="3"/>
+      <text class="name" x="1476.8" y="401.2" text-anchor="middle">ExPostLoss</text>
+      <rect class="outline" x="1426.3" y="378" width="101" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="ExPostLossResults" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/ExPostLossResults">
+      <rect class="box" x="1374.1" y="523" width="154" height="72" rx="3"/>
+      <path class="header" d="M1374.1,553 V526 Q1374.1,523 1377.1,523 H1525.1 Q1528.1,523 1528.1,526 V553 Z"/>
+      <text class="name" x="1451.1" y="542.2" text-anchor="middle">ExPostLossResults</text>
+      <line class="separator" x1="1374.1" y1="553" x2="1528.1" y2="553"/>
+      <text class="attribute" x="1384.1" y="569.9">+ ehvLossMW: Float</text>
+      <text class="attribute" x="1384.1" y="585.9">+ totalLossMW: Float</text>
+      <rect class="outline" x="1374.1" y="523" width="154" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="ExPostMarketRegion" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/ExPostMarketRegion">
+      <rect class="box" x="953.8" y="377" width="169" height="38" rx="3"/>
+      <rect class="header" x="953.8" y="377" width="169" height="38" rx="3"/>
+      <text class="name" x="1038.3" y="400.2" text-anchor="middle">ExPostMarketRegion</text>
+      <rect class="outline" x="953.8" y="377" width="169" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="ExPostMarketRegionResults" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/ExPostMarketRegionResults">
+      <rect class="box" x="644" y="235" width="223" height="56" rx="3"/>
+      <path class="header" d="M644,265 V238 Q644,235 647,235 H864 Q867,235 867,238 V265 Z"/>
+      <text class="name" x="755.5" y="254.2" text-anchor="middle">ExPostMarketRegionResults</text>
+      <line class="separator" x1="644" y1="265" x2="867" y2="265"/>
+      <text class="attribute" x="654" y="281.9">+ exPostClearedPrice: Float</text>
+      <rect class="outline" x="644" y="235" width="223" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="ExPostPricing" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/ExPostPricing">
+      <rect class="box" x="1168.1" y="360" width="140" height="56" rx="3"/>
+      <path class="header" d="M1168.1,390 V363 Q1168.1,360 1171.1,360 H1305.1 Q1308.1,360 1308.1,363 V390 Z"/>
+      <text class="name" x="1238.1" y="379.2" text-anchor="middle">ExPostPricing</text>
+      <line class="separator" x1="1168.1" y1="390" x2="1308.1" y2="390"/>
+      <text class="attribute" x="1178.1" y="406.9">+ energyPrice: Float</text>
+      <rect class="outline" x="1168.1" y="360" width="140" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="ExPostPricingResults" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/ExPostPricingResults">
+      <rect class="box" x="1123.5" y="573" width="172" height="88" rx="3"/>
+      <path class="header" d="M1123.5,603 V576 Q1123.5,573 1126.5,573 H1292.5 Q1295.5,573 1295.5,576 V603 Z"/>
+      <text class="name" x="1209.5" y="592.2" text-anchor="middle">ExPostPricingResults</text>
+      <line class="separator" x1="1123.5" y1="603" x2="1295.5" y2="603"/>
+      <text class="attribute" x="1133.5" y="619.9">+ congestLMP: Float</text>
+      <text class="attribute" x="1133.5" y="635.9">+ lmp: Float</text>
+      <text class="attribute" x="1133.5" y="651.9">+ lossLMP: Float</text>
+      <rect class="outline" x="1123.5" y="573" width="172" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="ExPostResource" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/ExPostResource">
+      <rect class="box" x="1635.8" y="1118" width="135" height="38" rx="3"/>
+      <rect class="header" x="1635.8" y="1118" width="135" height="38" rx="3"/>
+      <text class="name" x="1703.3" y="1141.2" text-anchor="middle">ExPostResource</text>
+      <rect class="outline" x="1635.8" y="1118" width="135" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="ExPostResourceResults" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketSystem/MarketResults/ExPostResourceResults">
+      <rect class="box" x="385.4" y="1263" width="206" height="184" rx="3"/>
+      <path class="header" d="M385.4,1293 V1266 Q385.4,1263 388.4,1263 H588.4 Q591.4,1263 591.4,1266 V1293 Z"/>
+      <text class="name" x="488.4" y="1282.2" text-anchor="middle">ExPostResourceResults</text>
+      <line class="separator" x1="385.4" y1="1293" x2="591.4" y2="1293"/>
+      <text class="attribute" x="395.4" y="1309.9">+ congestionLMP: Float</text>
+      <text class="attribute" x="395.4" y="1325.9">+ desiredMW: Float</text>
+      <text class="attribute" x="395.4" y="1341.9">+ dispatchRate: Float</text>
+      <text class="attribute" x="395.4" y="1357.9">+ lmp: Float</text>
+      <text class="attribute" x="395.4" y="1373.9">+ lossLMP: Float</text>
+      <text class="attribute" x="395.4" y="1389.9">+ maxEconomicMW: Float</text>
+      <text class="attribute" x="395.4" y="1405.9">+ minEconomicMW: Float</text>
+      <text class="attribute" x="395.4" y="1421.9">+ resourceMW: Float</text>
+      <text class="attribute" x="395.4" y="1437.9">+ status: EquipmentStatusType</text>
+      <rect class="outline" x="385.4" y="1263" width="206" height="184" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketFactors" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/MarketPlan/MarketFactors">
+      <rect class="box" x="966.5" y="223" width="200" height="85" rx="3"/>
+      <path class="header" d="M966.5,266 V226 Q966.5,223 969.5,223 H1163.5 Q1166.5,223 1166.5,226 V266 Z"/>
+      <text class="parent" x="1160.5" y="240" text-anchor="end">Document</text>
+      <text class="name" x="1066.5" y="255.2" text-anchor="middle">MarketFactors</text>
+      <line class="separator" x1="966.5" y1="266" x2="1166.5" y2="266"/>
+      <text class="attribute" x="976.5" y="282.9">+ intervalEndTime: DateTime</text>
+      <text class="attribute" x="976.5" y="298.9">+ intervalStartTime: DateTime</text>
+      <rect class="outline" x="966.5" y="223" width="200" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="MarketRegion" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/MarketRegion">
+      <rect class="box" x="695" y="110" width="121" height="51" rx="3"/>
+      <rect class="header" x="695" y="110" width="121" height="51" rx="3"/>
+      <text class="parent" x="810" y="131" text-anchor="end">AggregateNode</text>
+      <text class="name" x="755.5" y="146.2" text-anchor="middle">MarketRegion</text>
+      <rect class="outline" x="695" y="110" width="121" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="Pnode" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/Pnode">
+      <rect class="box" x="771" y="397" width="133" height="69" rx="3"/>
+      <path class="header" d="M771,440 V400 Q771,397 774,397 H901 Q904,397 904,400 V440 Z"/>
+      <text class="parent" x="898" y="414" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="837.5" y="429.2" text-anchor="middle">Pnode</text>
+      <line class="separator" x1="771" y1="440" x2="904" y2="440"/>
+      <text class="attribute" x="781" y="456.9">+ isPublic: Boolean</text>
+      <rect class="outline" x="771" y="397" width="133" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="RegisteredResource" data-uml-href="/cim100/TC57CIM/IEC62325/MarketCommon/RegisteredResource">
+      <rect class="box" x="299.5" y="703" width="309" height="453" rx="3"/>
+      <path class="header" d="M299.5,746 V706 Q299.5,703 302.5,703 H605.5 Q608.5,703 608.5,706 V746 Z"/>
+      <text class="parent" x="602.5" y="720" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="454" y="735.2" text-anchor="middle">RegisteredResource</text>
+      <line class="separator" x1="299.5" y1="746" x2="608.5" y2="746"/>
+      <text class="attribute" x="309.5" y="762.9">+ ACAFlag: YesNo</text>
+      <text class="attribute" x="309.5" y="778.9">+ ASSPOptimizationFlag: YesNo</text>
+      <text class="attribute" x="309.5" y="794.9">+ ECAFlag: YesNo</text>
+      <text class="attribute" x="309.5" y="810.9">+ LMPMFlag: YesNo</text>
+      <text class="attribute" x="309.5" y="826.9">+ SMPMFlag: YesNo</text>
+      <text class="attribute" x="309.5" y="842.9">+ commercialOpDate: DateTime</text>
+      <text class="attribute" x="309.5" y="858.9">+ contingencyAvailFlag: YesNo</text>
+      <text class="attribute" x="309.5" y="874.9">+ dispatchable: Boolean</text>
+      <text class="attribute" x="309.5" y="890.9">+ flexibleOfferFlag: YesNo</text>
+      <text class="attribute" x="309.5" y="906.9">+ hourlyPredispatch: YesNo</text>
+      <text class="attribute" x="309.5" y="922.9">+ isAggregatedRes: YesNo</text>
+      <text class="attribute" x="309.5" y="938.9">+ lastModified: DateTime</text>
+      <text class="attribute" x="309.5" y="954.9">+ marketParticipationFlag: YesNo</text>
+      <text class="attribute" x="309.5" y="970.9">+ maxBaseSelfSchedQty: Float</text>
+      <text class="attribute" x="309.5" y="986.9">+ maxOnTime: Float</text>
+      <text class="attribute" x="309.5" y="1002.9">+ minDispatchTime: Hours</text>
+      <text class="attribute" x="309.5" y="1018.9">+ minOffTime: Float</text>
+      <text class="attribute" x="309.5" y="1034.9">+ minOnTime: Float</text>
+      <text class="attribute" x="309.5" y="1050.9">+ mustOfferFlag: YesNo</text>
+      <text class="attribute" x="309.5" y="1066.9">+ nonMarket: YesNo</text>
+      <text class="attribute" x="309.5" y="1082.9">+ pointOfDeliveryFlag: YesNo</text>
+      <text class="attribute" x="309.5" y="1098.9">+ priceSetFlagDA: YesNo</text>
+      <text class="attribute" x="309.5" y="1114.9">+ priceSetFlagRT: YesNo</text>
+      <text class="attribute" x="309.5" y="1130.9">+ registrationStatus: ResourceRegistrationStatus</text>
+      <text class="attribute" x="309.5" y="1146.9">+ resourceAdequacyFlag: YesNo</text>
+      <rect class="outline" x="299.5" y="703" width="309" height="453" rx="3"/>
+    </g>
+    <g class="class" data-name="SubControlArea" data-uml-href="/cim100/TC57CIM/IEC62325/MarketOperations/ReferenceData/SubControlArea">
+      <rect class="box" x="138.5" y="20" width="210" height="197" rx="3"/>
+      <path class="header" d="M138.5,63 V23 Q138.5,20 141.5,20 H345.5 Q348.5,20 348.5,23 V63 Z"/>
+      <text class="parent" x="342.5" y="37" text-anchor="end">PowerSystemResource</text>
+      <text class="name" x="243.5" y="52.2" text-anchor="middle">SubControlArea</text>
+      <line class="separator" x1="138.5" y1="63" x2="348.5" y2="63"/>
+      <text class="attribute" x="148.5" y="79.9">+ areaShortName: String</text>
+      <text class="attribute" x="148.5" y="95.9">+ constantCoefficient: Float</text>
+      <text class="attribute" x="148.5" y="111.9">+ embeddedControlArea: YesNo</text>
+      <text class="attribute" x="148.5" y="127.9">+ internalCA: YesNo</text>
+      <text class="attribute" x="148.5" y="143.9">+ linearCoefficient: Float</text>
+      <text class="attribute" x="148.5" y="159.9">+ localCA: YesNo</text>
+      <text class="attribute" x="148.5" y="175.9">+ maxSelfSchedMW: Float</text>
+      <text class="attribute" x="148.5" y="191.9">+ minSelfSchedMW: Float</text>
+      <text class="attribute" x="148.5" y="207.9">+ quadraticCoefficient: Float</text>
+      <rect class="outline" x="138.5" y="20" width="210" height="197" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="180" y="421.5" text-anchor="end">+export_EnergyTransactions 0..*</text>
+    <text class="label" x="212.6" y="231.2" text-anchor="end">+export_SubControlArea 1</text>
+    <text class="label" x="204.7" y="420.8">+import_EnergyTransactions 0..*</text>
+    <text class="label" x="206.4" y="249.7" text-anchor="end">+import_SubControlArea 1</text>
+    <text class="label" x="1481.8" y="495">+exPostLossResults 0..*</text>
+    <text class="label" x="1481.8" y="430">+exPostLoss 1</text>
+    <text class="label" x="1420.5" y="517" text-anchor="end">+exPostLossResults 0..*</text>
+    <text class="label" x="318.5" y="315">+subControlArea 0..1</text>
+    <text class="label" x="1015.1" y="370">+exPostMarketRegion 1</text>
+    <text class="label" x="760.5" y="305">+exPostMarketRegionResults 0..1</text>
+    <text class="label" x="760.5" y="228">+exPostMarketRegionResults 0..*</text>
+    <text class="label" x="760.5" y="175">+marketRegion 1</text>
+    <text class="label" x="1243.1" y="545">+exPostResults 0..*</text>
+    <text class="label" x="1243.1" y="430">+exPostPricing 1</text>
+    <text class="label" x="1122.1" y="567.1">+exPostResults 0..*</text>
+    <text class="label" x="930.4" y="471.5">+pnode 1</text>
+    <text class="label" x="594.9" y="1348.9">+exPostResourceResults 0..*</text>
+    <text class="label" x="1632.3" y="1143.7" text-anchor="end">+exPostResource 1</text>
+    <text class="label" x="459" y="1256">+exPostResourceResults 0..*</text>
+    <text class="label" x="459" y="1170">+registeredResource 0..1</text>
+    <text class="label" x="510.5" y="675">+registeredResources 0..*</text>
+    <text class="label" x="799.3" y="479" text-anchor="end">+pnode 0..1</text>
+    <text class="label" x="842.5" y="390">+pnode 0..*</text>
+    <text class="label" x="283.5" y="294">+subControlArea 0..1</text>
+    <text class="label" x="397.5" y="697" text-anchor="end">+registeredResource 0..*</text>
+    <text class="label" x="221.5" y="267" text-anchor="end">+subControlArea 0..*</text>
+  </g>
+</svg>

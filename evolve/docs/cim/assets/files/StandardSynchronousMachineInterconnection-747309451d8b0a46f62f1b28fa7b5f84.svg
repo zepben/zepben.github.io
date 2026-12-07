@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="3714" height="1093" viewBox="0 0 3714 1093">
+  <title>StandardSynchronousMachineInterconnection</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="ConductingEquipment" data-target="Equipment" d="M135.5,609 L135.5,540" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="DiscontinuousExcitationControlDynamics" data-target="DynamicsFunctionBlock" d="M481,762 L481,115 L1657.2,115 L1657.2,89" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Equipment" data-target="PowerSystemResource" d="M135.5,436 L135.5,396" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ExcitationSystemDynamics" data-target="DynamicsFunctionBlock" d="M751.3,638 L751.3,450 L1603.5,450 L1603.5,285 L1033,285 L1033,115"/>
+    <path class="edge generalisation" data-source="MechanicalLoadDynamics" data-target="DynamicsFunctionBlock" d="M3028,222 L3028,115 L1657.2,115"/>
+    <path class="edge generalisation" data-source="OverexcitationLimiterDynamics" data-target="DynamicsFunctionBlock" d="M1033,349 L1033,285"/>
+    <path class="edge generalisation" data-source="PFVArControllerType1Dynamics" data-target="DynamicsFunctionBlock" d="M680,328 L680,285 L1033,285"/>
+    <path class="edge generalisation" data-source="PFVArControllerType2Dynamics" data-target="DynamicsFunctionBlock" d="M1386.5,311 L1386.5,285"/>
+    <path class="edge generalisation" data-source="PowerSystemStabilizerDynamics" data-target="DynamicsFunctionBlock" d="M1657.2,183 L1657.2,115"/>
+    <path class="edge generalisation" data-source="RotatingMachine" data-target="RegulatingCondEq" d="M3578.4,376 L3578.4,336" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="RotatingMachineDynamics" data-target="DynamicsFunctionBlock" d="M2795,141 L2795,115"/>
+    <path class="edge generalisation" data-source="SynchronousMachine" data-target="RotatingMachine" d="M3578.4,553 L3578.4,496" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="SynchronousMachineDynamics" data-target="RotatingMachineDynamics" d="M2795,346 L2795,277" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="TurbineGovernorDynamics" data-target="DynamicsFunctionBlock" d="M2965,574 L2965,510 L3459.3,510 A4.5,4.5 0 0 1 3468.3,510 L3478.4,510 L3478.4,383 L3260.4,383 L3260.4,115 L3028,115"/>
+    <path class="edge generalisation" data-source="TurbineLoadControllerDynamics" data-target="DynamicsFunctionBlock" d="M3260.4,409 L3260.4,383"/>
+    <path class="edge generalisation" data-source="UnderexcitationLimiterDynamics" data-target="DynamicsFunctionBlock" d="M2410.8,263 L2410.8,115"/>
+    <path class="edge generalisation" data-source="VCompIEEEType2" data-target="VoltageCompensatorDynamics" d="M2116.8,391 L2116.8,271" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="VoltageAdjusterDynamics" data-target="DynamicsFunctionBlock" d="M597,204 L597,115"/>
+    <path class="edge generalisation" data-source="VoltageCompensatorDynamics" data-target="DynamicsFunctionBlock" d="M2056.8,233 L2056.8,115"/>
+    <path class="edge association" data-source="ConductingEquipment" data-target="BaseVoltage" d="M195.2,609 L195.2,566 L365,566 L365,523"/>
+    <path class="edge association" data-source="Terminal" data-target="ConductingEquipment" d="M165.3,721 L165.3,647"/>
+    <path class="edge association" data-source="DiscontinuousExcitationControlDynamics" data-target="ExcitationSystemDynamics" d="M568.8,762 L728,676"/>
+    <path class="edge association" data-source="RemoteInputSignal" data-target="DiscontinuousExcitationControlDynamics" d="M238.2,979 L238.2,843 L533.7,843 L533.7,800"/>
+    <path class="edge association" data-source="ExcitationSystemDynamics" data-target="OverexcitationLimiterDynamics" d="M703.8,638 L703.8,430 L1033,430 L1033,387"/>
+    <path class="edge association" data-source="ExcitationSystemDynamics" data-target="PFVArControllerType1Dynamics" d="M680,638 L680,366"/>
+    <path class="edge association" data-source="ExcitationSystemDynamics" data-target="PFVArControllerType2Dynamics" d="M727.6,638 L727.6,440 L1386.5,440 L1386.5,349"/>
+    <path class="edge association" data-source="ExcitationSystemDynamics" data-target="PowerSystemStabilizerDynamics" d="M775.1,638 L775.1,460 L1614.5,460 L1614.5,221"/>
+    <path class="edge association" data-source="ExcitationSystemDynamics" data-target="SynchronousMachineDynamics" d="M846.4,638 L846.4,490 L1643,490 A4.5,4.5 0 0 1 1652,490 L1654,490 A4.5,4.5 0 0 1 1663,490 L2112.3,490 A4.5,4.5 0 0 1 2121.3,490 L2449,490 A4.5,4.5 0 0 1 2458,490 L2762.7,490 L2762.7,384"/>
+    <path class="edge association" data-source="ExcitationSystemDynamics" data-target="UnderexcitationLimiterDynamics" d="M822.7,638 L822.7,480 L1636.5,480 L1636.5,365 L1643,365 A4.5,4.5 0 0 1 1652,365 L1654,365 A4.5,4.5 0 0 1 1663,365 L2112.3,365 A4.5,4.5 0 0 1 2121.3,365 L2368.2,365 L2368.2,301"/>
+    <path class="edge association" data-source="ExcitationSystemDynamics" data-target="VoltageCompensatorDynamics" d="M798.9,638 L798.9,470 L1625.5,470 L1625.5,335 L1695.3,335 A4.5,4.5 0 0 1 1704.3,335 L1996.8,335 L1996.8,271"/>
+    <path class="edge association" data-source="GenICompensationForGenJ" data-target="SynchronousMachineDynamics" d="M2187.5,564 L2187.5,500 L2449,500 A4.5,4.5 0 0 1 2458,500 L2811.1,500 L2811.1,384"/>
+    <path class="edge association" data-source="GenICompensationForGenJ" data-target="VCompIEEEType2" d="M2116.8,564 L2116.8,447"/>
+    <path class="edge association" data-source="SynchronousMachineDynamics" data-target="MechanicalLoadDynamics" d="M2864.9,346 L2998.5,260"/>
+    <path class="edge association" data-source="RemoteInputSignal" data-target="PFVArControllerType1Dynamics" d="M201.8,979 L201.8,833 L360.2,833 L360.2,576 L476.5,576 A4.5,4.5 0 0 1 485.5,576 L597,576 L597,366"/>
+    <path class="edge association" data-source="PFVArControllerType1Dynamics" data-target="VoltageAdjusterDynamics" d="M597,328 L597,242"/>
+    <path class="edge association" data-source="RemoteInputSignal" data-target="PowerSystemStabilizerDynamics" d="M274.6,979 L274.6,853 L1647.5,853 L1647.5,345 L1699.8,345 L1699.8,221"/>
+    <path class="edge association" data-source="RemoteInputSignal" data-target="Terminal" d="M165.3,979 L165.3,790"/>
+    <path class="edge association" data-source="RemoteInputSignal" data-target="UnderexcitationLimiterDynamics" d="M347.5,979 L347.5,873 L2453.5,873 L2453.5,301"/>
+    <path class="edge association" data-source="RemoteInputSignal" data-target="VoltageCompensatorDynamics" d="M311,979 L311,863 L1658.5,863 L1658.5,355 L2056.8,355 L2056.8,271"/>
+    <path class="edge association" data-source="SynchronousMachine" data-target="SynchronousMachineDynamics" d="M3463.8,553 L3463.8,490 L3264.9,490 A4.5,4.5 0 0 0 3255.9,490 L2907.9,490 L2907.9,384"/>
+    <path class="edge association" data-source="TurbineGovernorDynamics" data-target="SynchronousMachineDynamics" d="M2859.5,574 L2859.5,384"/>
+    <path class="edge association" data-source="TurbineGovernorDynamics" data-target="TurbineLoadControllerDynamics" d="M2912.3,574 L2912.3,500 L3260.4,500 L3260.4,447"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="BaseVoltage" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/BaseVoltage">
+      <rect class="box" x="276" y="454" width="178" height="69" rx="3"/>
+      <path class="header" d="M276,497 V457 Q276,454 279,454 H451 Q454,454 454,457 V497 Z"/>
+      <text class="parent" x="448" y="471" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="365" y="486.2" text-anchor="middle">BaseVoltage</text>
+      <line class="separator" x1="276" y1="497" x2="454" y2="497"/>
+      <text class="attribute" x="286" y="513.9">+ nominalVoltage: Voltage</text>
+      <rect class="outline" x="276" y="454" width="178" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ConductingEquipment" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/ConductingEquipment">
+      <rect class="box" x="75.8" y="609" width="179" height="38" rx="3"/>
+      <rect class="header" x="75.8" y="609" width="179" height="38" rx="3"/>
+      <text class="name" x="165.3" y="632.2" text-anchor="middle">ConductingEquipment</text>
+      <rect class="outline" x="75.8" y="609" width="179" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="DiscontinuousExcitationControlDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/DiscontinuousExcitationControlDynamics/DiscontinuousExcitationControlDynamics">
+      <rect class="box" x="375.7" y="762" width="316" height="38" rx="3"/>
+      <rect class="header" x="375.7" y="762" width="316" height="38" rx="3"/>
+      <text class="name" x="533.7" y="785.2" text-anchor="middle">DiscontinuousExcitationControlDynamics</text>
+      <rect class="outline" x="375.7" y="762" width="316" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="DynamicsFunctionBlock" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/DynamicsFunctionBlock">
+      <rect class="box" x="1561.7" y="20" width="191" height="69" rx="3"/>
+      <path class="header" d="M1561.7,63 V23 Q1561.7,20 1564.7,20 H1749.7 Q1752.7,20 1752.7,23 V63 Z"/>
+      <text class="parent" x="1746.7" y="37" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1657.2" y="52.2" text-anchor="middle">DynamicsFunctionBlock</text>
+      <line class="separator" x1="1561.7" y1="63" x2="1752.7" y2="63"/>
+      <text class="attribute" x="1571.7" y="79.9">+ enabled: Boolean</text>
+      <rect class="outline" x="1561.7" y="20" width="191" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="Equipment" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Equipment">
+      <rect class="box" x="20" y="436" width="231" height="104" rx="3"/>
+      <path class="header" d="M20,466 V439 Q20,436 23,436 H248 Q251,436 251,439 V466 Z"/>
+      <text class="name" x="135.5" y="455.2" text-anchor="middle">Equipment</text>
+      <line class="separator" x1="20" y1="466" x2="251" y2="466"/>
+      <text class="attribute" x="30" y="482.9">+ aggregate: Boolean</text>
+      <text class="attribute" x="30" y="498.9">+ inService: Boolean</text>
+      <text class="attribute" x="30" y="514.9">+ networkAnalysisEnabled: Boolean</text>
+      <text class="attribute" x="30" y="530.9">+ normallyInService: Boolean</text>
+      <rect class="outline" x="20" y="436" width="231" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="ExcitationSystemDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/ExcitationSystemDynamics/ExcitationSystemDynamics">
+      <rect class="box" x="656.2" y="638" width="214" height="38" rx="3"/>
+      <rect class="header" x="656.2" y="638" width="214" height="38" rx="3"/>
+      <text class="name" x="763.2" y="661.2" text-anchor="middle">ExcitationSystemDynamics</text>
+      <rect class="outline" x="656.2" y="638" width="214" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="GenICompensationForGenJ" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/VoltageCompensatorDynamics/GenICompensationForGenJ">
+      <rect class="box" x="2046.2" y="564" width="212" height="85" rx="3"/>
+      <path class="header" d="M2046.2,607 V567 Q2046.2,564 2049.2,564 H2255.2 Q2258.2,564 2258.2,567 V607 Z"/>
+      <text class="parent" x="2252.2" y="581" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="2152.2" y="596.2" text-anchor="middle">GenICompensationForGenJ</text>
+      <line class="separator" x1="2046.2" y1="607" x2="2258.2" y2="607"/>
+      <text class="attribute" x="2056.2" y="623.9">+ rcij: PU</text>
+      <text class="attribute" x="2056.2" y="639.9">+ xcij: PU</text>
+      <rect class="outline" x="2046.2" y="564" width="212" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="MechanicalLoadDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/MechanicalLoadDynamics/MechanicalLoadDynamics">
+      <rect class="box" x="2925.5" y="222" width="205" height="38" rx="3"/>
+      <rect class="header" x="2925.5" y="222" width="205" height="38" rx="3"/>
+      <text class="name" x="3028" y="245.2" text-anchor="middle">MechanicalLoadDynamics</text>
+      <rect class="outline" x="2925.5" y="222" width="205" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="OverexcitationLimiterDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/OverexcitationLimiterDynamics/OverexcitationLimiterDynamics">
+      <rect class="box" x="910" y="349" width="246" height="38" rx="3"/>
+      <rect class="header" x="910" y="349" width="246" height="38" rx="3"/>
+      <text class="name" x="1033" y="372.2" text-anchor="middle">OverexcitationLimiterDynamics</text>
+      <rect class="outline" x="910" y="349" width="246" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="PFVArControllerType1Dynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/PFVArControllerType1Dynamics/PFVArControllerType1Dynamics">
+      <rect class="box" x="514" y="328" width="249" height="38" rx="3"/>
+      <rect class="header" x="514" y="328" width="249" height="38" rx="3"/>
+      <text class="name" x="638.5" y="351.2" text-anchor="middle">PFVArControllerType1Dynamics</text>
+      <rect class="outline" x="514" y="328" width="249" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="PFVArControllerType2Dynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/PFVArControllerType2Dynamics/PFVArControllerType2Dynamics">
+      <rect class="box" x="1262" y="311" width="249" height="38" rx="3"/>
+      <rect class="header" x="1262" y="311" width="249" height="38" rx="3"/>
+      <text class="name" x="1386.5" y="334.2" text-anchor="middle">PFVArControllerType2Dynamics</text>
+      <rect class="outline" x="1262" y="311" width="249" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="PowerSystemResource" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/PowerSystemResource">
+      <rect class="box" x="43.5" y="345" width="184" height="51" rx="3"/>
+      <rect class="header" x="43.5" y="345" width="184" height="51" rx="3"/>
+      <text class="parent" x="221.5" y="366" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="135.5" y="381.2" text-anchor="middle">PowerSystemResource</text>
+      <rect class="outline" x="43.5" y="345" width="184" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="PowerSystemStabilizerDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/PowerSystemStabilizerDynamics/PowerSystemStabilizerDynamics">
+      <rect class="box" x="1529.2" y="183" width="256" height="38" rx="3"/>
+      <rect class="header" x="1529.2" y="183" width="256" height="38" rx="3"/>
+      <text class="name" x="1657.2" y="206.2" text-anchor="middle">PowerSystemStabilizerDynamics</text>
+      <rect class="outline" x="1529.2" y="183" width="256" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="RegulatingCondEq" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/RegulatingCondEq">
+      <rect class="box" x="3489.9" y="267" width="177" height="69" rx="3"/>
+      <path class="header" d="M3489.9,310 V270 Q3489.9,267 3492.9,267 H3663.9 Q3666.9,267 3666.9,270 V310 Z"/>
+      <text class="parent" x="3660.9" y="284" text-anchor="end">EnergyConnection</text>
+      <text class="name" x="3578.4" y="299.2" text-anchor="middle">RegulatingCondEq</text>
+      <line class="separator" x1="3489.9" y1="310" x2="3666.9" y2="310"/>
+      <text class="attribute" x="3499.9" y="326.9">+ controlEnabled: Boolean</text>
+      <rect class="outline" x="3489.9" y="267" width="177" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="RemoteInputSignal" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardInterconnections/RemoteInputSignal">
+      <rect class="box" x="128.9" y="979" width="255" height="69" rx="3"/>
+      <path class="header" d="M128.9,1022 V982 Q128.9,979 131.9,979 H380.9 Q383.9,979 383.9,982 V1022 Z"/>
+      <text class="parent" x="377.9" y="996" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="256.4" y="1011.2" text-anchor="middle">RemoteInputSignal</text>
+      <line class="separator" x1="128.9" y1="1022" x2="383.9" y2="1022"/>
+      <text class="attribute" x="138.9" y="1038.9">+ remoteSignalType: RemoteSignalKind</text>
+      <rect class="outline" x="128.9" y="979" width="255" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="RotatingMachine" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/RotatingMachine">
+      <rect class="box" x="3491.4" y="376" width="174" height="120" rx="3"/>
+      <path class="header" d="M3491.4,406 V379 Q3491.4,376 3494.4,376 H3662.4 Q3665.4,376 3665.4,379 V406 Z"/>
+      <text class="name" x="3578.4" y="395.2" text-anchor="middle">RotatingMachine</text>
+      <line class="separator" x1="3491.4" y1="406" x2="3665.4" y2="406"/>
+      <text class="attribute" x="3501.4" y="422.9">+ p: ActivePower</text>
+      <text class="attribute" x="3501.4" y="438.9">+ q: ReactivePower</text>
+      <text class="attribute" x="3501.4" y="454.9">+ ratedPowerFactor: Float</text>
+      <text class="attribute" x="3501.4" y="470.9">+ ratedS: ApparentPower</text>
+      <text class="attribute" x="3501.4" y="486.9">+ ratedU: Voltage</text>
+      <rect class="outline" x="3491.4" y="376" width="174" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="RotatingMachineDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/RotatingMachineDynamics">
+      <rect class="box" x="2689.5" y="141" width="211" height="136" rx="3"/>
+      <path class="header" d="M2689.5,171 V144 Q2689.5,141 2692.5,141 H2897.5 Q2900.5,141 2900.5,144 V171 Z"/>
+      <text class="name" x="2795" y="160.2" text-anchor="middle">RotatingMachineDynamics</text>
+      <line class="separator" x1="2689.5" y1="171" x2="2900.5" y2="171"/>
+      <text class="attribute" x="2699.5" y="187.9">+ damping: Float</text>
+      <text class="attribute" x="2699.5" y="203.9">+ inertia: Seconds</text>
+      <text class="attribute" x="2699.5" y="219.9">+ saturationFactor: Float</text>
+      <text class="attribute" x="2699.5" y="235.9">+ saturationFactor120: Float</text>
+      <text class="attribute" x="2699.5" y="251.9">+ statorLeakageReactance: PU</text>
+      <text class="attribute" x="2699.5" y="267.9">+ statorResistance: PU</text>
+      <rect class="outline" x="2689.5" y="141" width="211" height="136" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachine" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/SynchronousMachine">
+      <rect class="box" x="3349.1" y="553" width="344" height="520" rx="3"/>
+      <path class="header" d="M3349.1,583 V556 Q3349.1,553 3352.1,553 H3690.1 Q3693.1,553 3693.1,556 V583 Z"/>
+      <text class="name" x="3521.1" y="572.2" text-anchor="middle">SynchronousMachine</text>
+      <line class="separator" x1="3349.1" y1="583" x2="3693.1" y2="583"/>
+      <text class="attribute" x="3359.1" y="599.9">+ aVRToManualLag: Seconds</text>
+      <text class="attribute" x="3359.1" y="615.9">+ aVRToManualLead: Seconds</text>
+      <text class="attribute" x="3359.1" y="631.9">+ baseQ: ReactivePower</text>
+      <text class="attribute" x="3359.1" y="647.9">+ condenserP: ActivePower</text>
+      <text class="attribute" x="3359.1" y="663.9">+ coolantCondition: Float</text>
+      <text class="attribute" x="3359.1" y="679.9">+ coolantType: CoolantType</text>
+      <text class="attribute" x="3359.1" y="695.9">+ earthing: Boolean</text>
+      <text class="attribute" x="3359.1" y="711.9">+ earthingStarPointR: Resistance</text>
+      <text class="attribute" x="3359.1" y="727.9">+ earthingStarPointX: Reactance</text>
+      <text class="attribute" x="3359.1" y="743.9">+ ikk: CurrentFlow</text>
+      <text class="attribute" x="3359.1" y="759.9">+ manualToAVR: Seconds</text>
+      <text class="attribute" x="3359.1" y="775.9">+ maxQ: ReactivePower</text>
+      <text class="attribute" x="3359.1" y="791.9">+ maxU: Voltage</text>
+      <text class="attribute" x="3359.1" y="807.9">+ minQ: ReactivePower</text>
+      <text class="attribute" x="3359.1" y="823.9">+ minU: Voltage</text>
+      <text class="attribute" x="3359.1" y="839.9">+ mu: Float</text>
+      <text class="attribute" x="3359.1" y="855.9">+ operatingMode: SynchronousMachineOperatingMode</text>
+      <text class="attribute" x="3359.1" y="871.9">+ qPercent: PerCent</text>
+      <text class="attribute" x="3359.1" y="887.9">+ r: Resistance</text>
+      <text class="attribute" x="3359.1" y="903.9">+ r0: Resistance</text>
+      <text class="attribute" x="3359.1" y="919.9">+ r2: Resistance</text>
+      <text class="attribute" x="3359.1" y="935.9">+ referencePriority: Integer</text>
+      <text class="attribute" x="3359.1" y="951.9">+ satDirectSubtransX: PU</text>
+      <text class="attribute" x="3359.1" y="967.9">+ satDirectSyncX: PU</text>
+      <text class="attribute" x="3359.1" y="983.9">+ satDirectTransX: PU</text>
+      <text class="attribute" x="3359.1" y="999.9">+ shortCircuitRotorType: ShortCircuitRotorKind</text>
+      <text class="attribute" x="3359.1" y="1015.9">+ type: SynchronousMachineKind</text>
+      <text class="attribute" x="3359.1" y="1031.9">+ voltageRegulationRange: PerCent</text>
+      <text class="attribute" x="3359.1" y="1047.9">+ x0: Reactance</text>
+      <text class="attribute" x="3359.1" y="1063.9">+ x2: Reactance</text>
+      <rect class="outline" x="3349.1" y="553" width="344" height="520" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachineDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/SynchronousMachineDynamics/SynchronousMachineDynamics">
+      <rect class="box" x="2714.3" y="346" width="242" height="38" rx="3"/>
+      <rect class="header" x="2714.3" y="346" width="242" height="38" rx="3"/>
+      <text class="name" x="2835.3" y="369.2" text-anchor="middle">SynchronousMachineDynamics</text>
+      <rect class="outline" x="2714.3" y="346" width="242" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Terminal" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Terminal">
+      <rect class="box" x="91.3" y="721" width="148" height="69" rx="3"/>
+      <path class="header" d="M91.3,764 V724 Q91.3,721 94.3,721 H236.3 Q239.3,721 239.3,724 V764 Z"/>
+      <text class="parent" x="233.3" y="738" text-anchor="end">ACDCTerminal</text>
+      <text class="name" x="165.3" y="753.2" text-anchor="middle">Terminal</text>
+      <line class="separator" x1="91.3" y1="764" x2="239.3" y2="764"/>
+      <text class="attribute" x="101.3" y="780.9">+ phases: PhaseCode</text>
+      <rect class="outline" x="91.3" y="721" width="148" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="TurbineGovernorDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/TurbineGovernorDynamics/TurbineGovernorDynamics">
+      <rect class="box" x="2806.8" y="574" width="211" height="38" rx="3"/>
+      <rect class="header" x="2806.8" y="574" width="211" height="38" rx="3"/>
+      <text class="name" x="2912.3" y="597.2" text-anchor="middle">TurbineGovernorDynamics</text>
+      <rect class="outline" x="2806.8" y="574" width="211" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="TurbineLoadControllerDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/TurbineLoadControllerDynamics/TurbineLoadControllerDynamics">
+      <rect class="box" x="3134.9" y="409" width="251" height="38" rx="3"/>
+      <rect class="header" x="3134.9" y="409" width="251" height="38" rx="3"/>
+      <text class="name" x="3260.4" y="432.2" text-anchor="middle">TurbineLoadControllerDynamics</text>
+      <rect class="outline" x="3134.9" y="409" width="251" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="UnderexcitationLimiterDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/UnderexcitationLimiterDynamics/UnderexcitationLimiterDynamics">
+      <rect class="box" x="2282.8" y="263" width="256" height="38" rx="3"/>
+      <rect class="header" x="2282.8" y="263" width="256" height="38" rx="3"/>
+      <text class="name" x="2410.8" y="286.2" text-anchor="middle">UnderexcitationLimiterDynamics</text>
+      <rect class="outline" x="2282.8" y="263" width="256" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="VCompIEEEType2" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/VoltageCompensatorDynamics/VCompIEEEType2">
+      <rect class="box" x="2044.3" y="391" width="145" height="56" rx="3"/>
+      <path class="header" d="M2044.3,421 V394 Q2044.3,391 2047.3,391 H2186.3 Q2189.3,391 2189.3,394 V421 Z"/>
+      <text class="name" x="2116.8" y="410.2" text-anchor="middle">VCompIEEEType2</text>
+      <line class="separator" x1="2044.3" y1="421" x2="2189.3" y2="421"/>
+      <text class="attribute" x="2054.3" y="437.9">+ tr: Seconds</text>
+      <rect class="outline" x="2044.3" y="391" width="145" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="VoltageAdjusterDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/VoltageAdjusterDynamics/VoltageAdjusterDynamics">
+      <rect class="box" x="494" y="204" width="206" height="38" rx="3"/>
+      <rect class="header" x="494" y="204" width="206" height="38" rx="3"/>
+      <text class="name" x="597" y="227.2" text-anchor="middle">VoltageAdjusterDynamics</text>
+      <rect class="outline" x="494" y="204" width="206" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="VoltageCompensatorDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/VoltageCompensatorDynamics/VoltageCompensatorDynamics">
+      <rect class="box" x="1936.8" y="233" width="240" height="38" rx="3"/>
+      <rect class="header" x="1936.8" y="233" width="240" height="38" rx="3"/>
+      <text class="name" x="2056.8" y="256.2" text-anchor="middle">VoltageCompensatorDynamics</text>
+      <rect class="outline" x="1936.8" y="233" width="240" height="38" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="200.2" y="602">+conductingEquipment 0..*</text>
+    <text class="label" x="370" y="537">+baseVoltage 0..1</text>
+    <text class="label" x="170.3" y="714">+terminals 0..*</text>
+    <text class="label" x="170.3" y="661">+conductingEquipment 1</text>
+    <text class="label" x="605.5" y="755.6">+discontinuousExcitationControlDynamics 0..1</text>
+    <text class="label" x="726.8" y="690.1">+excitationSystemDynamics 1</text>
+    <text class="label" x="233.2" y="936" text-anchor="end">+remoteInputSignal 0..1</text>
+    <text class="label" x="538.7" y="814">+discontinuousExcitationControlDynamics 0..1</text>
+    <text class="label" x="698.8" y="617" text-anchor="end">+excitationSystemDynamics 1</text>
+    <text class="label" x="1038" y="401">+overexcitationLimiterDynamics 0..1</text>
+    <text class="label" x="675" y="632" text-anchor="end">+excitationSystemDynamics 1</text>
+    <text class="label" x="685" y="401">+pfVArControllerType1Dynamics 0..1</text>
+    <text class="label" x="722.6" y="595" text-anchor="end">+excitationSystemDynamics 1</text>
+    <text class="label" x="1391.5" y="363">+pfVArControllerType2Dynamics 0..1</text>
+    <text class="label" x="780.1" y="568">+excitationSystemDynamics 1</text>
+    <text class="label" x="1609.5" y="234" text-anchor="end">+powerSystemStabilizerDynamics 0..1</text>
+    <text class="label" x="851.4" y="631">+excitationSystemDynamics 0..1</text>
+    <text class="label" x="2757.7" y="397" text-anchor="end">+synchronousMachineDynamics 1</text>
+    <text class="label" x="827.7" y="526">+excitationSystemDynamics 1</text>
+    <text class="label" x="2363.2" y="321" text-anchor="end">+underexcitationLimiterDynamics 0..1</text>
+    <text class="label" x="803.9" y="547">+excitationSystemDynamics 1</text>
+    <text class="label" x="1991.8" y="284" text-anchor="end">+voltageCompensatorDynamics 1</text>
+    <text class="label" x="2192.5" y="536">+genICompensationForGenJ 0..*</text>
+    <text class="label" x="2806.1" y="412" text-anchor="end">+synchronousMachineDynamics 1</text>
+    <text class="label" x="2111.8" y="558" text-anchor="end">+genICompensationForGenJ 2..*</text>
+    <text class="label" x="2121.8" y="461">+vcompIEEEType2 1</text>
+    <text class="label" x="2890" y="343.4">+synchronousMachineDynamics 0..1</text>
+    <text class="label" x="2997.6" y="274.1">+mechanicalLoadDynamics 0..1</text>
+    <text class="label" x="196.8" y="958" text-anchor="end">+remoteInputSignal 0..1</text>
+    <text class="label" x="602" y="380">+pfVArControllerType1Dynamics 0..1</text>
+    <text class="label" x="602" y="321">+pfVArControllerType1Dynamics 1</text>
+    <text class="label" x="602" y="256">+voltageAdjusterDynamics 0..1</text>
+    <text class="label" x="279.6" y="909">+remoteInputSignal 0..*</text>
+    <text class="label" x="1704.8" y="256">+powerSystemStabilizerDynamics 0..1</text>
+    <text class="label" x="160.3" y="973" text-anchor="end">+remoteInputSignal 0..*</text>
+    <text class="label" x="170.3" y="804">+terminal 1</text>
+    <text class="label" x="352.5" y="951">+remoteInputSignal 0..1</text>
+    <text class="label" x="2458.5" y="336">+underexcitationLimiterDynamics 0..1</text>
+    <text class="label" x="316" y="972">+remoteInputSignal 0..1</text>
+    <text class="label" x="2061.8" y="306">+voltageCompensatorDynamics 0..1</text>
+    <text class="label" x="3458.8" y="547" text-anchor="end">+synchronousMachine 1</text>
+    <text class="label" x="2912.9" y="461">+synchronousMachineDynamics 0..1</text>
+    <text class="label" x="2854.5" y="568" text-anchor="end">+turbineGovernorDynamics 0..*</text>
+    <text class="label" x="2864.5" y="440">+synchronousMachineDynamics 0..1</text>
+    <text class="label" x="2917.3" y="546">+turbineGovernorDynamics 1</text>
+    <text class="label" x="3265.4" y="461">+turbineLoadControllerDynamics 0..1</text>
+  </g>
+</svg>

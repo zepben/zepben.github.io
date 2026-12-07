@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="2394" height="1525" viewBox="0 0 2394 1525">
+  <title>InfAssetRelationships</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="AssetContainer" data-target="Asset" d="M974.3,1273 L974.3,1210 L965.6,1210 L965.6,1146" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ConfigurationEvent" data-target="ActivityRecord" d="M1201.8,1315 L1201.8,1230 L1022.1,1230 A4.5,4.5 0 0 0 1013.1,1230 L978.8,1230 A4.5,4.5 0 0 0 969.8,1230 L103.7,1230 L103.7,614" marker-end="url(#uml-generalisation)"/>
+    <path class="edge association" data-source="Asset" data-target="ActivityRecord" d="M928.9,805 L928.9,657 L170.3,657 L170.3,614"/>
+    <path class="edge association" data-source="Asset" data-target="AssetContainer" d="M1017.6,1146 L1017.6,1273"/>
+    <path class="edge association" data-source="Asset" data-target="AssetInfo" d="M1066.6,805 L1066.6,597 L1264,597 L1264,247"/>
+    <path class="edge association" data-source="Asset" data-target="AssetPropertyCurve" d="M990.1,805 L990.1,617 L655,617 L655,261"/>
+    <path class="edge association" data-source="ConfigurationEvent" data-target="Asset" d="M1243,1315 L1243,1220 L1069.6,1220 L1069.6,1146"/>
+    <path class="edge association" data-source="Asset" data-target="ErpInventory" d="M1127.8,805 L1127.8,637 L1768,637 L1768,594"/>
+    <path class="edge association" data-source="Asset" data-target="ErpItemMaster" d="M1005.4,805 L1005.4,607 L814,607 L814,110"/>
+    <path class="edge association" data-source="Asset" data-target="ErpRecDelvLineItem" d="M944.2,805 L944.2,647 L300.3,647 L300.3,261"/>
+    <path class="edge association" data-source="Asset" data-target="FinancialInfo" d="M1036,805 L1036,396"/>
+    <path class="edge association" data-source="Asset" data-target="Location" d="M1097.2,805 L1097.2,617 L1512,617 L1512,217"/>
+    <path class="edge association" data-source="Measurement" data-target="Asset" d="M2115.5,1330.8 L1173.6,1018.6"/>
+    <path class="edge association" data-source="Asset" data-target="Medium" d="M1112.5,805 L1112.5,627 L1603.5,627 L1603.5,584"/>
+    <path class="edge association" data-source="Asset" data-target="AssetOrganisationRole" d="M1081.9,805 L1081.9,607 L1369,607 L1369,564"/>
+    <path class="edge association" data-source="Asset" data-target="PowerSystemResource" d="M1158.4,805 L1158.4,657 L1897,657 L1897,426"/>
+    <path class="edge association" data-source="Asset" data-target="Procedure" d="M1173.6,989.8 L1938.5,1073.8 A4.5,4.5 0 0 1 1947.5,1074.7 L1956,1075.7"/>
+    <path class="edge association" data-source="Asset" data-target="ReliabilityInfo" d="M1051.3,805 L1051.3,587 L1141,587 L1141,544"/>
+    <path class="edge association" data-source="Asset" data-target="WorkTask" d="M974.8,805 L974.8,627 L482,627 L482,563"/>
+    <path class="edge association" data-source="Asset" data-target="WorkTask" d="M959.5,805 L959.5,637 L397.7,637 L397.7,563"/>
+    <path class="edge association" data-source="Asset" data-target="ScheduledEvent" d="M1020.7,805 L1020.7,597 L897,597 L897,554"/>
+    <path class="edge association" data-source="PowerSystemResource" data-target="AssetInfo" d="M1912.3,375 L1912.3,311 L1516.5,311 A4.5,4.5 0 0 0 1507.5,311 L1297.7,311 L1297.7,247"/>
+    <path class="edge association" data-source="ConfigurationEvent" data-target="Location" d="M1325.4,1315 L1325.4,1220 L1776.7,1220 A4.5,4.5 0 0 1 1785.7,1220 L2183.3,1220 L2183.3,291 L1612.4,291 L1612.4,217"/>
+    <path class="edge association" data-source="ConfigurationEvent" data-target="PowerSystemResource" d="M1284.2,1315 L1284.2,1200 L1716.3,1200 A4.5,4.5 0 0 1 1725.3,1200 L1943,1200 L1943,426"/>
+    <path class="edge association" data-source="Measurement" data-target="Location" d="M2273.1,1305 L2273.1,999 L2216.3,999 L2216.3,281 L1662.6,281 L1662.6,217"/>
+    <path class="edge association" data-source="PowerSystemResource" data-target="Location" d="M1973.7,375 L1973.7,301 L1562.2,301 L1562.2,217"/>
+    <path class="edge association" data-source="Measurement" data-target="PowerSystemResource" d="M2233.7,1305 L2233.7,1009 L2205.3,1009 L2187.8,1009 A4.5,4.5 0 0 0 2178.8,1009 L1989,1009 L1989,426"/>
+    <path class="edge association" data-source="Measurement" data-target="Procedure" d="M2194.3,1305 L2194.3,1200 L2187.8,1200 A4.5,4.5 0 0 0 2178.8,1200 L2075.3,1200 L2075.3,1136"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="ActivityRecord" data-uml-href="/cim100/TC57CIM/IEC61968/Common/ActivityRecord">
+      <rect class="box" x="37" y="481" width="200" height="133" rx="3"/>
+      <path class="header" d="M37,524 V484 Q37,481 40,481 H234 Q237,481 237,484 V524 Z"/>
+      <text class="parent" x="231" y="498" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="137" y="513.2" text-anchor="middle">ActivityRecord</text>
+      <line class="separator" x1="37" y1="524" x2="237" y2="524"/>
+      <text class="attribute" x="47" y="540.9">+ createdDateTime: DateTime</text>
+      <text class="attribute" x="47" y="556.9">+ reason: String</text>
+      <text class="attribute" x="47" y="572.9">+ severity: String</text>
+      <text class="attribute" x="47" y="588.9">+ status: Status</text>
+      <text class="attribute" x="47" y="604.9">+ type: String</text>
+      <rect class="outline" x="37" y="481" width="200" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="Asset" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Asset">
+      <rect class="box" x="913.6" y="805" width="260" height="341" rx="3"/>
+      <path class="header" d="M913.6,848 V808 Q913.6,805 916.6,805 H1170.6 Q1173.6,805 1173.6,808 V848 Z"/>
+      <text class="parent" x="1167.6" y="822" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1043.6" y="837.2" text-anchor="middle">Asset</text>
+      <line class="separator" x1="913.6" y1="848" x2="1173.6" y2="848"/>
+      <text class="attribute" x="923.6" y="864.9">+ acceptanceTest: AcceptanceTest</text>
+      <text class="attribute" x="923.6" y="880.9">+ critical: Boolean</text>
+      <text class="attribute" x="923.6" y="896.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="923.6" y="912.9">+ inUseDate: InUseDate</text>
+      <text class="attribute" x="923.6" y="928.9">+ inUseState: InUseStateKind</text>
+      <text class="attribute" x="923.6" y="944.9">+ initialCondition: String</text>
+      <text class="attribute" x="923.6" y="960.9">+ initialLossOfLife: PerCent</text>
+      <text class="attribute" x="923.6" y="976.9">+ kind: AssetKind</text>
+      <text class="attribute" x="923.6" y="992.9">+ lifecycleDate: LifecycleDate</text>
+      <text class="attribute" x="923.6" y="1008.9">+ lifecycleState: AssetLifecycleStateKind</text>
+      <text class="attribute" x="923.6" y="1024.9">+ lotNumber: String</text>
+      <text class="attribute" x="923.6" y="1040.9">+ position: String</text>
+      <text class="attribute" x="923.6" y="1056.9">+ purchasePrice: Money</text>
+      <text class="attribute" x="923.6" y="1072.9">+ retiredReason: RetiredReasonKind</text>
+      <text class="attribute" x="923.6" y="1088.9">+ serialNumber: String</text>
+      <text class="attribute" x="923.6" y="1104.9">+ status: Status</text>
+      <text class="attribute" x="923.6" y="1120.9">+ type: String</text>
+      <text class="attribute" x="923.6" y="1136.9">+ utcNumber: String</text>
+      <rect class="outline" x="913.6" y="805" width="260" height="341" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetContainer" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetContainer">
+      <rect class="box" x="931" y="1273" width="130" height="38" rx="3"/>
+      <rect class="header" x="931" y="1273" width="130" height="38" rx="3"/>
+      <text class="name" x="996" y="1296.2" text-anchor="middle">AssetContainer</text>
+      <rect class="outline" x="931" y="1273" width="130" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetInfo" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetInfo">
+      <rect class="box" x="1230.3" y="196" width="101" height="51" rx="3"/>
+      <rect class="header" x="1230.3" y="196" width="101" height="51" rx="3"/>
+      <text class="parent" x="1325.3" y="217" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1280.8" y="232.2" text-anchor="middle">AssetInfo</text>
+      <rect class="outline" x="1230.3" y="196" width="101" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetOrganisationRole" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/AssetOrganisationRole">
+      <rect class="box" x="1277" y="513" width="184" height="51" rx="3"/>
+      <rect class="header" x="1277" y="513" width="184" height="51" rx="3"/>
+      <text class="parent" x="1455" y="534" text-anchor="end">OrganisationRole</text>
+      <text class="name" x="1369" y="549.2" text-anchor="middle">AssetOrganisationRole</text>
+      <rect class="outline" x="1277" y="513" width="184" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="AssetPropertyCurve" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfAssets/AssetPropertyCurve">
+      <rect class="box" x="573" y="210" width="164" height="51" rx="3"/>
+      <rect class="header" x="573" y="210" width="164" height="51" rx="3"/>
+      <text class="parent" x="731" y="231" text-anchor="end">Curve</text>
+      <text class="name" x="655" y="246.2" text-anchor="middle">AssetPropertyCurve</text>
+      <rect class="outline" x="573" y="210" width="164" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ConfigurationEvent" data-uml-href="/cim100/TC57CIM/IEC61968/Common/ConfigurationEvent">
+      <rect class="box" x="1160.6" y="1315" width="206" height="88" rx="3"/>
+      <path class="header" d="M1160.6,1345 V1318 Q1160.6,1315 1163.6,1315 H1363.6 Q1366.6,1315 1366.6,1318 V1345 Z"/>
+      <text class="name" x="1263.6" y="1334.2" text-anchor="middle">ConfigurationEvent</text>
+      <line class="separator" x1="1160.6" y1="1345" x2="1366.6" y2="1345"/>
+      <text class="attribute" x="1170.6" y="1361.9">+ effectiveDateTime: DateTime</text>
+      <text class="attribute" x="1170.6" y="1377.9">+ modifiedBy: String</text>
+      <text class="attribute" x="1170.6" y="1393.9">+ remark: String</text>
+      <rect class="outline" x="1160.6" y="1315" width="206" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpInventory" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpInventory">
+      <rect class="box" x="1708.5" y="525" width="119" height="69" rx="3"/>
+      <path class="header" d="M1708.5,568 V528 Q1708.5,525 1711.5,525 H1824.5 Q1827.5,525 1827.5,528 V568 Z"/>
+      <text class="parent" x="1821.5" y="542" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="1768" y="557.2" text-anchor="middle">ErpInventory</text>
+      <line class="separator" x1="1708.5" y1="568" x2="1827.5" y2="568"/>
+      <text class="attribute" x="1718.5" y="584.9">+ status: Status</text>
+      <rect class="outline" x="1708.5" y="525" width="119" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpItemMaster" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpItemMaster">
+      <rect class="box" x="750.5" y="41" width="127" height="69" rx="3"/>
+      <path class="header" d="M750.5,84 V44 Q750.5,41 753.5,41 H874.5 Q877.5,41 877.5,44 V84 Z"/>
+      <text class="parent" x="871.5" y="58" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="814" y="73.2" text-anchor="middle">ErpItemMaster</text>
+      <line class="separator" x1="750.5" y1="84" x2="877.5" y2="84"/>
+      <text class="attribute" x="760.5" y="100.9">+ status: Status</text>
+      <rect class="outline" x="750.5" y="41" width="127" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ErpRecDelvLineItem" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfERPSupport/ErpRecDelvLineItem">
+      <rect class="box" x="217.8" y="192" width="165" height="69" rx="3"/>
+      <path class="header" d="M217.8,235 V195 Q217.8,192 220.8,192 H379.8 Q382.8,192 382.8,195 V235 Z"/>
+      <text class="parent" x="376.8" y="209" text-anchor="end">ErpIdentifiedObject</text>
+      <text class="name" x="300.3" y="224.2" text-anchor="middle">ErpRecDelvLineItem</text>
+      <line class="separator" x1="217.8" y1="235" x2="382.8" y2="235"/>
+      <text class="attribute" x="227.8" y="251.9">+ status: Status</text>
+      <rect class="outline" x="217.8" y="192" width="165" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="FinancialInfo" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/FinancialInfo">
+      <rect class="box" x="919.5" y="167" width="233" height="229" rx="3"/>
+      <path class="header" d="M919.5,210 V170 Q919.5,167 922.5,167 H1149.5 Q1152.5,167 1152.5,170 V210 Z"/>
+      <text class="parent" x="1146.5" y="184" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1036" y="199.2" text-anchor="middle">FinancialInfo</text>
+      <line class="separator" x1="919.5" y1="210" x2="1152.5" y2="210"/>
+      <text class="attribute" x="929.5" y="226.9">+ account: String</text>
+      <text class="attribute" x="929.5" y="242.9">+ actualPurchaseCost: Money</text>
+      <text class="attribute" x="929.5" y="258.9">+ costDescription: String</text>
+      <text class="attribute" x="929.5" y="274.9">+ costType: String</text>
+      <text class="attribute" x="929.5" y="290.9">+ financialValue: Money</text>
+      <text class="attribute" x="929.5" y="306.9">+ plantTransferDateTime: DateTime</text>
+      <text class="attribute" x="929.5" y="322.9">+ purchaseDateTime: DateTime</text>
+      <text class="attribute" x="929.5" y="338.9">+ purchaseOrderNumber: String</text>
+      <text class="attribute" x="929.5" y="354.9">+ quantity: IntegerQuantity</text>
+      <text class="attribute" x="929.5" y="370.9">+ valueDateTime: DateTime</text>
+      <text class="attribute" x="929.5" y="386.9">+ warrantyEndDateTime: DateTime</text>
+      <rect class="outline" x="919.5" y="167" width="233" height="229" rx="3"/>
+    </g>
+    <g class="class" data-name="Location" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Location">
+      <rect class="box" x="1461.8" y="20" width="251" height="197" rx="3"/>
+      <path class="header" d="M1461.8,63 V23 Q1461.8,20 1464.8,20 H1709.8 Q1712.8,20 1712.8,23 V63 Z"/>
+      <text class="parent" x="1706.8" y="37" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1587.3" y="52.2" text-anchor="middle">Location</text>
+      <line class="separator" x1="1461.8" y1="63" x2="1712.8" y2="63"/>
+      <text class="attribute" x="1471.8" y="79.9">+ direction: String</text>
+      <text class="attribute" x="1471.8" y="95.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="1471.8" y="111.9">+ geoInfoReference: String</text>
+      <text class="attribute" x="1471.8" y="127.9">+ mainAddress: StreetAddress</text>
+      <text class="attribute" x="1471.8" y="143.9">+ phone1: TelephoneNumber</text>
+      <text class="attribute" x="1471.8" y="159.9">+ phone2: TelephoneNumber</text>
+      <text class="attribute" x="1471.8" y="175.9">+ secondaryAddress: StreetAddress</text>
+      <text class="attribute" x="1471.8" y="191.9">+ status: Status</text>
+      <text class="attribute" x="1471.8" y="207.9">+ type: String</text>
+      <rect class="outline" x="1461.8" y="20" width="251" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="Measurement" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Meas/Measurement">
+      <rect class="box" x="2115.5" y="1305" width="197" height="117" rx="3"/>
+      <path class="header" d="M2115.5,1348 V1308 Q2115.5,1305 2118.5,1305 H2309.5 Q2312.5,1305 2312.5,1308 V1348 Z"/>
+      <text class="parent" x="2306.5" y="1322" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="2214" y="1337.2" text-anchor="middle">Measurement</text>
+      <line class="separator" x1="2115.5" y1="1348" x2="2312.5" y2="1348"/>
+      <text class="attribute" x="2125.5" y="1364.9">+ measurementType: String</text>
+      <text class="attribute" x="2125.5" y="1380.9">+ phases: PhaseCode</text>
+      <text class="attribute" x="2125.5" y="1396.9">+ unitMultiplier: UnitMultiplier</text>
+      <text class="attribute" x="2125.5" y="1412.9">+ unitSymbol: UnitSymbol</text>
+      <rect class="outline" x="2115.5" y="1305" width="197" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="Medium" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Medium">
+      <rect class="box" x="1525" y="499" width="157" height="85" rx="3"/>
+      <path class="header" d="M1525,542 V502 Q1525,499 1528,499 H1679 Q1682,499 1682,502 V542 Z"/>
+      <text class="parent" x="1676" y="516" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1603.5" y="531.2" text-anchor="middle">Medium</text>
+      <line class="separator" x1="1525" y1="542" x2="1682" y2="542"/>
+      <text class="attribute" x="1535" y="558.9">+ kind: MediumKind</text>
+      <text class="attribute" x="1535" y="574.9">+ volumeSpec: Volume</text>
+      <rect class="outline" x="1525" y="499" width="157" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="PowerSystemResource" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/PowerSystemResource">
+      <rect class="box" x="1851" y="375" width="184" height="51" rx="3"/>
+      <rect class="header" x="1851" y="375" width="184" height="51" rx="3"/>
+      <text class="parent" x="2029" y="396" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1943" y="411.2" text-anchor="middle">PowerSystemResource</text>
+      <rect class="outline" x="1851" y="375" width="184" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="Procedure" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Procedure">
+      <rect class="box" x="1956" y="1035" width="179" height="101" rx="3"/>
+      <path class="header" d="M1956,1078 V1038 Q1956,1035 1959,1035 H2132 Q2135,1035 2135,1038 V1078 Z"/>
+      <text class="parent" x="2129" y="1052" text-anchor="end">Document</text>
+      <text class="name" x="2045.5" y="1067.2" text-anchor="middle">Procedure</text>
+      <line class="separator" x1="1956" y1="1078" x2="2135" y2="1078"/>
+      <text class="attribute" x="1966" y="1094.9">+ instruction: String</text>
+      <text class="attribute" x="1966" y="1110.9">+ kind: ProcedureKind</text>
+      <text class="attribute" x="1966" y="1126.9">+ sequenceNumber: String</text>
+      <rect class="outline" x="1956" y="1035" width="179" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="ReliabilityInfo" data-uml-href="/cim100/TC57CIM/IEC61968/InfIEC61968/InfAssets/ReliabilityInfo">
+      <rect class="box" x="1049" y="459" width="184" height="85" rx="3"/>
+      <path class="header" d="M1049,502 V462 Q1049,459 1052,459 H1230 Q1233,459 1233,462 V502 Z"/>
+      <text class="parent" x="1227" y="476" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1141" y="491.2" text-anchor="middle">ReliabilityInfo</text>
+      <line class="separator" x1="1049" y1="502" x2="1233" y2="502"/>
+      <text class="attribute" x="1059" y="518.9">+ mTTR: Hours</text>
+      <text class="attribute" x="1059" y="534.9">+ momFailureRate: PerCent</text>
+      <rect class="outline" x="1049" y="459" width="184" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="ScheduledEvent" data-uml-href="/cim100/TC57CIM/IEC61968/Common/ScheduledEvent">
+      <rect class="box" x="827" y="453" width="140" height="101" rx="3"/>
+      <path class="header" d="M827,496 V456 Q827,453 830,453 H964 Q967,453 967,456 V496 Z"/>
+      <text class="parent" x="961" y="470" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="897" y="485.2" text-anchor="middle">ScheduledEvent</text>
+      <line class="separator" x1="827" y1="496" x2="967" y2="496"/>
+      <text class="attribute" x="837" y="512.9">+ duration: Seconds</text>
+      <text class="attribute" x="837" y="528.9">+ status: Status</text>
+      <text class="attribute" x="837" y="544.9">+ type: String</text>
+      <rect class="outline" x="827" y="453" width="140" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="UserAttribute" data-uml-href="/cim100/TC57CIM/IEC61968/Common/UserAttribute">
+      <rect class="box" x="20" y="20" width="187" height="88" rx="3"/>
+      <path class="header" d="M20,50 V23 Q20,20 23,20 H204 Q207,20 207,23 V50 Z"/>
+      <text class="name" x="113.5" y="39.2" text-anchor="middle">UserAttribute</text>
+      <line class="separator" x1="20" y1="50" x2="207" y2="50"/>
+      <text class="attribute" x="30" y="66.9">+ name: String</text>
+      <text class="attribute" x="30" y="82.9">+ sequenceNumber: Integer</text>
+      <text class="attribute" x="30" y="98.9">+ value: StringQuantity</text>
+      <rect class="outline" x="20" y="20" width="187" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="WorkTask" data-uml-href="/cim100/TC57CIM/IEC61968/Work/WorkTask">
+      <rect class="box" x="313.3" y="318" width="253" height="245" rx="3"/>
+      <path class="header" d="M313.3,361 V321 Q313.3,318 316.3,318 H563.3 Q566.3,318 566.3,321 V361 Z"/>
+      <text class="parent" x="560.3" y="335" text-anchor="end">BaseWork</text>
+      <text class="name" x="439.8" y="350.2" text-anchor="middle">WorkTask</text>
+      <line class="separator" x1="313.3" y1="361" x2="566.3" y2="361"/>
+      <text class="attribute" x="323.3" y="377.9">+ completedDateTime: DateTime</text>
+      <text class="attribute" x="323.3" y="393.9">+ contractorCost: Money</text>
+      <text class="attribute" x="323.3" y="409.9">+ crewETA: DateTime</text>
+      <text class="attribute" x="323.3" y="425.9">+ estimatedCompletionTime: DateTime</text>
+      <text class="attribute" x="323.3" y="441.9">+ instruction: String</text>
+      <text class="attribute" x="323.3" y="457.9">+ laborCost: Money</text>
+      <text class="attribute" x="323.3" y="473.9">+ laborHours: Hours</text>
+      <text class="attribute" x="323.3" y="489.9">+ materiallCost: Money</text>
+      <text class="attribute" x="323.3" y="505.9">+ schedOverride: String</text>
+      <text class="attribute" x="323.3" y="521.9">+ startedDateTime: DateTime</text>
+      <text class="attribute" x="323.3" y="537.9">+ taskKind: WorkTaskKind</text>
+      <text class="attribute" x="323.3" y="553.9">+ toolCost: Money</text>
+      <rect class="outline" x="313.3" y="318" width="253" height="245" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="923.9" y="799" text-anchor="end">+assets 0..*</text>
+    <text class="label" x="175.3" y="628">+activityRecords 0..*</text>
+    <text class="label" x="1022.6" y="1160">+assets 0..*</text>
+    <text class="label" x="1022.6" y="1266">+assetContainer 0..1</text>
+    <text class="label" x="1088.6" y="799">+assets 0..*</text>
+    <text class="label" x="1259" y="260" text-anchor="end">+assetInfo 0..1</text>
+    <text class="label" x="995.1" y="714">+assets 0..*</text>
+    <text class="label" x="660" y="275">+assetPropertyCurves 0..*</text>
+    <text class="label" x="1238" y="1309" text-anchor="end">+configurationEvents 0..*</text>
+    <text class="label" x="1074.6" y="1181">+changedAsset 0..1</text>
+    <text class="label" x="1132.8" y="714">+asset 0..1</text>
+    <text class="label" x="1773" y="608">+erpInventory 0..1</text>
+    <text class="label" x="1010.4" y="798">+asset 0..1</text>
+    <text class="label" x="819" y="124">+erpItemMaster 0..1</text>
+    <text class="label" x="922.2" y="784" text-anchor="end">+assets 0..*</text>
+    <text class="label" x="305.3" y="275">+erpRecDeliveryItems 0..*</text>
+    <text class="label" x="1041" y="756">+asset 0..1</text>
+    <text class="label" x="1041" y="410">+financialInfo 0..1</text>
+    <text class="label" x="1119.2" y="784">+assets 0..*</text>
+    <text class="label" x="1507" y="230" text-anchor="end">+location 0..1</text>
+    <text class="label" x="2111.7" y="1342.7" text-anchor="end">+measurements 0..*</text>
+    <text class="label" x="1177.4" y="1013.7">+asset 0..1</text>
+    <text class="label" x="1134.5" y="762">+asset 0..*</text>
+    <text class="label" x="1608.5" y="598">+medium 0..*</text>
+    <text class="label" x="1086.9" y="735">+assets 0..*</text>
+    <text class="label" x="1374" y="578">+organisationRoles 0..*</text>
+    <text class="label" x="1163.4" y="735">+assets 0..*</text>
+    <text class="label" x="1892" y="439" text-anchor="end">+powerSystemResources 0..*</text>
+    <text class="label" x="1177" y="984.1">+assets 0..*</text>
+    <text class="label" x="1937.8" y="1086.7" text-anchor="end">+procedures 0..*</text>
+    <text class="label" x="1056.3" y="693">+assets 0..*</text>
+    <text class="label" x="1146" y="558">+reliabilityInfos 0..*</text>
+    <text class="label" x="952.8" y="762" text-anchor="end">+oldAsset 0..*</text>
+    <text class="label" x="487" y="598">+replacementWorkTasks 0..*</text>
+    <text class="label" x="937.5" y="799" text-anchor="end">+assets 0..*</text>
+    <text class="label" x="392.7" y="576" text-anchor="end">+workTasks 0..*</text>
+    <text class="label" x="1025.7" y="777">+assets 0..*</text>
+    <text class="label" x="902" y="568">+scheduledEvents 0..*</text>
+    <text class="label" x="1907.3" y="369" text-anchor="end">+powerSystemResources 0..*</text>
+    <text class="label" x="1302.7" y="282">+assetDatasheet 0..1</text>
+    <text class="label" x="1330.4" y="1266">+configurationEvents 0..*</text>
+    <text class="label" x="1617.4" y="231">+changedLocation 0..1</text>
+    <text class="label" x="1289.2" y="1287">+configurationEvent 0..*</text>
+    <text class="label" x="1948" y="461">+powerSystemResource 0..1</text>
+    <text class="label" x="2278.1" y="1298">+measurements 0..*</text>
+    <text class="label" x="1667.6" y="252">+locations 0..*</text>
+    <text class="label" x="1978.7" y="347">+powerSystemResources 0..*</text>
+    <text class="label" x="1567.2" y="252">+location 0..1</text>
+    <text class="label" x="2238.7" y="1256">+measurements 0..*</text>
+    <text class="label" x="1994" y="482">+powerSystemResource 0..1</text>
+    <text class="label" x="2189.3" y="1299" text-anchor="end">+measurements 0..*</text>
+    <text class="label" x="2080.3" y="1171">+procedures 0..*</text>
+  </g>
+</svg>

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="886" height="857" viewBox="0 0 886 857">
+  <title>part9MeterAssetReading</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="Reading" data-target="BaseReading" d="M668.4,439 L668.4,396 L509.2,396 L509.2,353" marker-end="url(#uml-generalisation)"/>
+    <path class="edge association" data-source="ReadingQuality" data-target="BaseReading" d="M458.4,439 L468.2,353"/>
+    <path class="edge association" data-source="MeterReading" data-target="Meter" d="M626.1,634 L626.1,570 L276.9,570 L276.9,506"/>
+    <path class="edge association" data-source="MeterWorkTask" data-target="Meter" d="M197.6,634 L214.7,506"/>
+    <path class="edge association" data-source="MeterWorkTask" data-target="Meter" d="M213.7,634 L230.8,506"/>
+    <path class="edge association" data-source="MeterReading" data-target="Reading" d="M701.4,634 L701.4,527"/>
+    <path class="edge association" data-source="Reading" data-target="ReadingType" d="M734.4,439 L734.4,353"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="BaseReading" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/BaseReading">
+      <rect class="box" x="371.9" y="236" width="206" height="117" rx="3"/>
+      <path class="header" d="M371.9,279 V239 Q371.9,236 374.9,236 H574.9 Q577.9,236 577.9,239 V279 Z"/>
+      <text class="parent" x="571.9" y="253" text-anchor="end">MeasurementValue</text>
+      <text class="name" x="474.9" y="268.2" text-anchor="middle">BaseReading</text>
+      <line class="separator" x1="371.9" y1="279" x2="577.9" y2="279"/>
+      <text class="attribute" x="381.9" y="295.9">+ reportedDateTime: DateTime</text>
+      <text class="attribute" x="381.9" y="311.9">+ source: String</text>
+      <text class="attribute" x="381.9" y="327.9">+ timePeriod: DateTimeInterval</text>
+      <text class="attribute" x="381.9" y="343.9">+ value: String</text>
+      <rect class="outline" x="371.9" y="236" width="206" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="Meter" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/Meter">
+      <rect class="box" x="131.4" y="421" width="194" height="85" rx="3"/>
+      <path class="header" d="M131.4,464 V424 Q131.4,421 134.4,421 H322.4 Q325.4,421 325.4,424 V464 Z"/>
+      <text class="parent" x="319.4" y="438" text-anchor="end">EndDevice</text>
+      <text class="name" x="228.4" y="453.2" text-anchor="middle">Meter</text>
+      <line class="separator" x1="131.4" y1="464" x2="325.4" y2="464"/>
+      <text class="attribute" x="141.4" y="480.9">+ connectionCategory: String</text>
+      <text class="attribute" x="141.4" y="496.9">+ formNumber: String</text>
+      <rect class="outline" x="131.4" y="421" width="194" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="MeterReading" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/MeterReading">
+      <rect class="box" x="550.7" y="634" width="226" height="85" rx="3"/>
+      <path class="header" d="M550.7,677 V637 Q550.7,634 553.7,634 H773.7 Q776.7,634 776.7,637 V677 Z"/>
+      <text class="parent" x="770.7" y="651" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="663.7" y="666.2" text-anchor="middle">MeterReading</text>
+      <line class="separator" x1="550.7" y1="677" x2="776.7" y2="677"/>
+      <text class="attribute" x="560.7" y="693.9">+ isCoincidentTrigger: Boolean</text>
+      <text class="attribute" x="560.7" y="709.9">+ valuesInterval: DateTimeInterval</text>
+      <rect class="outline" x="550.7" y="634" width="226" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="MeterWorkTask" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/MeterWorkTask">
+      <rect class="box" x="135.2" y="634" width="134" height="51" rx="3"/>
+      <rect class="header" x="135.2" y="634" width="134" height="51" rx="3"/>
+      <text class="parent" x="263.2" y="655" text-anchor="end">WorkTask</text>
+      <text class="name" x="202.2" y="670.2" text-anchor="middle">MeterWorkTask</text>
+      <rect class="outline" x="135.2" y="634" width="134" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="Reading" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/Reading">
+      <rect class="box" x="602.4" y="439" width="198" height="88" rx="3"/>
+      <path class="header" d="M602.4,469 V442 Q602.4,439 605.4,439 H797.4 Q800.4,439 800.4,442 V469 Z"/>
+      <text class="name" x="701.4" y="458.2" text-anchor="middle">Reading</text>
+      <line class="separator" x1="602.4" y1="469" x2="800.4" y2="469"/>
+      <text class="attribute" x="612.4" y="485.9">+ position: Integer</text>
+      <text class="attribute" x="612.4" y="501.9">+ reason: ReadingReasonKind</text>
+      <text class="attribute" x="612.4" y="517.9">+ valueMissing: Boolean</text>
+      <rect class="outline" x="602.4" y="439" width="198" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="ReadingQuality" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/ReadingQuality">
+      <rect class="box" x="371.9" y="439" width="163" height="88" rx="3"/>
+      <path class="header" d="M371.9,469 V442 Q371.9,439 374.9,439 H531.9 Q534.9,439 534.9,442 V469 Z"/>
+      <text class="name" x="453.4" y="458.2" text-anchor="middle">ReadingQuality</text>
+      <line class="separator" x1="371.9" y1="469" x2="534.9" y2="469"/>
+      <text class="attribute" x="381.9" y="485.9">+ comment: String</text>
+      <text class="attribute" x="381.9" y="501.9">+ source: String</text>
+      <text class="attribute" x="381.9" y="517.9">+ timeStamp: DateTime</text>
+      <rect class="outline" x="371.9" y="439" width="163" height="88" rx="3"/>
+    </g>
+    <g class="class" data-name="ReadingType" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/ReadingType">
+      <rect class="box" x="602.9" y="44" width="263" height="309" rx="3"/>
+      <path class="header" d="M602.9,87 V47 Q602.9,44 605.9,44 H862.9 Q865.9,44 865.9,47 V87 Z"/>
+      <text class="parent" x="859.9" y="61" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="734.4" y="76.2" text-anchor="middle">ReadingType</text>
+      <line class="separator" x1="602.9" y1="87" x2="865.9" y2="87"/>
+      <text class="attribute" x="612.9" y="103.9">+ accumulation: AccumulationKind</text>
+      <text class="attribute" x="612.9" y="119.9">+ aggregate: AggregateKind</text>
+      <text class="attribute" x="612.9" y="135.9">+ argument: RationalNumber</text>
+      <text class="attribute" x="612.9" y="151.9">+ commodity: CommodityKind</text>
+      <text class="attribute" x="612.9" y="167.9">+ consumptionTier: Integer</text>
+      <text class="attribute" x="612.9" y="183.9">+ cpp: Integer</text>
+      <text class="attribute" x="612.9" y="199.9">+ currency: Currency</text>
+      <text class="attribute" x="612.9" y="215.9">+ flowDirection: FlowDirectionKind</text>
+      <text class="attribute" x="612.9" y="231.9">+ interharmonic: ReadingInterharmonic</text>
+      <text class="attribute" x="612.9" y="247.9">+ macroPeriod: MacroPeriodKind</text>
+      <text class="attribute" x="612.9" y="263.9">+ measurementKind: MeasurementKind</text>
+      <text class="attribute" x="612.9" y="279.9">+ measuringPeriod: MeasuringPeriodKind</text>
+      <text class="attribute" x="612.9" y="295.9">+ multiplier: UnitMultiplier</text>
+      <text class="attribute" x="612.9" y="311.9">+ phases: PhaseCode</text>
+      <text class="attribute" x="612.9" y="327.9">+ tou: Integer</text>
+      <text class="attribute" x="612.9" y="343.9">+ unit: UnitSymbol</text>
+      <rect class="outline" x="602.9" y="44" width="263" height="309" rx="3"/>
+    </g>
+    <g class="class" data-name="ServiceLocation" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/ServiceLocation">
+      <rect class="box" x="93.4" y="176" width="186" height="101" rx="3"/>
+      <path class="header" d="M93.4,219 V179 Q93.4,176 96.4,176 H276.4 Q279.4,176 279.4,179 V219 Z"/>
+      <text class="parent" x="273.4" y="193" text-anchor="end">WorkLocation</text>
+      <text class="name" x="186.4" y="208.2" text-anchor="middle">ServiceLocation</text>
+      <line class="separator" x1="93.4" y1="219" x2="279.4" y2="219"/>
+      <text class="attribute" x="103.4" y="235.9">+ accessMethod: String</text>
+      <text class="attribute" x="103.4" y="251.9">+ needsInspection: Boolean</text>
+      <text class="attribute" x="103.4" y="267.9">+ siteAccessProblem: String</text>
+      <rect class="outline" x="93.4" y="176" width="186" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="Status" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Status">
+      <rect class="box" x="93.4" y="297" width="154" height="104" rx="3"/>
+      <path class="header" d="M93.4,327 V300 Q93.4,297 96.4,297 H244.4 Q247.4,297 247.4,300 V327 Z"/>
+      <text class="name" x="170.4" y="316.2" text-anchor="middle">Status</text>
+      <line class="separator" x1="93.4" y1="327" x2="247.4" y2="327"/>
+      <text class="attribute" x="103.4" y="343.9">+ dateTime: DateTime</text>
+      <text class="attribute" x="103.4" y="359.9">+ reason: String</text>
+      <text class="attribute" x="103.4" y="375.9">+ remark: String</text>
+      <text class="attribute" x="103.4" y="391.9">+ value: String</text>
+      <rect class="outline" x="93.4" y="297" width="154" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="StreetAddress" data-uml-href="/cim100/TC57CIM/IEC61968/Common/StreetAddress">
+      <rect class="box" x="93.4" y="20" width="180" height="136" rx="3"/>
+      <path class="header" d="M93.4,50 V23 Q93.4,20 96.4,20 H270.4 Q273.4,20 273.4,23 V50 Z"/>
+      <text class="name" x="183.4" y="39.2" text-anchor="middle">StreetAddress</text>
+      <line class="separator" x1="93.4" y1="50" x2="273.4" y2="50"/>
+      <text class="attribute" x="103.4" y="66.9">+ language: String</text>
+      <text class="attribute" x="103.4" y="82.9">+ poBox: String</text>
+      <text class="attribute" x="103.4" y="98.9">+ postalCode: String</text>
+      <text class="attribute" x="103.4" y="114.9">+ status: Status</text>
+      <text class="attribute" x="103.4" y="130.9">+ streetDetail: StreetDetail</text>
+      <text class="attribute" x="103.4" y="146.9">+ townDetail: TownDetail</text>
+      <rect class="outline" x="93.4" y="20" width="180" height="136" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="455.8" y="432.7" text-anchor="end">+readingQualities 0..*</text>
+    <text class="label" x="463.2" y="367.5" text-anchor="end">+reading 0..1</text>
+    <text class="label" x="621.1" y="628" text-anchor="end">+meterReadings 0..*</text>
+    <text class="label" x="281.9" y="520">+meter 0..1</text>
+    <text class="label" x="195" y="627.6" text-anchor="end">+meterReplacementWorkTasks 0..*</text>
+    <text class="label" x="209.3" y="520.4" text-anchor="end">+oldMeter 0..1</text>
+    <text class="label" x="219.1" y="626.6">+meterServiceWorkTask 0..*</text>
+    <text class="label" x="203.7" y="539.7" text-anchor="end">+meter 0..1</text>
+    <text class="label" x="706.4" y="606">+meterReadings 0..*</text>
+    <text class="label" x="706.4" y="541">+readings 0..*</text>
+    <text class="label" x="739.4" y="432">+readings 0..*</text>
+    <text class="label" x="739.4" y="367">+readingType 1</text>
+  </g>
+</svg>

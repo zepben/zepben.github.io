@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="1928" height="1305" viewBox="0 0 1928 1305">
+  <title>DCIMPhaseModel</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="ACLineSegment" data-target="Conductor" d="M1696,623 L1696,583" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ConductingEquipment" data-target="Equipment" d="M1753.2,294 L1753.2,254" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Conductor" data-target="ConductingEquipment" d="M1696,527 L1696,375 L1723.3,375 L1723.3,332" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="Cut" data-target="Switch" d="M1541,1229 L1541,553" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="EnergyConsumerPhase" data-target="PowerSystemResource" d="M529.5,433 L529.5,124 L1358.3,124 L1753.2,124 L1753.2,71" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="EnergySourcePhase" data-target="PowerSystemResource" d="M1276.7,816 L1276.7,124"/>
+    <path class="edge generalisation" data-source="Equipment" data-target="PowerSystemResource" d="M1753.2,150 L1753.2,124"/>
+    <path class="edge generalisation" data-source="ProtectedSwitch" data-target="Switch" d="M1131,991 L1131,898 L1541,898"/>
+    <path class="edge generalisation" data-source="ShuntCompensator" data-target="RegulatingCondEq" d="M927,734 L927,694" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="ShuntCompensatorPhase" data-target="PowerSystemResource" d="M762.5,1020 L762.5,390 L1276.7,390"/>
+    <path class="edge generalisation" data-source="Switch" data-target="ConductingEquipment" d="M1509.7,401 L1509.7,375 L1696,375"/>
+    <path class="edge generalisation" data-source="SwitchPhase" data-target="PowerSystemResource" d="M1358.3,639 L1358.3,124"/>
+    <path class="edge association" data-source="Cut" data-target="ACLineSegment" d="M1581.9,1229 L1675.6,807"/>
+    <path class="edge association" data-source="Terminal" data-target="ConductingEquipment" d="M1783,418 L1783,332"/>
+    <path class="edge association" data-source="EnergyConsumerPhase" data-target="EnergyConsumer" d="M591.5,433 L591.5,390 L694,390 L694,347"/>
+    <path class="edge association" data-source="EnergySourcePhase" data-target="EnergySource" d="M1239.5,816 L1198.1,677"/>
+    <path class="edge association" data-source="Measurement" data-target="PowerSystemResource" d="M401.5,157 L401.5,114 L1691.8,114 L1691.8,71"/>
+    <path class="edge association" data-source="ShuntCompensatorPhase" data-target="ShuntCompensator" d="M824.6,1020 L872,934"/>
+    <path class="edge association" data-source="SwitchPhase" data-target="Switch" d="M1424.3,639 L1469.6,553"/>
+    <path class="edge generalisation" data-source="Breaker" data-target="ProtectedSwitch" d="M1143,1115 L1131,1115 L1131,1087 L1131,1047" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="LoadBreakSwitch" data-target="ProtectedSwitch" d="M1143,1174 L1131,1174 L1131,1115"/>
+    <path class="edge generalisation" data-source="Recloser" data-target="ProtectedSwitch" d="M1143,1224 L1131,1224 L1131,1174"/>
+    <path class="edge generalisation" data-source="Disconnector" data-target="Switch" d="M1362,953 L1350,953 L1350,934 L1350,908 L1541,908"/>
+    <path class="edge generalisation" data-source="Fuse" data-target="Switch" d="M1362,1003 L1350,1003 L1350,953"/>
+    <path class="edge generalisation" data-source="GroundDisconnector" data-target="Switch" d="M1362,1053 L1350,1053 L1350,1003"/>
+    <path class="edge generalisation" data-source="Jumper" data-target="Switch" d="M1362,1103 L1350,1103 L1350,1053"/>
+    <path class="edge generalisation" data-source="Sectionaliser" data-target="Switch" d="M1362,1153 L1350,1153 L1350,1103"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="ACLineSegment" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/ACLineSegment">
+      <rect class="box" x="1554" y="623" width="284" height="184" rx="3"/>
+      <path class="header" d="M1554,653 V626 Q1554,623 1557,623 H1835 Q1838,623 1838,626 V653 Z"/>
+      <text class="name" x="1696" y="642.2" text-anchor="middle">ACLineSegment</text>
+      <line class="separator" x1="1554" y1="653" x2="1838" y2="653"/>
+      <text class="attribute" x="1564" y="669.9">+ b0ch: Susceptance</text>
+      <text class="attribute" x="1564" y="685.9">+ bch: Susceptance</text>
+      <text class="attribute" x="1564" y="701.9">+ g0ch: Conductance</text>
+      <text class="attribute" x="1564" y="717.9">+ gch: Conductance</text>
+      <text class="attribute" x="1564" y="733.9">+ r: Resistance</text>
+      <text class="attribute" x="1564" y="749.9">+ r0: Resistance</text>
+      <text class="attribute" x="1564" y="765.9">+ shortCircuitEndTemperature: Temperature</text>
+      <text class="attribute" x="1564" y="781.9">+ x: Reactance</text>
+      <text class="attribute" x="1564" y="797.9">+ x0: Reactance</text>
+      <rect class="outline" x="1554" y="623" width="284" height="184" rx="3"/>
+    </g>
+    <g class="class" data-name="Breaker" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Breaker">
+      <rect class="box" x="1143" y="1087" width="170" height="56" rx="3"/>
+      <path class="header" d="M1143,1117 V1090 Q1143,1087 1146,1087 H1310 Q1313,1087 1313,1090 V1117 Z"/>
+      <text class="name" x="1228" y="1106.2" text-anchor="middle">Breaker</text>
+      <line class="separator" x1="1143" y1="1117" x2="1313" y2="1117"/>
+      <text class="attribute" x="1153" y="1133.9">+ inTransitTime: Seconds</text>
+      <rect class="outline" x="1143" y="1087" width="170" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="ConductingEquipment" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/ConductingEquipment">
+      <rect class="box" x="1663.7" y="294" width="179" height="38" rx="3"/>
+      <rect class="header" x="1663.7" y="294" width="179" height="38" rx="3"/>
+      <text class="name" x="1753.2" y="317.2" text-anchor="middle">ConductingEquipment</text>
+      <rect class="outline" x="1663.7" y="294" width="179" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Conductor" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Conductor">
+      <rect class="box" x="1636.5" y="527" width="119" height="56" rx="3"/>
+      <path class="header" d="M1636.5,557 V530 Q1636.5,527 1639.5,527 H1752.5 Q1755.5,527 1755.5,530 V557 Z"/>
+      <text class="name" x="1696" y="546.2" text-anchor="middle">Conductor</text>
+      <line class="separator" x1="1636.5" y1="557" x2="1755.5" y2="557"/>
+      <text class="attribute" x="1646.5" y="573.9">+ length: Length</text>
+      <rect class="outline" x="1636.5" y="527" width="119" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="Cut" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Cut">
+      <rect class="box" x="1471.7" y="1229" width="208" height="56" rx="3"/>
+      <path class="header" d="M1471.7,1259 V1232 Q1471.7,1229 1474.7,1229 H1676.7 Q1679.7,1229 1679.7,1232 V1259 Z"/>
+      <text class="name" x="1575.7" y="1248.2" text-anchor="middle">Cut</text>
+      <line class="separator" x1="1471.7" y1="1259" x2="1679.7" y2="1259"/>
+      <text class="attribute" x="1481.7" y="1275.9">+ lengthFromTerminal1: Length</text>
+      <rect class="outline" x="1471.7" y="1229" width="208" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="Disconnector" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Disconnector">
+      <rect class="box" x="1362" y="934" width="115" height="38" rx="3"/>
+      <rect class="header" x="1362" y="934" width="115" height="38" rx="3"/>
+      <text class="name" x="1419.5" y="957.2" text-anchor="middle">Disconnector</text>
+      <rect class="outline" x="1362" y="934" width="115" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyConsumer" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/EnergyConsumer">
+      <rect class="box" x="542.5" y="150" width="303" height="197" rx="3"/>
+      <path class="header" d="M542.5,193 V153 Q542.5,150 545.5,150 H842.5 Q845.5,150 845.5,153 V193 Z"/>
+      <text class="parent" x="839.5" y="167" text-anchor="end">EnergyConnection</text>
+      <text class="name" x="694" y="182.2" text-anchor="middle">EnergyConsumer</text>
+      <line class="separator" x1="542.5" y1="193" x2="845.5" y2="193"/>
+      <text class="attribute" x="552.5" y="209.9">+ customerCount: Integer</text>
+      <text class="attribute" x="552.5" y="225.9">+ grounded: Boolean</text>
+      <text class="attribute" x="552.5" y="241.9">+ p: ActivePower</text>
+      <text class="attribute" x="552.5" y="257.9">+ pfixed: ActivePower</text>
+      <text class="attribute" x="552.5" y="273.9">+ pfixedPct: PerCent</text>
+      <text class="attribute" x="552.5" y="289.9">+ phaseConnection: PhaseShuntConnectionKind</text>
+      <text class="attribute" x="552.5" y="305.9">+ q: ReactivePower</text>
+      <text class="attribute" x="552.5" y="321.9">+ qfixed: ReactivePower</text>
+      <text class="attribute" x="552.5" y="337.9">+ qfixedPct: PerCent</text>
+      <rect class="outline" x="542.5" y="150" width="303" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergyConsumerPhase" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/EnergyConsumerPhase">
+      <rect class="box" x="467.5" y="433" width="186" height="152" rx="3"/>
+      <path class="header" d="M467.5,463 V436 Q467.5,433 470.5,433 H650.5 Q653.5,433 653.5,436 V463 Z"/>
+      <text class="name" x="560.5" y="452.2" text-anchor="middle">EnergyConsumerPhase</text>
+      <line class="separator" x1="467.5" y1="463" x2="653.5" y2="463"/>
+      <text class="attribute" x="477.5" y="479.9">+ p: ActivePower</text>
+      <text class="attribute" x="477.5" y="495.9">+ pfixed: ActivePower</text>
+      <text class="attribute" x="477.5" y="511.9">+ pfixedPct: PerCent</text>
+      <text class="attribute" x="477.5" y="527.9">+ phase: SinglePhaseKind</text>
+      <text class="attribute" x="477.5" y="543.9">+ q: ReactivePower</text>
+      <text class="attribute" x="477.5" y="559.9">+ qfixed: ReactivePower</text>
+      <text class="attribute" x="477.5" y="575.9">+ qfixedPct: PerCent</text>
+      <rect class="outline" x="467.5" y="433" width="186" height="152" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergySource" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/EnergySource">
+      <rect class="box" x="1053.7" y="416" width="211" height="261" rx="3"/>
+      <path class="header" d="M1053.7,459 V419 Q1053.7,416 1056.7,416 H1261.7 Q1264.7,416 1264.7,419 V459 Z"/>
+      <text class="parent" x="1258.7" y="433" text-anchor="end">EnergyConnection</text>
+      <text class="name" x="1159.2" y="448.2" text-anchor="middle">EnergySource</text>
+      <line class="separator" x1="1053.7" y1="459" x2="1264.7" y2="459"/>
+      <text class="attribute" x="1063.7" y="475.9">+ activePower: ActivePower</text>
+      <text class="attribute" x="1063.7" y="491.9">+ nominalVoltage: Voltage</text>
+      <text class="attribute" x="1063.7" y="507.9">+ pMax: ActivePower</text>
+      <text class="attribute" x="1063.7" y="523.9">+ pMin: ActivePower</text>
+      <text class="attribute" x="1063.7" y="539.9">+ r: Resistance</text>
+      <text class="attribute" x="1063.7" y="555.9">+ r0: Resistance</text>
+      <text class="attribute" x="1063.7" y="571.9">+ reactivePower: ReactivePower</text>
+      <text class="attribute" x="1063.7" y="587.9">+ rn: Resistance</text>
+      <text class="attribute" x="1063.7" y="603.9">+ voltageAngle: AngleRadians</text>
+      <text class="attribute" x="1063.7" y="619.9">+ voltageMagnitude: Voltage</text>
+      <text class="attribute" x="1063.7" y="635.9">+ x: Reactance</text>
+      <text class="attribute" x="1063.7" y="651.9">+ x0: Reactance</text>
+      <text class="attribute" x="1063.7" y="667.9">+ xn: Reactance</text>
+      <rect class="outline" x="1053.7" y="416" width="211" height="261" rx="3"/>
+    </g>
+    <g class="class" data-name="EnergySourcePhase" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/EnergySourcePhase">
+      <rect class="box" x="1161.3" y="816" width="173" height="56" rx="3"/>
+      <path class="header" d="M1161.3,846 V819 Q1161.3,816 1164.3,816 H1331.3 Q1334.3,816 1334.3,819 V846 Z"/>
+      <text class="name" x="1247.8" y="835.2" text-anchor="middle">EnergySourcePhase</text>
+      <line class="separator" x1="1161.3" y1="846" x2="1334.3" y2="846"/>
+      <text class="attribute" x="1171.3" y="862.9">+ phase: SinglePhaseKind</text>
+      <rect class="outline" x="1161.3" y="816" width="173" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="Equipment" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Equipment">
+      <rect class="box" x="1637.7" y="150" width="231" height="104" rx="3"/>
+      <path class="header" d="M1637.7,180 V153 Q1637.7,150 1640.7,150 H1865.7 Q1868.7,150 1868.7,153 V180 Z"/>
+      <text class="name" x="1753.2" y="169.2" text-anchor="middle">Equipment</text>
+      <line class="separator" x1="1637.7" y1="180" x2="1868.7" y2="180"/>
+      <text class="attribute" x="1647.7" y="196.9">+ aggregate: Boolean</text>
+      <text class="attribute" x="1647.7" y="212.9">+ inService: Boolean</text>
+      <text class="attribute" x="1647.7" y="228.9">+ networkAnalysisEnabled: Boolean</text>
+      <text class="attribute" x="1647.7" y="244.9">+ normallyInService: Boolean</text>
+      <rect class="outline" x="1637.7" y="150" width="231" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="Fuse" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Fuse">
+      <rect class="box" x="1362" y="984" width="100" height="38" rx="3"/>
+      <rect class="header" x="1362" y="984" width="100" height="38" rx="3"/>
+      <text class="name" x="1412" y="1007.2" text-anchor="middle">Fuse</text>
+      <rect class="outline" x="1362" y="984" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="GroundDisconnector" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/GroundDisconnector">
+      <rect class="box" x="1362" y="1034" width="167" height="38" rx="3"/>
+      <rect class="header" x="1362" y="1034" width="167" height="38" rx="3"/>
+      <text class="name" x="1445.5" y="1057.2" text-anchor="middle">GroundDisconnector</text>
+      <rect class="outline" x="1362" y="1034" width="167" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Jumper" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Jumper">
+      <rect class="box" x="1362" y="1084" width="100" height="38" rx="3"/>
+      <rect class="header" x="1362" y="1084" width="100" height="38" rx="3"/>
+      <text class="name" x="1412" y="1107.2" text-anchor="middle">Jumper</text>
+      <rect class="outline" x="1362" y="1084" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="LoadBreakSwitch" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/LoadBreakSwitch">
+      <rect class="box" x="1143" y="1155" width="145" height="38" rx="3"/>
+      <rect class="header" x="1143" y="1155" width="145" height="38" rx="3"/>
+      <text class="name" x="1215.5" y="1178.2" text-anchor="middle">LoadBreakSwitch</text>
+      <rect class="outline" x="1143" y="1155" width="145" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="Measurement" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Meas/Measurement">
+      <rect class="box" x="303" y="157" width="197" height="117" rx="3"/>
+      <path class="header" d="M303,200 V160 Q303,157 306,157 H497 Q500,157 500,160 V200 Z"/>
+      <text class="parent" x="494" y="174" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="401.5" y="189.2" text-anchor="middle">Measurement</text>
+      <line class="separator" x1="303" y1="200" x2="500" y2="200"/>
+      <text class="attribute" x="313" y="216.9">+ measurementType: String</text>
+      <text class="attribute" x="313" y="232.9">+ phases: PhaseCode</text>
+      <text class="attribute" x="313" y="248.9">+ unitMultiplier: UnitMultiplier</text>
+      <text class="attribute" x="313" y="264.9">+ unitSymbol: UnitSymbol</text>
+      <rect class="outline" x="303" y="157" width="197" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="PhaseCode" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/PhaseCode">
+      <rect class="box" x="181" y="20" width="102" height="469" rx="3"/>
+      <path class="header" d="M181,63 V23 Q181,20 184,20 H280 Q283,20 283,23 V63 Z"/>
+      <text class="stereotype" x="232" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="232" y="52.2" text-anchor="middle">PhaseCode</text>
+      <line class="separator" x1="181" y1="63" x2="283" y2="63"/>
+      <text class="attribute" x="191" y="79.9">A</text>
+      <text class="attribute" x="191" y="95.9">AB</text>
+      <text class="attribute" x="191" y="111.9">ABC</text>
+      <text class="attribute" x="191" y="127.9">ABCN</text>
+      <text class="attribute" x="191" y="143.9">ABN</text>
+      <text class="attribute" x="191" y="159.9">AC</text>
+      <text class="attribute" x="191" y="175.9">ACN</text>
+      <text class="attribute" x="191" y="191.9">AN</text>
+      <text class="attribute" x="191" y="207.9">B</text>
+      <text class="attribute" x="191" y="223.9">BC</text>
+      <text class="attribute" x="191" y="239.9">BCN</text>
+      <text class="attribute" x="191" y="255.9">BN</text>
+      <text class="attribute" x="191" y="271.9">C</text>
+      <text class="attribute" x="191" y="287.9">CN</text>
+      <text class="attribute" x="191" y="303.9">N</text>
+      <text class="attribute" x="191" y="319.9">X</text>
+      <text class="attribute" x="191" y="335.9">XN</text>
+      <text class="attribute" x="191" y="351.9">XY</text>
+      <text class="attribute" x="191" y="367.9">XYN</text>
+      <text class="attribute" x="191" y="383.9">none</text>
+      <text class="attribute" x="191" y="399.9">s1</text>
+      <text class="attribute" x="191" y="415.9">s12</text>
+      <text class="attribute" x="191" y="431.9">s12N</text>
+      <text class="attribute" x="191" y="447.9">s1N</text>
+      <text class="attribute" x="191" y="463.9">s2</text>
+      <text class="attribute" x="191" y="479.9">s2N</text>
+      <rect class="outline" x="181" y="20" width="102" height="469" rx="3"/>
+    </g>
+    <g class="class" data-name="PowerSystemResource" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/PowerSystemResource">
+      <rect class="box" x="1630.5" y="20" width="184" height="51" rx="3"/>
+      <rect class="header" x="1630.5" y="20" width="184" height="51" rx="3"/>
+      <text class="parent" x="1808.5" y="41" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1722.5" y="56.2" text-anchor="middle">PowerSystemResource</text>
+      <rect class="outline" x="1630.5" y="20" width="184" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="ProtectedSwitch" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/ProtectedSwitch">
+      <rect class="box" x="1023.5" y="991" width="215" height="56" rx="3"/>
+      <path class="header" d="M1023.5,1021 V994 Q1023.5,991 1026.5,991 H1235.5 Q1238.5,991 1238.5,994 V1021 Z"/>
+      <text class="name" x="1131" y="1010.2" text-anchor="middle">ProtectedSwitch</text>
+      <line class="separator" x1="1023.5" y1="1021" x2="1238.5" y2="1021"/>
+      <text class="attribute" x="1033.5" y="1037.9">+ breakingCapacity: CurrentFlow</text>
+      <rect class="outline" x="1023.5" y="991" width="215" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="Recloser" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Recloser">
+      <rect class="box" x="1143" y="1205" width="100" height="38" rx="3"/>
+      <rect class="header" x="1143" y="1205" width="100" height="38" rx="3"/>
+      <text class="name" x="1193" y="1228.2" text-anchor="middle">Recloser</text>
+      <rect class="outline" x="1143" y="1205" width="100" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="RegulatingCondEq" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/RegulatingCondEq">
+      <rect class="box" x="838.5" y="625" width="177" height="69" rx="3"/>
+      <path class="header" d="M838.5,668 V628 Q838.5,625 841.5,625 H1012.5 Q1015.5,625 1015.5,628 V668 Z"/>
+      <text class="parent" x="1009.5" y="642" text-anchor="end">EnergyConnection</text>
+      <text class="name" x="927" y="657.2" text-anchor="middle">RegulatingCondEq</text>
+      <line class="separator" x1="838.5" y1="668" x2="1015.5" y2="668"/>
+      <text class="attribute" x="848.5" y="684.9">+ controlEnabled: Boolean</text>
+      <rect class="outline" x="838.5" y="625" width="177" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="Sectionaliser" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Sectionaliser">
+      <rect class="box" x="1362" y="1134" width="114" height="38" rx="3"/>
+      <rect class="header" x="1362" y="1134" width="114" height="38" rx="3"/>
+      <text class="name" x="1419" y="1157.2" text-anchor="middle">Sectionaliser</text>
+      <rect class="outline" x="1362" y="1134" width="114" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="ShuntCompensator" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/ShuntCompensator">
+      <rect class="box" x="775.5" y="734" width="303" height="200" rx="3"/>
+      <path class="header" d="M775.5,764 V737 Q775.5,734 778.5,734 H1075.5 Q1078.5,734 1078.5,737 V764 Z"/>
+      <text class="name" x="927" y="753.2" text-anchor="middle">ShuntCompensator</text>
+      <line class="separator" x1="775.5" y1="764" x2="1078.5" y2="764"/>
+      <text class="attribute" x="785.5" y="780.9">+ aVRDelay: Seconds</text>
+      <text class="attribute" x="785.5" y="796.9">+ grounded: Boolean</text>
+      <text class="attribute" x="785.5" y="812.9">+ maximumSections: Integer</text>
+      <text class="attribute" x="785.5" y="828.9">+ nomU: Voltage</text>
+      <text class="attribute" x="785.5" y="844.9">+ normalSections: Integer</text>
+      <text class="attribute" x="785.5" y="860.9">+ phaseConnection: PhaseShuntConnectionKind</text>
+      <text class="attribute" x="785.5" y="876.9">+ sections: Float</text>
+      <text class="attribute" x="785.5" y="892.9">+ switchOnCount: Integer</text>
+      <text class="attribute" x="785.5" y="908.9">+ switchOnDate: DateTime</text>
+      <text class="attribute" x="785.5" y="924.9">+ voltageSensitivity: VoltagePerReactivePower</text>
+      <rect class="outline" x="775.5" y="734" width="303" height="200" rx="3"/>
+    </g>
+    <g class="class" data-name="ShuntCompensatorPhase" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/ShuntCompensatorPhase">
+      <rect class="box" x="695.5" y="1020" width="201" height="104" rx="3"/>
+      <path class="header" d="M695.5,1050 V1023 Q695.5,1020 698.5,1020 H893.5 Q896.5,1020 896.5,1023 V1050 Z"/>
+      <text class="name" x="796" y="1039.2" text-anchor="middle">ShuntCompensatorPhase</text>
+      <line class="separator" x1="695.5" y1="1050" x2="896.5" y2="1050"/>
+      <text class="attribute" x="705.5" y="1066.9">+ maximumSections: Integer</text>
+      <text class="attribute" x="705.5" y="1082.9">+ normalSections: Integer</text>
+      <text class="attribute" x="705.5" y="1098.9">+ phase: SinglePhaseKind</text>
+      <text class="attribute" x="705.5" y="1114.9">+ sections: Float</text>
+      <rect class="outline" x="695.5" y="1020" width="201" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="SinglePhaseKind" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/SinglePhaseKind">
+      <rect class="box" x="20" y="20" width="141" height="149" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H158 Q161,20 161,23 V63 Z"/>
+      <text class="stereotype" x="90.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="90.5" y="52.2" text-anchor="middle">SinglePhaseKind</text>
+      <line class="separator" x1="20" y1="63" x2="161" y2="63"/>
+      <text class="attribute" x="30" y="79.9">A</text>
+      <text class="attribute" x="30" y="95.9">B</text>
+      <text class="attribute" x="30" y="111.9">C</text>
+      <text class="attribute" x="30" y="127.9">N</text>
+      <text class="attribute" x="30" y="143.9">s1</text>
+      <text class="attribute" x="30" y="159.9">s2</text>
+      <rect class="outline" x="20" y="20" width="141" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="Switch" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/Switch">
+      <rect class="box" x="1415.7" y="401" width="188" height="152" rx="3"/>
+      <path class="header" d="M1415.7,431 V404 Q1415.7,401 1418.7,401 H1600.7 Q1603.7,401 1603.7,404 V431 Z"/>
+      <text class="name" x="1509.7" y="420.2" text-anchor="middle">Switch</text>
+      <line class="separator" x1="1415.7" y1="431" x2="1603.7" y2="431"/>
+      <text class="attribute" x="1425.7" y="447.9">+ locked: Boolean</text>
+      <text class="attribute" x="1425.7" y="463.9">+ normalOpen: Boolean</text>
+      <text class="attribute" x="1425.7" y="479.9">+ open: Boolean</text>
+      <text class="attribute" x="1425.7" y="495.9">+ ratedCurrent: CurrentFlow</text>
+      <text class="attribute" x="1425.7" y="511.9">+ retained: Boolean</text>
+      <text class="attribute" x="1425.7" y="527.9">+ switchOnCount: Integer</text>
+      <text class="attribute" x="1425.7" y="543.9">+ switchOnDate: DateTime</text>
+      <rect class="outline" x="1415.7" y="401" width="188" height="152" rx="3"/>
+    </g>
+    <g class="class" data-name="SwitchPhase" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/SwitchPhase">
+      <rect class="box" x="1289.7" y="639" width="206" height="120" rx="3"/>
+      <path class="header" d="M1289.7,669 V642 Q1289.7,639 1292.7,639 H1492.7 Q1495.7,639 1495.7,642 V669 Z"/>
+      <text class="name" x="1392.7" y="658.2" text-anchor="middle">SwitchPhase</text>
+      <line class="separator" x1="1289.7" y1="669" x2="1495.7" y2="669"/>
+      <text class="attribute" x="1299.7" y="685.9">+ closed: Boolean</text>
+      <text class="attribute" x="1299.7" y="701.9">+ normalOpen: Boolean</text>
+      <text class="attribute" x="1299.7" y="717.9">+ phaseSide1: SinglePhaseKind</text>
+      <text class="attribute" x="1299.7" y="733.9">+ phaseSide2: SinglePhaseKind</text>
+      <text class="attribute" x="1299.7" y="749.9">+ ratedCurrent: CurrentFlow</text>
+      <rect class="outline" x="1289.7" y="639" width="206" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="Terminal" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/Terminal">
+      <rect class="box" x="1709" y="418" width="148" height="69" rx="3"/>
+      <path class="header" d="M1709,461 V421 Q1709,418 1712,418 H1854 Q1857,418 1857,421 V461 Z"/>
+      <text class="parent" x="1851" y="435" text-anchor="end">ACDCTerminal</text>
+      <text class="name" x="1783" y="450.2" text-anchor="middle">Terminal</text>
+      <line class="separator" x1="1709" y1="461" x2="1857" y2="461"/>
+      <text class="attribute" x="1719" y="477.9">+ phases: PhaseCode</text>
+      <rect class="outline" x="1709" y="418" width="148" height="69" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="1588.7" y="1222.1">+cut 0..*</text>
+    <text class="label" x="1677.9" y="820.6">+acLineSegment 1</text>
+    <text class="label" x="1788" y="411">+terminals 0..*</text>
+    <text class="label" x="1788" y="346">+conductingEquipment 1</text>
+    <text class="label" x="596.5" y="426">+energyConsumerPhase 0..*</text>
+    <text class="label" x="699" y="361">+energyConsumer 1</text>
+    <text class="label" x="1231.5" y="809.6" text-anchor="end">+energySourcePhase 0..*</text>
+    <text class="label" x="1196" y="690.7" text-anchor="end">+energySource 1</text>
+    <text class="label" x="406.5" y="150">+measurements 0..*</text>
+    <text class="label" x="1686.8" y="84" text-anchor="end">+powerSystemResource 0..1</text>
+    <text class="label" x="835.9" y="1015.7">+shuntCompensatorPhase 0..*</text>
+    <text class="label" x="873.1" y="948.1">+shuntCompensator 1</text>
+    <text class="label" x="1435.3" y="634.5">+switchPhase 0..*</text>
+    <text class="label" x="1470.9" y="567.1">+switch 1</text>
+  </g>
+</svg>

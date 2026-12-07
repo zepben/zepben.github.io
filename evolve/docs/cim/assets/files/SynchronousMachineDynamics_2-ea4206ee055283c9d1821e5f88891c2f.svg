@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="890" height="1425" viewBox="0 0 890 1425">
+  <title>SynchronousMachineDynamics</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="DynamicsFunctionBlock" data-target="IdentifiedObject" d="M155.5,594 L155.5,554" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="RotatingMachine" data-target="RegulatingCondEq" d="M458,129 L458,89" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="RotatingMachineDynamics" data-target="DynamicsFunctionBlock" d="M155.5,690 L155.5,650" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="SynchronousMachine" data-target="RotatingMachine" d="M458,289 L458,249" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="SynchronousMachineDetailed" data-target="SynchronousMachineDynamics" d="M195.8,985 L195.8,933" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="SynchronousMachineDynamics" data-target="RotatingMachineDynamics" d="M155.5,895 L155.5,826" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="SynchronousMachineEquivalentCircuit" data-target="SynchronousMachineDetailed" d="M542.3,1141 L542.3,1115 L195.8,1115 L195.8,1089" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="SynchronousMachineSimplified" data-target="SynchronousMachineDynamics" d="M746.8,985 L746.8,959 L195.8,959"/>
+    <path class="edge generalisation" data-source="SynchronousMachineTimeConstantReactance" data-target="SynchronousMachineDetailed" d="M195.8,1141 L195.8,1115"/>
+    <path class="edge generalisation" data-source="SynchronousMachineUserDefined" data-target="SynchronousMachineDynamics" d="M468.3,985 L468.3,959"/>
+    <path class="edge association" data-source="SynchronousMachineDynamics" data-target="SynchronousMachine" d="M236.2,895 L236.2,852 L458,852 L458,809"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="DynamicsFunctionBlock" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/DynamicsFunctionBlock">
+      <rect class="box" x="60" y="594" width="191" height="56" rx="3"/>
+      <path class="header" d="M60,624 V597 Q60,594 63,594 H248 Q251,594 251,597 V624 Z"/>
+      <text class="name" x="155.5" y="613.2" text-anchor="middle">DynamicsFunctionBlock</text>
+      <line class="separator" x1="60" y1="624" x2="251" y2="624"/>
+      <text class="attribute" x="70" y="640.9">+ enabled: Boolean</text>
+      <rect class="outline" x="60" y="594" width="191" height="56" rx="3"/>
+    </g>
+    <g class="class" data-name="IdentifiedObject" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Core/IdentifiedObject">
+      <rect class="box" x="85" y="450" width="141" height="104" rx="3"/>
+      <path class="header" d="M85,480 V453 Q85,450 88,450 H223 Q226,450 226,453 V480 Z"/>
+      <text class="name" x="155.5" y="469.2" text-anchor="middle">IdentifiedObject</text>
+      <line class="separator" x1="85" y1="480" x2="226" y2="480"/>
+      <text class="attribute" x="95" y="496.9">+ aliasName: String</text>
+      <text class="attribute" x="95" y="512.9">+ description: String</text>
+      <text class="attribute" x="95" y="528.9">+ mRID: String</text>
+      <text class="attribute" x="95" y="544.9">+ name: String</text>
+      <rect class="outline" x="85" y="450" width="141" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="IfdBaseKind" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/SynchronousMachineDynamics/IfdBaseKind">
+      <rect class="box" x="142" y="141" width="107" height="101" rx="3"/>
+      <path class="header" d="M142,184 V144 Q142,141 145,141 H246 Q249,141 249,144 V184 Z"/>
+      <text class="stereotype" x="195.5" y="158" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="195.5" y="173.2" text-anchor="middle">IfdBaseKind</text>
+      <line class="separator" x1="142" y1="184" x2="249" y2="184"/>
+      <text class="attribute" x="152" y="200.9">ifag</text>
+      <text class="attribute" x="152" y="216.9">iffl</text>
+      <text class="attribute" x="152" y="232.9">ifnl</text>
+      <rect class="outline" x="142" y="141" width="107" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="RegulatingCondEq" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/RegulatingCondEq">
+      <rect class="box" x="369.5" y="20" width="177" height="69" rx="3"/>
+      <path class="header" d="M369.5,63 V23 Q369.5,20 372.5,20 H543.5 Q546.5,20 546.5,23 V63 Z"/>
+      <text class="parent" x="540.5" y="37" text-anchor="end">EnergyConnection</text>
+      <text class="name" x="458" y="52.2" text-anchor="middle">RegulatingCondEq</text>
+      <line class="separator" x1="369.5" y1="63" x2="546.5" y2="63"/>
+      <text class="attribute" x="379.5" y="79.9">+ controlEnabled: Boolean</text>
+      <rect class="outline" x="369.5" y="20" width="177" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="RotatingMachine" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/RotatingMachine">
+      <rect class="box" x="371" y="129" width="174" height="120" rx="3"/>
+      <path class="header" d="M371,159 V132 Q371,129 374,129 H542 Q545,129 545,132 V159 Z"/>
+      <text class="name" x="458" y="148.2" text-anchor="middle">RotatingMachine</text>
+      <line class="separator" x1="371" y1="159" x2="545" y2="159"/>
+      <text class="attribute" x="381" y="175.9">+ p: ActivePower</text>
+      <text class="attribute" x="381" y="191.9">+ q: ReactivePower</text>
+      <text class="attribute" x="381" y="207.9">+ ratedPowerFactor: Float</text>
+      <text class="attribute" x="381" y="223.9">+ ratedS: ApparentPower</text>
+      <text class="attribute" x="381" y="239.9">+ ratedU: Voltage</text>
+      <rect class="outline" x="371" y="129" width="174" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="RotatingMachineDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/RotatingMachineDynamics">
+      <rect class="box" x="50" y="690" width="211" height="136" rx="3"/>
+      <path class="header" d="M50,720 V693 Q50,690 53,690 H258 Q261,690 261,693 V720 Z"/>
+      <text class="name" x="155.5" y="709.2" text-anchor="middle">RotatingMachineDynamics</text>
+      <line class="separator" x1="50" y1="720" x2="261" y2="720"/>
+      <text class="attribute" x="60" y="736.9">+ damping: Float</text>
+      <text class="attribute" x="60" y="752.9">+ inertia: Seconds</text>
+      <text class="attribute" x="60" y="768.9">+ saturationFactor: Float</text>
+      <text class="attribute" x="60" y="784.9">+ saturationFactor120: Float</text>
+      <text class="attribute" x="60" y="800.9">+ statorLeakageReactance: PU</text>
+      <text class="attribute" x="60" y="816.9">+ statorResistance: PU</text>
+      <rect class="outline" x="50" y="690" width="211" height="136" rx="3"/>
+    </g>
+    <g class="class" data-name="RotorKind" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/SynchronousMachineDynamics/RotorKind">
+      <rect class="box" x="20" y="141" width="102" height="85" rx="3"/>
+      <path class="header" d="M20,184 V144 Q20,141 23,141 H119 Q122,141 122,144 V184 Z"/>
+      <text class="stereotype" x="71" y="158" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="71" y="173.2" text-anchor="middle">RotorKind</text>
+      <line class="separator" x1="20" y1="184" x2="122" y2="184"/>
+      <text class="attribute" x="30" y="200.9">roundRotor</text>
+      <text class="attribute" x="30" y="216.9">salientPole</text>
+      <rect class="outline" x="20" y="141" width="102" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachine" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/SynchronousMachine">
+      <rect class="box" x="286" y="289" width="344" height="520" rx="3"/>
+      <path class="header" d="M286,319 V292 Q286,289 289,289 H627 Q630,289 630,292 V319 Z"/>
+      <text class="name" x="458" y="308.2" text-anchor="middle">SynchronousMachine</text>
+      <line class="separator" x1="286" y1="319" x2="630" y2="319"/>
+      <text class="attribute" x="296" y="335.9">+ aVRToManualLag: Seconds</text>
+      <text class="attribute" x="296" y="351.9">+ aVRToManualLead: Seconds</text>
+      <text class="attribute" x="296" y="367.9">+ baseQ: ReactivePower</text>
+      <text class="attribute" x="296" y="383.9">+ condenserP: ActivePower</text>
+      <text class="attribute" x="296" y="399.9">+ coolantCondition: Float</text>
+      <text class="attribute" x="296" y="415.9">+ coolantType: CoolantType</text>
+      <text class="attribute" x="296" y="431.9">+ earthing: Boolean</text>
+      <text class="attribute" x="296" y="447.9">+ earthingStarPointR: Resistance</text>
+      <text class="attribute" x="296" y="463.9">+ earthingStarPointX: Reactance</text>
+      <text class="attribute" x="296" y="479.9">+ ikk: CurrentFlow</text>
+      <text class="attribute" x="296" y="495.9">+ manualToAVR: Seconds</text>
+      <text class="attribute" x="296" y="511.9">+ maxQ: ReactivePower</text>
+      <text class="attribute" x="296" y="527.9">+ maxU: Voltage</text>
+      <text class="attribute" x="296" y="543.9">+ minQ: ReactivePower</text>
+      <text class="attribute" x="296" y="559.9">+ minU: Voltage</text>
+      <text class="attribute" x="296" y="575.9">+ mu: Float</text>
+      <text class="attribute" x="296" y="591.9">+ operatingMode: SynchronousMachineOperatingMode</text>
+      <text class="attribute" x="296" y="607.9">+ qPercent: PerCent</text>
+      <text class="attribute" x="296" y="623.9">+ r: Resistance</text>
+      <text class="attribute" x="296" y="639.9">+ r0: Resistance</text>
+      <text class="attribute" x="296" y="655.9">+ r2: Resistance</text>
+      <text class="attribute" x="296" y="671.9">+ referencePriority: Integer</text>
+      <text class="attribute" x="296" y="687.9">+ satDirectSubtransX: PU</text>
+      <text class="attribute" x="296" y="703.9">+ satDirectSyncX: PU</text>
+      <text class="attribute" x="296" y="719.9">+ satDirectTransX: PU</text>
+      <text class="attribute" x="296" y="735.9">+ shortCircuitRotorType: ShortCircuitRotorKind</text>
+      <text class="attribute" x="296" y="751.9">+ type: SynchronousMachineKind</text>
+      <text class="attribute" x="296" y="767.9">+ voltageRegulationRange: PerCent</text>
+      <text class="attribute" x="296" y="783.9">+ x0: Reactance</text>
+      <text class="attribute" x="296" y="799.9">+ x2: Reactance</text>
+      <rect class="outline" x="286" y="289" width="344" height="520" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachineDetailed" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/SynchronousMachineDynamics/SynchronousMachineDetailed">
+      <rect class="box" x="79.3" y="985" width="233" height="104" rx="3"/>
+      <path class="header" d="M79.3,1015 V988 Q79.3,985 82.3,985 H309.3 Q312.3,985 312.3,988 V1015 Z"/>
+      <text class="name" x="195.8" y="1004.2" text-anchor="middle">SynchronousMachineDetailed</text>
+      <line class="separator" x1="79.3" y1="1015" x2="312.3" y2="1015"/>
+      <text class="attribute" x="89.3" y="1031.9">+ efdBaseRatio: Float</text>
+      <text class="attribute" x="89.3" y="1047.9">+ ifdBaseType: IfdBaseKind</text>
+      <text class="attribute" x="89.3" y="1063.9">+ saturationFactor120QAxis: Float</text>
+      <text class="attribute" x="89.3" y="1079.9">+ saturationFactorQAxis: Float</text>
+      <rect class="outline" x="79.3" y="985" width="233" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachineDynamics" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/SynchronousMachineDynamics/SynchronousMachineDynamics">
+      <rect class="box" x="74.8" y="895" width="242" height="38" rx="3"/>
+      <rect class="header" x="74.8" y="895" width="242" height="38" rx="3"/>
+      <text class="name" x="195.8" y="918.2" text-anchor="middle">SynchronousMachineDynamics</text>
+      <rect class="outline" x="74.8" y="895" width="242" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachineEquivalentCircuit" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/SynchronousMachineDynamics/SynchronousMachineEquivalentCircuit">
+      <rect class="box" x="394.3" y="1141" width="296" height="216" rx="3"/>
+      <path class="header" d="M394.3,1171 V1144 Q394.3,1141 397.3,1141 H687.3 Q690.3,1141 690.3,1144 V1171 Z"/>
+      <text class="name" x="542.3" y="1160.2" text-anchor="middle">SynchronousMachineEquivalentCircuit</text>
+      <line class="separator" x1="394.3" y1="1171" x2="690.3" y2="1171"/>
+      <text class="attribute" x="404.3" y="1187.9">+ r1d: PU</text>
+      <text class="attribute" x="404.3" y="1203.9">+ r1q: PU</text>
+      <text class="attribute" x="404.3" y="1219.9">+ r2q: PU</text>
+      <text class="attribute" x="404.3" y="1235.9">+ rfd: PU</text>
+      <text class="attribute" x="404.3" y="1251.9">+ x1d: PU</text>
+      <text class="attribute" x="404.3" y="1267.9">+ x1q: PU</text>
+      <text class="attribute" x="404.3" y="1283.9">+ x2q: PU</text>
+      <text class="attribute" x="404.3" y="1299.9">+ xad: PU</text>
+      <text class="attribute" x="404.3" y="1315.9">+ xaq: PU</text>
+      <text class="attribute" x="404.3" y="1331.9">+ xf1d: PU</text>
+      <text class="attribute" x="404.3" y="1347.9">+ xfd: PU</text>
+      <rect class="outline" x="394.3" y="1141" width="296" height="216" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachineKind" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/SynchronousMachineKind">
+      <rect class="box" x="650" y="173" width="205" height="165" rx="3"/>
+      <path class="header" d="M650,216 V176 Q650,173 653,173 H852 Q855,173 855,176 V216 Z"/>
+      <text class="stereotype" x="752.5" y="190" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="752.5" y="205.2" text-anchor="middle">SynchronousMachineKind</text>
+      <line class="separator" x1="650" y1="216" x2="855" y2="216"/>
+      <text class="attribute" x="660" y="232.9">condenser</text>
+      <text class="attribute" x="660" y="248.9">generator</text>
+      <text class="attribute" x="660" y="264.9">generatorOrCondenser</text>
+      <text class="attribute" x="660" y="280.9">generatorOrCondenserOrMotor</text>
+      <text class="attribute" x="660" y="296.9">generatorOrMotor</text>
+      <text class="attribute" x="660" y="312.9">motor</text>
+      <text class="attribute" x="660" y="328.9">motorOrCondenser</text>
+      <rect class="outline" x="650" y="173" width="205" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachineModelKind" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/SynchronousMachineDynamics/SynchronousMachineModelKind">
+      <rect class="box" x="566.5" y="20" width="249" height="133" rx="3"/>
+      <path class="header" d="M566.5,63 V23 Q566.5,20 569.5,20 H812.5 Q815.5,20 815.5,23 V63 Z"/>
+      <text class="stereotype" x="691" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="691" y="52.2" text-anchor="middle">SynchronousMachineModelKind</text>
+      <line class="separator" x1="566.5" y1="63" x2="815.5" y2="63"/>
+      <text class="attribute" x="576.5" y="79.9">subtransient</text>
+      <text class="attribute" x="576.5" y="95.9">subtransientSimplified</text>
+      <text class="attribute" x="576.5" y="111.9">subtransientSimplifiedDirectAxis</text>
+      <text class="attribute" x="576.5" y="127.9">subtransientTypeF</text>
+      <text class="attribute" x="576.5" y="143.9">subtransientTypeJ</text>
+      <rect class="outline" x="566.5" y="20" width="249" height="133" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachineOperatingMode" data-uml-href="/cim100/TC57CIM/IEC61970/Base/Wires/SynchronousMachineOperatingMode">
+      <rect class="box" x="20" y="20" width="284" height="101" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H301 Q304,20 304,23 V63 Z"/>
+      <text class="stereotype" x="162" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="162" y="52.2" text-anchor="middle">SynchronousMachineOperatingMode</text>
+      <line class="separator" x1="20" y1="63" x2="304" y2="63"/>
+      <text class="attribute" x="30" y="79.9">condenser</text>
+      <text class="attribute" x="30" y="95.9">generator</text>
+      <text class="attribute" x="30" y="111.9">motor</text>
+      <rect class="outline" x="20" y="20" width="284" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachineSimplified" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/SynchronousMachineDynamics/SynchronousMachineSimplified">
+      <rect class="box" x="624.3" y="985" width="245" height="38" rx="3"/>
+      <rect class="header" x="624.3" y="985" width="245" height="38" rx="3"/>
+      <text class="name" x="746.8" y="1008.2" text-anchor="middle">SynchronousMachineSimplified</text>
+      <rect class="outline" x="624.3" y="985" width="245" height="38" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachineTimeConstantReactance" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/StandardModels/SynchronousMachineDynamics/SynchronousMachineTimeConstantReactance">
+      <rect class="box" x="22.3" y="1141" width="347" height="264" rx="3"/>
+      <path class="header" d="M22.3,1171 V1144 Q22.3,1141 25.3,1141 H366.3 Q369.3,1141 369.3,1144 V1171 Z"/>
+      <text class="name" x="195.8" y="1160.2" text-anchor="middle">SynchronousMachineTimeConstantReactance</text>
+      <line class="separator" x1="22.3" y1="1171" x2="369.3" y2="1171"/>
+      <text class="attribute" x="32.3" y="1187.9">+ ks: Float</text>
+      <text class="attribute" x="32.3" y="1203.9">+ modelType: SynchronousMachineModelKind</text>
+      <text class="attribute" x="32.3" y="1219.9">+ rotorType: RotorKind</text>
+      <text class="attribute" x="32.3" y="1235.9">+ tc: Seconds</text>
+      <text class="attribute" x="32.3" y="1251.9">+ tpdo: Seconds</text>
+      <text class="attribute" x="32.3" y="1267.9">+ tppdo: Seconds</text>
+      <text class="attribute" x="32.3" y="1283.9">+ tppqo: Seconds</text>
+      <text class="attribute" x="32.3" y="1299.9">+ tpqo: Seconds</text>
+      <text class="attribute" x="32.3" y="1315.9">+ xDirectSubtrans: PU</text>
+      <text class="attribute" x="32.3" y="1331.9">+ xDirectSync: PU</text>
+      <text class="attribute" x="32.3" y="1347.9">+ xDirectTrans: PU</text>
+      <text class="attribute" x="32.3" y="1363.9">+ xQuadSubtrans: PU</text>
+      <text class="attribute" x="32.3" y="1379.9">+ xQuadSync: PU</text>
+      <text class="attribute" x="32.3" y="1395.9">+ xQuadTrans: PU</text>
+      <rect class="outline" x="22.3" y="1141" width="347" height="264" rx="3"/>
+    </g>
+    <g class="class" data-name="SynchronousMachineUserDefined" data-uml-href="/cim100/TC57CIM/IEC61970/Dynamics/UserDefinedModels/SynchronousMachineUserDefined">
+      <rect class="box" x="337.3" y="985" width="262" height="56" rx="3"/>
+      <path class="header" d="M337.3,1015 V988 Q337.3,985 340.3,985 H596.3 Q599.3,985 599.3,988 V1015 Z"/>
+      <text class="name" x="468.3" y="1004.2" text-anchor="middle">SynchronousMachineUserDefined</text>
+      <line class="separator" x1="337.3" y1="1015" x2="599.3" y2="1015"/>
+      <text class="attribute" x="347.3" y="1031.9">+ proprietary: Boolean</text>
+      <rect class="outline" x="337.3" y="985" width="262" height="56" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="241.2" y="888">+synchronousMachineDynamics 0..1</text>
+    <text class="label" x="463" y="823">+synchronousMachine 1</text>
+  </g>
+</svg>

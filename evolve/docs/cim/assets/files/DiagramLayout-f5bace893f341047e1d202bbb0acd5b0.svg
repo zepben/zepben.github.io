@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="689" height="657" viewBox="0 0 689 657">
+  <title>DiagramLayout</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge generalisation" data-source="Diagram" data-target="IdentifiedObject" d="M539.7,203 L539.7,177 L409.7,177 L409.7,124" marker-end="url(#uml-generalisation)"/>
+    <path class="edge generalisation" data-source="DiagramObject" data-target="IdentifiedObject" d="M409.7,371 L409.7,177"/>
+    <path class="edge association" data-source="DiagramObject" data-target="Diagram" d="M450.7,371 L450.7,318 L539.7,318 L539.7,275"/>
+    <path class="edge association" data-source="DiagramObjectPoint" data-target="DiagramObject" d="M450.7,500 L450.7,443"/>
+    <path class="edge association" data-source="DiagramObject" data-target="IdentifiedObject" d="M491.7,371 L491.7,328 L668.7,328 L668.7,167 L489.3,167 L489.3,124"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="Diagram" data-uml-href="/ewb/IEC61970/Base/DiagramLayout/Diagram">
+      <rect class="box" x="422.7" y="203" width="234" height="72" rx="3"/>
+      <path class="header" d="M422.7,233 V206 Q422.7,203 425.7,203 H653.7 Q656.7,203 656.7,206 V233 Z"/>
+      <text class="name" x="539.7" y="222.2" text-anchor="middle">Diagram</text>
+      <line class="separator" x1="422.7" y1="233" x2="656.7" y2="233"/>
+      <text class="attribute" x="432.7" y="249.9">+ diagramStyle: DiagramStyle [0..1]</text>
+      <text class="attribute" x="432.7" y="265.9">+ orientation: OrientationKind [0..1]</text>
+      <rect class="outline" x="422.7" y="203" width="234" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="DiagramObject" data-uml-href="/ewb/IEC61970/Base/DiagramLayout/DiagramObject">
+      <rect class="box" x="368.7" y="371" width="164" height="72" rx="3"/>
+      <path class="header" d="M368.7,401 V374 Q368.7,371 371.7,371 H529.7 Q532.7,371 532.7,374 V401 Z"/>
+      <text class="name" x="450.7" y="390.2" text-anchor="middle">DiagramObject</text>
+      <line class="separator" x1="368.7" y1="401" x2="532.7" y2="401"/>
+      <text class="attribute" x="378.7" y="417.9">+ rotation: Double [0..1]</text>
+      <text class="attribute" x="378.7" y="433.9">+ style: String [0..1]</text>
+      <rect class="outline" x="368.7" y="371" width="164" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="DiagramObjectPoint" data-uml-href="/ewb/IEC61970/Base/DiagramLayout/DiagramObjectPoint">
+      <rect class="box" x="368.2" y="500" width="165" height="72" rx="3"/>
+      <path class="header" d="M368.2,530 V503 Q368.2,500 371.2,500 H530.2 Q533.2,500 533.2,503 V530 Z"/>
+      <text class="name" x="450.7" y="519.2" text-anchor="middle">DiagramObjectPoint</text>
+      <line class="separator" x1="368.2" y1="530" x2="533.2" y2="530"/>
+      <text class="attribute" x="378.2" y="546.9">+ xPosition: Float</text>
+      <text class="attribute" x="378.2" y="562.9">+ yPosition: Float</text>
+      <rect class="outline" x="368.2" y="500" width="165" height="72" rx="3"/>
+    </g>
+    <g class="class" data-name="DiagramStyle" data-uml-href="/ewb/IEC61970/Base/DiagramLayout/DiagramStyle">
+      <rect class="box" x="20" y="20" width="118" height="85" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H135 Q138,20 138,23 V63 Z"/>
+      <text class="stereotype" x="79" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="79" y="52.2" text-anchor="middle">DiagramStyle</text>
+      <line class="separator" x1="20" y1="63" x2="138" y2="63"/>
+      <text class="attribute" x="30" y="79.9">GEOGRAPHIC</text>
+      <text class="attribute" x="30" y="95.9">SCHEMATIC</text>
+      <rect class="outline" x="20" y="20" width="118" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="IdentifiedObject" data-uml-href="/ewb/IEC61970/Base/Core/IdentifiedObject">
+      <rect class="box" x="330" y="20" width="239" height="104" rx="3"/>
+      <path class="header" d="M330,50 V23 Q330,20 333,20 H566 Q569,20 569,23 V50 Z"/>
+      <text class="name" x="449.5" y="39.2" text-anchor="middle">IdentifiedObject</text>
+      <line class="separator" x1="330" y1="50" x2="569" y2="50"/>
+      <text class="attribute" x="340" y="66.9">+ description: String [0..1]</text>
+      <text class="attribute" x="340" y="82.9">+ mRID: String</text>
+      <text class="attribute" x="340" y="98.9">+ name: String [0..1]</text>
+      <text class="attribute" x="340" y="114.9">+ numDiagramObjects: Integer [0..1]</text>
+      <rect class="outline" x="330" y="20" width="239" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="OrientationKind" data-uml-href="/ewb/IEC61970/Base/DiagramLayout/OrientationKind">
+      <rect class="box" x="158" y="20" width="135" height="85" rx="3"/>
+      <path class="header" d="M158,63 V23 Q158,20 161,20 H290 Q293,20 293,23 V63 Z"/>
+      <text class="stereotype" x="225.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="225.5" y="52.2" text-anchor="middle">OrientationKind</text>
+      <line class="separator" x1="158" y1="63" x2="293" y2="63"/>
+      <text class="attribute" x="168" y="79.9">NEGATIVE</text>
+      <text class="attribute" x="168" y="95.9">POSITIVE</text>
+      <rect class="outline" x="158" y="20" width="135" height="85" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="455.7" y="364">+diagramObjects 0..*</text>
+    <text class="label" x="544.7" y="289">+diagram 0..1</text>
+    <text class="label" x="455.7" y="493">+diagramObjectPoints 0..*</text>
+    <text class="label" x="494.3" y="138">+identifiedObject 0..1</text>
+  </g>
+</svg>

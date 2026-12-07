@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-diagram" width="2202" height="1581" viewBox="0 0 2202 1581">
+  <title>CustomersOverview</title>
+  <defs>
+    <marker id="uml-generalisation" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrow" d="M0,0 L14,7 L0,14 Z"/>
+    </marker>
+  </defs>
+  <style>
+    @media all {
+      .uml-diagram {
+        --uml-text: var(--ifm-font-color-base, #1c1e21);
+        --uml-label: var(--ifm-color-emphasis-800, #444950);
+        --uml-line: var(--ifm-color-emphasis-700, #606770);
+        --uml-border: var(--ifm-color-emphasis-600, #8d949e);
+        --uml-box: var(--ifm-background-surface-color, #ffffff);
+        --uml-header: var(--ifm-table-head-background, #a3e6da);
+        --uml-zbex-header: var(--ifm-color-primary-contrast-foreground, #3c5573);
+        --uml-zbex-header-text: var(--ifm-color-primary-contrast-background, #c9f2e7);
+        --uml-zbex-row: var(--zbex-row-background, #e4f9f3);
+        --uml-zbex-marker: var(--ifm-color-primary, #3c5573);
+        --uml-highlight: var(--ifm-color-primary, #3c5573);
+      }
+      .uml-diagram text { font-family: 'DejaVu Sans', 'Verdana', 'Arial', sans-serif; fill: var(--uml-text); }
+      .uml-diagram .box { fill: var(--uml-box); stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .header { fill: var(--uml-header); }
+      .uml-diagram .zbex .header { fill: var(--uml-zbex-header); }
+      .uml-diagram .outline { fill: none; stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .separator { stroke: var(--uml-border); stroke-width: 1; }
+      .uml-diagram .name { font-size: 12.0px; font-weight: bold; }
+      .uml-diagram .stereotype, .uml-diagram .parent { font-size: 10.0px; font-style: italic; }
+      .uml-diagram .zbex .name, .uml-diagram .zbex .stereotype, .uml-diagram .zbex .parent { fill: var(--uml-zbex-header-text); }
+      .uml-diagram .attribute { font-size: 11.0px; }
+      .uml-diagram .zbex-row { fill: var(--uml-zbex-row); }
+      .uml-diagram .zbex-marker { font-size: 10.0px; font-style: italic; font-weight: bold; fill: var(--uml-zbex-marker); }
+      .uml-diagram .edge { fill: none; stroke: var(--uml-line); stroke-width: 1.2; }
+      .uml-diagram .arrow { fill: var(--uml-box); stroke: var(--uml-line); stroke-width: 1; }
+      .uml-diagram .label { font-size: 10.0px; fill: var(--uml-label); }
+      .uml-diagram [href] { text-decoration: none; }
+      .uml-diagram [href]:hover .outline, .uml-diagram [href]:focus-visible .outline { stroke: var(--uml-highlight); stroke-width: 2; }
+    }
+  </style>
+  <g class="edges">
+    <path class="edge association" data-source="AccountNotification" data-target="CustomerAccount" d="M1548.5,832 L1548.5,737"/>
+    <path class="edge association" data-source="Asset" data-target="ServiceLocation" d="M427,647 L427,618 L315,618 L315,486"/>
+    <path class="edge association" data-source="Customer" data-target="Customer" d="M707.8,401 L697.8,401 L697.8,346 L707.8,346"/>
+    <path class="edge association" data-source="CustomerAccount" data-target="Customer" d="M1576,636 L1576,558 L807.2,558 L807.2,456"/>
+    <path class="edge association" data-source="CustomerAgreement" data-target="Customer" d="M1812.5,916 L1812.5,548 L832,548 L832,456"/>
+    <path class="edge association" data-source="CustomerNotification" data-target="Customer" d="M1257,929 L1257,568 L782.3,568 L782.3,456"/>
+    <path class="edge association" data-source="Customer" data-target="Person" d="M782.3,291 L782.3,217"/>
+    <path class="edge association" data-source="ServiceRequest" data-target="Customer" d="M732.7,658 L732.7,456"/>
+    <path class="edge association" data-source="TroubleTicket" data-target="Customer" d="M1041,648 L1041,588 L757.5,588 L757.5,456"/>
+    <path class="edge association" data-source="CustomerAgreement" data-target="CustomerAccount" d="M1779.5,916 L1779.5,787 L1603.5,787 L1603.5,737"/>
+    <path class="edge association" data-source="CustomerAgreement" data-target="PricingStructure" d="M1878.5,916 L1878.5,803 L1972.5,803 L1972.5,737"/>
+    <path class="edge association" data-source="CustomerAgreement" data-target="ServiceCategory" d="M1845.5,916 L1845.5,447"/>
+    <path class="edge association" data-source="CustomerAgreement" data-target="ServiceLocation" d="M1746.5,916 L1746.5,803 L1553,803 A4.5,4.5 0 0 0 1544,803 L1268,803 L1268,578 L1261.5,578 A4.5,4.5 0 0 0 1252.5,578 L762,578 A4.5,4.5 0 0 0 753,578 L737.2,578 A4.5,4.5 0 0 0 728.2,578 L408,578 L408,486"/>
+    <path class="edge association" data-source="UsagePoint" data-target="CustomerAgreement" d="M1812.5,1121 L1812.5,1017"/>
+    <path class="edge association" data-source="CustomerNotification" data-target="TroubleTicket" d="M1167.2,929 L1069.3,813"/>
+    <path class="edge association" data-source="IncidentHazard" data-target="TroubleTicket" d="M958.3,908 L958.3,813"/>
+    <path class="edge association" data-source="PricingStructure" data-target="ServiceCategory" d="M2041.5,588 L2041.5,528 L1880,528 L1880,447"/>
+    <path class="edge association" data-source="PricingStructure" data-target="Tariff" d="M1972.5,588 L1972.5,538 L1850,538 A4.5,4.5 0 0 0 1841,538 L993.5,538 L993.5,509"/>
+    <path class="edge association" data-source="UsagePoint" data-target="PricingStructure" d="M1863.2,1121 L1863.2,1046 L2041.5,1046 L2041.5,737"/>
+    <path class="edge association" data-source="UsagePoint" data-target="ServiceCategory" d="M1913.8,1121 L1913.8,1056 L2181.5,1056 L2181.5,518 L1914.5,518 L1914.5,447"/>
+    <path class="edge association" data-source="ServiceRequest" data-target="ServiceLocation" d="M657.3,658 L657.3,608 L346,608 L346,486"/>
+    <path class="edge association" data-source="TroubleTicket" data-target="ServiceLocation" d="M958.3,648 L958.3,598 L737.2,598 A4.5,4.5 0 0 0 728.2,598 L377,598 L377,486"/>
+    <path class="edge association" data-source="UsagePoint" data-target="ServiceLocation" d="M1761.8,1121 L1761.8,1061 L284,1061 L284,486"/>
+    <path class="edge association" data-source="WorkTimeSchedule" data-target="ServiceRequest" d="M695,849 L695,775"/>
+    <path class="edge association" data-source="UsagePoint" data-target="UsagePointLocation" d="M1711.2,1121 L1711.2,1071 L130,1071 L130,1042"/>
+  </g>
+  <g class="classes">
+    <g class="class" data-name="AccountNotification" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/AccountNotification">
+      <rect class="box" x="1435" y="832" width="227" height="104" rx="3"/>
+      <path class="header" d="M1435,862 V835 Q1435,832 1438,832 H1659 Q1662,832 1662,835 V862 Z"/>
+      <text class="name" x="1548.5" y="851.2" text-anchor="middle">AccountNotification</text>
+      <line class="separator" x1="1435" y1="862" x2="1662" y2="862"/>
+      <text class="attribute" x="1445" y="878.9">+ customerNotificationType: String</text>
+      <text class="attribute" x="1445" y="894.9">+ methodType: String</text>
+      <text class="attribute" x="1445" y="910.9">+ note: String</text>
+      <text class="attribute" x="1445" y="926.9">+ time: DateTime</text>
+      <rect class="outline" x="1435" y="832" width="227" height="104" rx="3"/>
+    </g>
+    <g class="class" data-name="Asset" data-uml-href="/cim100/TC57CIM/IEC61968/Assets/Asset">
+      <rect class="box" x="297" y="647" width="260" height="341" rx="3"/>
+      <path class="header" d="M297,690 V650 Q297,647 300,647 H554 Q557,647 557,650 V690 Z"/>
+      <text class="parent" x="551" y="664" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="427" y="679.2" text-anchor="middle">Asset</text>
+      <line class="separator" x1="297" y1="690" x2="557" y2="690"/>
+      <text class="attribute" x="307" y="706.9">+ acceptanceTest: AcceptanceTest</text>
+      <text class="attribute" x="307" y="722.9">+ critical: Boolean</text>
+      <text class="attribute" x="307" y="738.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="307" y="754.9">+ inUseDate: InUseDate</text>
+      <text class="attribute" x="307" y="770.9">+ inUseState: InUseStateKind</text>
+      <text class="attribute" x="307" y="786.9">+ initialCondition: String</text>
+      <text class="attribute" x="307" y="802.9">+ initialLossOfLife: PerCent</text>
+      <text class="attribute" x="307" y="818.9">+ kind: AssetKind</text>
+      <text class="attribute" x="307" y="834.9">+ lifecycleDate: LifecycleDate</text>
+      <text class="attribute" x="307" y="850.9">+ lifecycleState: AssetLifecycleStateKind</text>
+      <text class="attribute" x="307" y="866.9">+ lotNumber: String</text>
+      <text class="attribute" x="307" y="882.9">+ position: String</text>
+      <text class="attribute" x="307" y="898.9">+ purchasePrice: Money</text>
+      <text class="attribute" x="307" y="914.9">+ retiredReason: RetiredReasonKind</text>
+      <text class="attribute" x="307" y="930.9">+ serialNumber: String</text>
+      <text class="attribute" x="307" y="946.9">+ status: Status</text>
+      <text class="attribute" x="307" y="962.9">+ type: String</text>
+      <text class="attribute" x="307" y="978.9">+ utcNumber: String</text>
+      <rect class="outline" x="297" y="647" width="260" height="341" rx="3"/>
+    </g>
+    <g class="class" data-name="Customer" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/Customer">
+      <rect class="box" x="707.8" y="291" width="149" height="165" rx="3"/>
+      <path class="header" d="M707.8,334 V294 Q707.8,291 710.8,291 H853.8 Q856.8,291 856.8,294 V334 Z"/>
+      <text class="parent" x="850.8" y="308" text-anchor="end">OrganisationRole</text>
+      <text class="name" x="782.3" y="323.2" text-anchor="middle">Customer</text>
+      <line class="separator" x1="707.8" y1="334" x2="856.8" y2="334"/>
+      <text class="attribute" x="717.8" y="350.9">+ kind: CustomerKind</text>
+      <text class="attribute" x="717.8" y="366.9">+ locale: String</text>
+      <text class="attribute" x="717.8" y="382.9">+ priority: Priority</text>
+      <text class="attribute" x="717.8" y="398.9">+ pucNumber: String</text>
+      <text class="attribute" x="717.8" y="414.9">+ specialNeed: String</text>
+      <text class="attribute" x="717.8" y="430.9">+ status: Status</text>
+      <text class="attribute" x="717.8" y="446.9">+ vip: Boolean</text>
+      <rect class="outline" x="707.8" y="291" width="149" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="CustomerAccount" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/CustomerAccount">
+      <rect class="box" x="1493.5" y="636" width="165" height="101" rx="3"/>
+      <path class="header" d="M1493.5,679 V639 Q1493.5,636 1496.5,636 H1655.5 Q1658.5,636 1658.5,639 V679 Z"/>
+      <text class="parent" x="1652.5" y="653" text-anchor="end">Document</text>
+      <text class="name" x="1576" y="668.2" text-anchor="middle">CustomerAccount</text>
+      <line class="separator" x1="1493.5" y1="679" x2="1658.5" y2="679"/>
+      <text class="attribute" x="1503.5" y="695.9">+ billingCycle: String</text>
+      <text class="attribute" x="1503.5" y="711.9">+ budgetBill: String</text>
+      <text class="attribute" x="1503.5" y="727.9">+ lastBillAmount: Money</text>
+      <rect class="outline" x="1493.5" y="636" width="165" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="CustomerAgreement" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/CustomerAgreement">
+      <rect class="box" x="1713.5" y="916" width="198" height="101" rx="3"/>
+      <path class="header" d="M1713.5,959 V919 Q1713.5,916 1716.5,916 H1908.5 Q1911.5,916 1911.5,919 V959 Z"/>
+      <text class="parent" x="1905.5" y="933" text-anchor="end">Agreement</text>
+      <text class="name" x="1812.5" y="948.2" text-anchor="middle">CustomerAgreement</text>
+      <line class="separator" x1="1713.5" y1="959" x2="1911.5" y2="959"/>
+      <text class="attribute" x="1723.5" y="975.9">+ isPrePay: Boolean</text>
+      <text class="attribute" x="1723.5" y="991.9">+ loadMgmt: String</text>
+      <text class="attribute" x="1723.5" y="1007.9">+ shutOffDateTime: DateTime</text>
+      <rect class="outline" x="1713.5" y="916" width="198" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="CustomerNotification" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/CustomerNotification">
+      <rect class="box" x="1100.3" y="929" width="235" height="120" rx="3"/>
+      <path class="header" d="M1100.3,959 V932 Q1100.3,929 1103.3,929 H1332.3 Q1335.3,929 1335.3,932 V959 Z"/>
+      <text class="name" x="1217.8" y="948.2" text-anchor="middle">CustomerNotification</text>
+      <line class="separator" x1="1100.3" y1="959" x2="1335.3" y2="959"/>
+      <text class="attribute" x="1110.3" y="975.9">+ contactType: String</text>
+      <text class="attribute" x="1110.3" y="991.9">+ contactValue: String</text>
+      <text class="attribute" x="1110.3" y="1007.9">+ earliestDateTimeToCall: DateTime</text>
+      <text class="attribute" x="1110.3" y="1023.9">+ latestDateTimeToCall: DateTime</text>
+      <text class="attribute" x="1110.3" y="1039.9">+ trigger: NotificationTriggerKind</text>
+      <rect class="outline" x="1100.3" y="929" width="235" height="120" rx="3"/>
+    </g>
+    <g class="class" data-name="IncidentHazard" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/IncidentHazard">
+      <rect class="box" x="893.3" y="908" width="130" height="51" rx="3"/>
+      <rect class="header" x="893.3" y="908" width="130" height="51" rx="3"/>
+      <text class="parent" x="1017.3" y="929" text-anchor="end">Hazard</text>
+      <text class="name" x="958.3" y="944.2" text-anchor="middle">IncidentHazard</text>
+      <rect class="outline" x="893.3" y="908" width="130" height="51" rx="3"/>
+    </g>
+    <g class="class" data-name="Person" data-uml-href="/cim100/TC57CIM/IEC61968/Common/Person">
+      <rect class="box" x="656.8" y="20" width="251" height="197" rx="3"/>
+      <path class="header" d="M656.8,63 V23 Q656.8,20 659.8,20 H904.8 Q907.8,20 907.8,23 V63 Z"/>
+      <text class="parent" x="901.8" y="37" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="782.3" y="52.2" text-anchor="middle">Person</text>
+      <line class="separator" x1="656.8" y1="63" x2="907.8" y2="63"/>
+      <text class="attribute" x="666.8" y="79.9">+ electronicAddress: ElectronicAddress</text>
+      <text class="attribute" x="666.8" y="95.9">+ firstName: String</text>
+      <text class="attribute" x="666.8" y="111.9">+ landlinePhone: TelephoneNumber</text>
+      <text class="attribute" x="666.8" y="127.9">+ lastName: String</text>
+      <text class="attribute" x="666.8" y="143.9">+ mName: String</text>
+      <text class="attribute" x="666.8" y="159.9">+ mobilePhone: TelephoneNumber</text>
+      <text class="attribute" x="666.8" y="175.9">+ prefix: String</text>
+      <text class="attribute" x="666.8" y="191.9">+ specialNeed: String</text>
+      <text class="attribute" x="666.8" y="207.9">+ suffix: String</text>
+      <rect class="outline" x="656.8" y="20" width="251" height="197" rx="3"/>
+    </g>
+    <g class="class" data-name="PricingStructure" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/PricingStructure">
+      <rect class="box" x="1903.5" y="588" width="207" height="149" rx="3"/>
+      <path class="header" d="M1903.5,631 V591 Q1903.5,588 1906.5,588 H2107.5 Q2110.5,588 2110.5,591 V631 Z"/>
+      <text class="parent" x="2104.5" y="605" text-anchor="end">Document</text>
+      <text class="name" x="2007" y="620.2" text-anchor="middle">PricingStructure</text>
+      <line class="separator" x1="1903.5" y1="631" x2="2110.5" y2="631"/>
+      <text class="attribute" x="1913.5" y="647.9">+ code: String</text>
+      <text class="attribute" x="1913.5" y="663.9">+ dailyCeilingUsage: Integer</text>
+      <text class="attribute" x="1913.5" y="679.9">+ dailyEstimatedUsage: Integer</text>
+      <text class="attribute" x="1913.5" y="695.9">+ dailyFloorUsage: Integer</text>
+      <text class="attribute" x="1913.5" y="711.9">+ revenueKind: RevenueKind</text>
+      <text class="attribute" x="1913.5" y="727.9">+ taxExemption: Boolean</text>
+      <rect class="outline" x="1903.5" y="588" width="207" height="149" rx="3"/>
+    </g>
+    <g class="class" data-name="ServiceCategory" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/ServiceCategory">
+      <rect class="box" x="1811" y="378" width="138" height="69" rx="3"/>
+      <path class="header" d="M1811,421 V381 Q1811,378 1814,378 H1946 Q1949,378 1949,381 V421 Z"/>
+      <text class="parent" x="1943" y="395" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1880" y="410.2" text-anchor="middle">ServiceCategory</text>
+      <line class="separator" x1="1811" y1="421" x2="1949" y2="421"/>
+      <text class="attribute" x="1821" y="437.9">+ kind: ServiceKind</text>
+      <rect class="outline" x="1811" y="378" width="138" height="69" rx="3"/>
+    </g>
+    <g class="class" data-name="ServiceKind" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/ServiceKind">
+      <rect class="box" x="20" y="20" width="106" height="309" rx="3"/>
+      <path class="header" d="M20,63 V23 Q20,20 23,20 H123 Q126,20 126,23 V63 Z"/>
+      <text class="stereotype" x="73" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="73" y="52.2" text-anchor="middle">ServiceKind</text>
+      <line class="separator" x1="20" y1="63" x2="126" y2="63"/>
+      <text class="attribute" x="30" y="79.9">air</text>
+      <text class="attribute" x="30" y="95.9">electricity</text>
+      <text class="attribute" x="30" y="111.9">gas</text>
+      <text class="attribute" x="30" y="127.9">heat</text>
+      <text class="attribute" x="30" y="143.9">heatingFluid</text>
+      <text class="attribute" x="30" y="159.9">internet</text>
+      <text class="attribute" x="30" y="175.9">naturalGas</text>
+      <text class="attribute" x="30" y="191.9">other</text>
+      <text class="attribute" x="30" y="207.9">propane</text>
+      <text class="attribute" x="30" y="223.9">rates</text>
+      <text class="attribute" x="30" y="239.9">refuse</text>
+      <text class="attribute" x="30" y="255.9">sewerage</text>
+      <text class="attribute" x="30" y="271.9">steam</text>
+      <text class="attribute" x="30" y="287.9">time</text>
+      <text class="attribute" x="30" y="303.9">tvLicence</text>
+      <text class="attribute" x="30" y="319.9">water</text>
+      <rect class="outline" x="20" y="20" width="106" height="309" rx="3"/>
+    </g>
+    <g class="class" data-name="ServiceLocation" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/ServiceLocation">
+      <rect class="box" x="253" y="385" width="186" height="101" rx="3"/>
+      <path class="header" d="M253,428 V388 Q253,385 256,385 H436 Q439,385 439,388 V428 Z"/>
+      <text class="parent" x="433" y="402" text-anchor="end">WorkLocation</text>
+      <text class="name" x="346" y="417.2" text-anchor="middle">ServiceLocation</text>
+      <line class="separator" x1="253" y1="428" x2="439" y2="428"/>
+      <text class="attribute" x="263" y="444.9">+ accessMethod: String</text>
+      <text class="attribute" x="263" y="460.9">+ needsInspection: Boolean</text>
+      <text class="attribute" x="263" y="476.9">+ siteAccessProblem: String</text>
+      <rect class="outline" x="253" y="385" width="186" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="ServiceRequest" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/ServiceRequest">
+      <rect class="box" x="582" y="658" width="226" height="117" rx="3"/>
+      <path class="header" d="M582,701 V661 Q582,658 585,658 H805 Q808,658 808,661 V701 Z"/>
+      <text class="parent" x="802" y="675" text-anchor="end">WorkRequest</text>
+      <text class="name" x="695" y="690.2" text-anchor="middle">ServiceRequest</text>
+      <line class="separator" x1="582" y1="701" x2="808" y2="701"/>
+      <text class="attribute" x="592" y="717.9">+ appointmentRequested: Boolean</text>
+      <text class="attribute" x="592" y="733.9">+ kind: ServiceRequestKind</text>
+      <text class="attribute" x="592" y="749.9">+ serviceKind: ServiceKind</text>
+      <text class="attribute" x="592" y="765.9">+ serviceSize: String</text>
+      <rect class="outline" x="582" y="658" width="226" height="117" rx="3"/>
+    </g>
+    <g class="class" data-name="ServiceRequestKind" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/ServiceRequestKind">
+      <rect class="box" x="146" y="20" width="165" height="245" rx="3"/>
+      <path class="header" d="M146,63 V23 Q146,20 149,20 H308 Q311,20 311,23 V63 Z"/>
+      <text class="stereotype" x="228.5" y="37" text-anchor="middle">«enumeration»</text>
+      <text class="name" x="228.5" y="52.2" text-anchor="middle">ServiceRequestKind</text>
+      <line class="separator" x1="146" y1="63" x2="311" y2="63"/>
+      <text class="attribute" x="156" y="79.9">connect</text>
+      <text class="attribute" x="156" y="95.9">construction</text>
+      <text class="attribute" x="156" y="111.9">disconnect</text>
+      <text class="attribute" x="156" y="127.9">inspection</text>
+      <text class="attribute" x="156" y="143.9">newservice</text>
+      <text class="attribute" x="156" y="159.9">other</text>
+      <text class="attribute" x="156" y="175.9">reconnect</text>
+      <text class="attribute" x="156" y="191.9">repair</text>
+      <text class="attribute" x="156" y="207.9">replace</text>
+      <text class="attribute" x="156" y="223.9">test</text>
+      <text class="attribute" x="156" y="239.9">turn-off</text>
+      <text class="attribute" x="156" y="255.9">turn-on</text>
+      <rect class="outline" x="146" y="20" width="165" height="245" rx="3"/>
+    </g>
+    <g class="class" data-name="Tariff" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/Tariff">
+      <rect class="box" x="931" y="424" width="125" height="85" rx="3"/>
+      <path class="header" d="M931,467 V427 Q931,424 934,424 H1053 Q1056,424 1056,427 V467 Z"/>
+      <text class="parent" x="1050" y="441" text-anchor="end">Document</text>
+      <text class="name" x="993.5" y="456.2" text-anchor="middle">Tariff</text>
+      <line class="separator" x1="931" y1="467" x2="1056" y2="467"/>
+      <text class="attribute" x="941" y="483.9">+ endDate: Date</text>
+      <text class="attribute" x="941" y="499.9">+ startDate: Date</text>
+      <rect class="outline" x="931" y="424" width="125" height="85" rx="3"/>
+    </g>
+    <g class="class" data-name="TroubleTicket" data-uml-href="/cim100/TC57CIM/IEC61968/Customers/TroubleTicket">
+      <rect class="box" x="875.7" y="648" width="248" height="165" rx="3"/>
+      <path class="header" d="M875.7,691 V651 Q875.7,648 878.7,648 H1120.7 Q1123.7,648 1123.7,651 V691 Z"/>
+      <text class="parent" x="1117.7" y="665" text-anchor="end">Document</text>
+      <text class="name" x="999.7" y="680.2" text-anchor="middle">TroubleTicket</text>
+      <line class="separator" x1="875.7" y1="691" x2="1123.7" y2="691"/>
+      <text class="attribute" x="885.7" y="707.9">+ comment: String</text>
+      <text class="attribute" x="885.7" y="723.9">+ dateTimeOfReport: DateTime</text>
+      <text class="attribute" x="885.7" y="739.9">+ firstResponderStatus: String</text>
+      <text class="attribute" x="885.7" y="755.9">+ multiplePremises: Boolean</text>
+      <text class="attribute" x="885.7" y="771.9">+ reportingKind: TroubleReportingKind</text>
+      <text class="attribute" x="885.7" y="787.9">+ resolvedDateTime: DateTime</text>
+      <text class="attribute" x="885.7" y="803.9">+ troubleCode: String</text>
+      <rect class="outline" x="875.7" y="648" width="248" height="165" rx="3"/>
+    </g>
+    <g class="class" data-name="UsagePoint" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/UsagePoint">
+      <rect class="box" x="1660.5" y="1121" width="304" height="389" rx="3"/>
+      <path class="header" d="M1660.5,1164 V1124 Q1660.5,1121 1663.5,1121 H1961.5 Q1964.5,1121 1964.5,1124 V1164 Z"/>
+      <text class="parent" x="1958.5" y="1138" text-anchor="end">IdentifiedObject</text>
+      <text class="name" x="1812.5" y="1153.2" text-anchor="middle">UsagePoint</text>
+      <line class="separator" x1="1660.5" y1="1164" x2="1964.5" y2="1164"/>
+      <text class="attribute" x="1670.5" y="1180.9">+ amiBillingReady: AmiBillingReadyKind</text>
+      <text class="attribute" x="1670.5" y="1196.9">+ checkBilling: Boolean</text>
+      <text class="attribute" x="1670.5" y="1212.9">+ connectionCategory: String</text>
+      <text class="attribute" x="1670.5" y="1228.9">+ connectionState: UsagePointConnectedKind</text>
+      <text class="attribute" x="1670.5" y="1244.9">+ disconnectionMethod: String</text>
+      <text class="attribute" x="1670.5" y="1260.9">+ estimatedLoad: CurrentFlow</text>
+      <text class="attribute" x="1670.5" y="1276.9">+ grounded: Boolean</text>
+      <text class="attribute" x="1670.5" y="1292.9">+ isSdp: Boolean</text>
+      <text class="attribute" x="1670.5" y="1308.9">+ isVirtual: Boolean</text>
+      <text class="attribute" x="1670.5" y="1324.9">+ minimalUsageExpected: Boolean</text>
+      <text class="attribute" x="1670.5" y="1340.9">+ nominalServiceVoltage: Voltage</text>
+      <text class="attribute" x="1670.5" y="1356.9">+ outageRegion: String</text>
+      <text class="attribute" x="1670.5" y="1372.9">+ phaseCode: PhaseCode</text>
+      <text class="attribute" x="1670.5" y="1388.9">+ phaseCount: Integer</text>
+      <text class="attribute" x="1670.5" y="1404.9">+ physicalConnectionCapacity: DecimalQuantity</text>
+      <text class="attribute" x="1670.5" y="1420.9">+ ratedCurrent: CurrentFlow</text>
+      <text class="attribute" x="1670.5" y="1436.9">+ ratedPower: ActivePower</text>
+      <text class="attribute" x="1670.5" y="1452.9">+ readCycle: String</text>
+      <text class="attribute" x="1670.5" y="1468.9">+ readRoute: String</text>
+      <text class="attribute" x="1670.5" y="1484.9">+ serviceDeliveryRemark: String</text>
+      <text class="attribute" x="1670.5" y="1500.9">+ servicePriority: String</text>
+      <rect class="outline" x="1660.5" y="1121" width="304" height="389" rx="3"/>
+    </g>
+    <g class="class" data-name="UsagePointLocation" data-uml-href="/cim100/TC57CIM/IEC61968/Metering/UsagePointLocation">
+      <rect class="box" x="37" y="941" width="186" height="101" rx="3"/>
+      <path class="header" d="M37,984 V944 Q37,941 40,941 H220 Q223,941 223,944 V984 Z"/>
+      <text class="parent" x="217" y="958" text-anchor="end">Location</text>
+      <text class="name" x="130" y="973.2" text-anchor="middle">UsagePointLocation</text>
+      <line class="separator" x1="37" y1="984" x2="223" y2="984"/>
+      <text class="attribute" x="47" y="1000.9">+ accessMethod: String</text>
+      <text class="attribute" x="47" y="1016.9">+ remark: String</text>
+      <text class="attribute" x="47" y="1032.9">+ siteAccessProblem: String</text>
+      <rect class="outline" x="37" y="941" width="186" height="101" rx="3"/>
+    </g>
+    <g class="class" data-name="WorkTimeSchedule" data-uml-href="/cim100/TC57CIM/IEC61968/Work/WorkTimeSchedule">
+      <rect class="box" x="592.5" y="849" width="205" height="69" rx="3"/>
+      <path class="header" d="M592.5,892 V852 Q592.5,849 595.5,849 H794.5 Q797.5,849 797.5,852 V892 Z"/>
+      <text class="parent" x="791.5" y="866" text-anchor="end">TimeSchedule</text>
+      <text class="name" x="695" y="881.2" text-anchor="middle">WorkTimeSchedule</text>
+      <line class="separator" x1="592.5" y1="892" x2="797.5" y2="892"/>
+      <text class="attribute" x="602.5" y="908.9">+ kind: WorkTimeScheduleKind</text>
+      <rect class="outline" x="592.5" y="849" width="205" height="69" rx="3"/>
+    </g>
+  </g>
+  <g class="edge-labels">
+    <text class="label" x="1553.5" y="825">+accountNotification 0..*</text>
+    <text class="label" x="1543.5" y="750" text-anchor="end">+customerAccount 1</text>
+    <text class="label" x="432" y="640">+asset 0..*</text>
+    <text class="label" x="310" y="514" text-anchor="end">+serviceLocation 0..1</text>
+    <text class="label" x="704.8" y="414" text-anchor="end">+customer 0..*</text>
+    <text class="label" x="704.8" y="340" text-anchor="end">+customer 0..1</text>
+    <text class="label" x="1581" y="629">+customerAccounts 0..*</text>
+    <text class="label" x="812.2" y="533">+customer 1</text>
+    <text class="label" x="1817.5" y="867">+customerAgreements 0..*</text>
+    <text class="label" x="837" y="470">+customer 1</text>
+    <text class="label" x="1262" y="901">+customerNotifications 0..*</text>
+    <text class="label" x="787.3" y="512">+customer 0..1</text>
+    <text class="label" x="787.3" y="284">+customer 0..*</text>
+    <text class="label" x="787.3" y="231">+person 0..*</text>
+    <text class="label" x="737.7" y="630">+serviceRequest 0..*</text>
+    <text class="label" x="727.7" y="469" text-anchor="end">+customer 0..1</text>
+    <text class="label" x="1046" y="620">+troubleTickets 0..*</text>
+    <text class="label" x="752.5" y="484" text-anchor="end">+customer 0..1</text>
+    <text class="label" x="1774.5" y="895" text-anchor="end">+customerAgreements 0..*</text>
+    <text class="label" x="1608.5" y="772">+customerAccount 1</text>
+    <text class="label" x="1883.5" y="825">+customerAgreements 0..*</text>
+    <text class="label" x="1969.5" y="750" text-anchor="end">+pricingStructures 0..*</text>
+    <text class="label" x="1850.5" y="846">+customerAgreements 0..*</text>
+    <text class="label" x="1840.5" y="460" text-anchor="end">+serviceCategory 0..1</text>
+    <text class="label" x="1741.5" y="910" text-anchor="end">+customerAgreements 0..*</text>
+    <text class="label" x="413" y="500">+serviceLocations 0..*</text>
+    <text class="label" x="1817.5" y="1114">+usagePoints 0..*</text>
+    <text class="label" x="1817.5" y="1031">+customerAgreement 0..1</text>
+    <text class="label" x="1163" y="916.4">+notification 0..*</text>
+    <text class="label" x="978.1" y="846.3">+troubleTickets 0..*</text>
+    <text class="label" x="963.3" y="901">+incidentHazard 0..*</text>
+    <text class="label" x="963.3" y="827">+troubleTicket 0..1</text>
+    <text class="label" x="2046.5" y="560">+pricingStructures 0..*</text>
+    <text class="label" x="1885" y="482">+serviceCategory 1</text>
+    <text class="label" x="1969.5" y="582" text-anchor="end">+pricingStructures 0..*</text>
+    <text class="label" x="998.5" y="523">+tariffs 0..*</text>
+    <text class="label" x="1868.2" y="1093">+usagePoints 0..*</text>
+    <text class="label" x="2046.5" y="772">+pricingStructures 0..*</text>
+    <text class="label" x="1918.8" y="1114">+usagePoints 0..*</text>
+    <text class="label" x="1919.5" y="503">+serviceCategory 0..1</text>
+    <text class="label" x="652.3" y="637" text-anchor="end">+serviceRequest 0..*</text>
+    <text class="label" x="351" y="542">+serviceLocation 0..1</text>
+    <text class="label" x="953.3" y="642" text-anchor="end">+troubleTicket 0..*</text>
+    <text class="label" x="382" y="563">+serviceLocation 1</text>
+    <text class="label" x="1766.8" y="1093">+usagePoints 0..*</text>
+    <text class="label" x="279" y="499" text-anchor="end">+serviceLocation 0..1</text>
+    <text class="label" x="700" y="842">+workTimeSchedule 0..*</text>
+    <text class="label" x="700" y="789">+serviceRequest 0..1</text>
+    <text class="label" x="1706.2" y="1115" text-anchor="end">+usagePoints 0..*</text>
+    <text class="label" x="135" y="1056">+usagePointLocation 0..1</text>
+  </g>
+</svg>
